@@ -49,23 +49,54 @@ namespace OSMImporter.Traffic
 
         // ── lifecycle ─────────────────────────────────────────────────────────
 
-        private void Start()
+        // private void Start()
+        // {
+        //     if (Graph == null) Graph = FindFirstObjectByType<WaypointGraph>();
+        //     if (Graph == null || Graph.Waypoints.Count == 0)
+        //     {
+        //         Debug.LogWarning("[TrafficSpawner] No WaypointGraph found — generate the OSM map first.");
+        //         enabled = false;
+        //         return;
+        //     }
+
+        //     // Ensure a layer named "OsmVehicle" exists (Unity allows up to user layer 31)
+        //     _vehicleLayer = EnsureLayer("OsmVehicle");
+        //     Physics.IgnoreLayerCollision(_vehicleLayer, _vehicleLayer, true);
+
+        //     SpawnAll();
+        // }
+
+        public void InitializeTrafficSystem()
         {
             if (Graph == null) Graph = FindFirstObjectByType<WaypointGraph>();
+            
+            // Khởi tạo Layer và va chạm
+            _vehicleLayer = EnsureLayer("OsmVehicle");
+            Physics.IgnoreLayerCollision(_vehicleLayer, _vehicleLayer, true);
+        }
+
+        public void ManualSpawn()
+        {
+            InitializeTrafficSystem();
+
             if (Graph == null || Graph.Waypoints.Count == 0)
             {
-                Debug.LogWarning("[TrafficSpawner] No WaypointGraph found — generate the OSM map first.");
-                enabled = false;
+                Debug.LogWarning("[TrafficSpawner] Không tìm thấy WaypointGraph để spawn xe!");
                 return;
             }
 
-            // Ensure a layer named "OsmVehicle" exists (Unity allows up to user layer 31)
-            _vehicleLayer = EnsureLayer("OsmVehicle");
-            Physics.IgnoreLayerCollision(_vehicleLayer, _vehicleLayer, true);
-
-            SpawnAll();
+            // Xóa xe cũ nếu có trước khi spawn mới
+            ClearTraffic(); 
+            
+            SpawnOneCar(); // Gọi hàm spawn có sẵn
         }
 
+        public void ClearTraffic()
+        {
+            foreach (var a in _agents) if (a) DestroyImmediate(a.gameObject);
+            _agents.Clear();
+        }
+        
         private void OnDestroy()
         {
             foreach (var a in _agents) if (a) Destroy(a.gameObject);
@@ -82,6 +113,15 @@ namespace OSMImporter.Traffic
             Debug.Log($"[TrafficSpawner] Spawned {_agents.Count} vehicles.");
         }
 
+        private void SpawnOneCar()
+        {
+            Spawn(1,   VehicleMeshBuilder.VehicleType.Car,       CarColors);
+            //Automatically assign tag "Car"
+            if (_agents.Count > 0)
+            {
+                _agents[_agents.Count - 1].gameObject.tag = "Car";
+            }
+        }
         private void Spawn(int count, VehicleMeshBuilder.VehicleType type, Color[] palette)
         {
             var waypointList = new List<Waypoint>(Graph.Waypoints.Values);
@@ -178,36 +218,36 @@ namespace OSMImporter.Traffic
         private GUIStyle _titleStyle;
         private GUIStyle _statStyle;
 
-        private void OnGUI()
-        {
-            // Lazy init — GUISkin is only valid inside OnGUI
-            if (_titleStyle == null)
-            {
-                _titleStyle = new GUIStyle(GUI.skin.label)
-                {
-                    fontStyle = FontStyle.Bold,
-                    fontSize  = 13,
-                    normal    = { textColor = new Color(0.4f, 0.9f, 1f) }
-                };
-                _statStyle = new GUIStyle(GUI.skin.label)
-                {
-                    fontSize = 12,
-                    normal   = { textColor = Color.white }
-                };
-            }
+        // private void OnGUI()
+        // {
+        //     // Lazy init — GUISkin is only valid inside OnGUI
+        //     if (_titleStyle == null)
+        //     {
+        //         _titleStyle = new GUIStyle(GUI.skin.label)
+        //         {
+        //             fontStyle = FontStyle.Bold,
+        //             fontSize  = 13,
+        //             normal    = { textColor = new Color(0.4f, 0.9f, 1f) }
+        //         };
+        //         _statStyle = new GUIStyle(GUI.skin.label)
+        //         {
+        //             fontSize = 12,
+        //             normal   = { textColor = Color.white }
+        //         };
+        //     }
 
-            int active = 0;
-            foreach (var a in _agents) if (a && a.enabled) active++;
-            int wps = Graph != null ? Graph.Waypoints.Count : 0;
+        //     int active = 0;
+        //     foreach (var a in _agents) if (a && a.enabled) active++;
+        //     int wps = Graph != null ? Graph.Waypoints.Count : 0;
 
-            const float panW = 220f, panH = 74f, pad = 10f;
-            GUI.color = new Color(0.05f, 0.05f, 0.05f, 0.78f);
-            GUI.DrawTexture(new Rect(pad, pad, panW, panH), Texture2D.whiteTexture, ScaleMode.StretchToFill);
-            GUI.color = Color.white;
+        //     const float panW = 220f, panH = 74f, pad = 10f;
+        //     GUI.color = new Color(0.05f, 0.05f, 0.05f, 0.78f);
+        //     GUI.DrawTexture(new Rect(pad, pad, panW, panH), Texture2D.whiteTexture, ScaleMode.StretchToFill);
+        //     GUI.color = Color.white;
 
-            GUI.Label(new Rect(pad + 8, pad +  5, panW - 16, 22), "🗺  OSM Traffic", _titleStyle);
-            GUI.Label(new Rect(pad + 8, pad + 26, panW - 16, 18), $"🚗  Vehicles: {active} / {_agents.Count}", _statStyle);
-            GUI.Label(new Rect(pad + 8, pad + 44, panW - 16, 18), $"⏩  Speed ×{SpeedScale:F1}   🧭  WPs: {wps}", _statStyle);
-        }
+        //     GUI.Label(new Rect(pad + 8, pad +  5, panW - 16, 22), "🗺  OSM Traffic", _titleStyle);
+        //     GUI.Label(new Rect(pad + 8, pad + 26, panW - 16, 18), $"🚗  Vehicles: {active} / {_agents.Count}", _statStyle);
+        //     GUI.Label(new Rect(pad + 8, pad + 44, panW - 16, 18), $"⏩  Speed ×{SpeedScale:F1}   🧭  WPs: {wps}", _statStyle);
+        // }
     }
 }

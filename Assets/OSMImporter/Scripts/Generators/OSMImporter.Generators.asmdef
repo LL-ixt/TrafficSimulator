@@ -1,0 +1,23 @@
+{
+    "name": "OSMImporter.Generators",
+    "rootNamespace": "OSMImporter.Generators",
+    "references": [
+        "OSMImporter.Geo",
+        "OSMImporter.Data",
+        "OSMImporter.Navigation",
+        "OSMImporter.Map",
+        "Unity.Mathematics",
+        "Unity.Splines"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,59 @@
+fileFormatVersion: 2
+guid: d85206e83aa0e9144961f683f64a2757
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 715df9372183c47e389bb6e19fbc3b52, type: 3}
+  editorImportSettings:
+    generateSecondaryUVSet: 0
+  importSettings:
+    nodeNameMethod: 1
+    animationMethod: 2
+    generateMipMaps: 1
+    texturesReadable: 0
+    defaultMinFilterMode: 9729
+    defaultMagFilterMode: 9729
+    anisotropicFilterLevel: 1
+  instantiationSettings:
+    mask: -1
+    layer: 0
+    skinUpdateWhenOffscreen: 1
+    lightIntensityFactor: 1
+    sceneObjectCreation: 2
+  assetDependencies:
+  - type: 0
+    originalUri: Assets\Object\scene.bin
+    assetPath: Assets\Object\scene.bin
+  - type: 1
+    originalUri: Assets\Object\textures\rodMetal_baseColor.png
+    assetPath: Assets\Object\textures\rodMetal_baseColor.png
+  - type: 1
+    originalUri: Assets\Object\textures\trafficVPlastic_baseColor.png
+    assetPath: Assets\Object\textures\trafficVPlastic_baseColor.png
+  - type: 1
+    originalUri: Assets\Object\textures\trafficVGreen_baseColor.png
+    assetPath: Assets\Object\textures\trafficVGreen_baseColor.png
+  - type: 1
+    originalUri: Assets\Object\textures\trafficVGreen_emissive.png
+    assetPath: Assets\Object\textures\trafficVGreen_emissive.png
+  - type: 1
+    originalUri: Assets\Object\textures\trafficVYellow_emissive.png
+    assetPath: Assets\Object\textures\trafficVYellow_emissive.png
+  - type: 1
+    originalUri: Assets\Object\textures\trafficVRed_emissive.png
+    assetPath: Assets\Object\textures\trafficVRed_emissive.png
+  - type: 1
+    originalUri: Assets\Object\textures\lightPassengerGreen_emissive.png
+    assetPath: Assets\Object\textures\lightPassengerGreen_emissive.png
+  - type: 1
+    originalUri: Assets\Object\textures\lightPassengerRed_emissive.png
+    assetPath: Assets\Object\textures\lightPassengerRed_emissive.png
+  reportItems:
+  - type: 2
+    code: 20
+    messages:
+    - KHR_materials_emissive_strength

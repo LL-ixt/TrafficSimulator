@@ -18,12 +18,12 @@ namespace OSMImporter.Generators
             { "unclassified",    5f },
         };
 
-        public static List<GameObject> Generate(OSMMapData mapData, Transform parent, Material material, float scale = 1f, float widthMultiplier = 1f)
+        public static List<GameObject> Generate(OSMMapData mapData, Transform parent, Material material, float scale = 1f, float widthMultiplier = 1f, double globalOriginLat = 181f, double globalOriginLon = 181f, bool globalOriginOverride = false)
         {
             var roads = new List<GameObject>();
             var highways = mapData.GetHighways();
-            double originLat = mapData.Bounds.CenterLat;
-            double originLon = mapData.Bounds.CenterLon;
+            double originLat = globalOriginOverride ? globalOriginLat : mapData.Bounds.CenterLat;
+            double originLon = globalOriginOverride ? globalOriginLon : mapData.Bounds.CenterLon;
 
             foreach (var way in highways)
             {
@@ -65,19 +65,28 @@ namespace OSMImporter.Generators
                 lengths[i] = totalLength;
             }
 
+            // ── ĐỊNH NGHĨA KÍCH THƯỚC TEXTURE THỰC TẾ (MÉT) ──
+            // Giả sử tấm ảnh ngoài đời thực sẽ phủ một khoảng vuông 4m x 4m.
+            float textureRealWidth = 1f;  
+            float textureRealLength = 1f; 
+
+            // Tỉ lệ lặp lại theo chiều rộng con đường (Trục U)
+            float roadWidth = halfWidth * 2f;
+            float uMax = roadWidth / textureRealWidth;
+
             for (int i = 0; i < pointCount; i++)
             {
                 Vector3 forward = (i == 0) ? (points[1] - points[0]).normalized :
                                   (i == pointCount - 1) ? (points[i] - points[i - 1]).normalized :
-                                  (((points[i + 1] - points[i]).normalized + (points[i] - points[i - 1]).normalized).normalized);
+                                  ((points[i + 1] - points[i]).normalized + (points[i] - points[i - 1]).normalized).normalized;
 
                 Vector3 right = new Vector3(forward.z, 0, -forward.x).normalized;
                 vertices[i * 2] = points[i] - right * halfWidth;
                 vertices[i * 2 + 1] = points[i] + right * halfWidth;
 
-                float v = (totalLength > 0) ? lengths[i] / totalLength : 0;
+                float v = lengths[i] / textureRealLength;
                 uvs[i * 2] = new Vector2(0f, v);
-                uvs[i * 2 + 1] = new Vector2(1f, v);
+                uvs[i * 2 + 1] = new Vector2(uMax, v);
             }
 
             for (int i = 0; i < pointCount - 1; i++)

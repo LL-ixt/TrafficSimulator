@@ -157,7 +157,7 @@ namespace OSMImporter.Traffic
         private static void RemoveCollider(GameObject go)
         {
             var col = go.GetComponent<Collider>();
-            if (col) Object.Destroy(col);
+            if (col) Object.DestroyImmediate(col);
         }
 
         // ── Vehicle parameters ────────────────────────────────────────────────

@@ -87,6 +87,53 @@ namespace OSMImporter.Navigation
             // Persist to serialized list so it survives Play mode
             SaveToEntries();
         }
+        // Append
+        public void AppendFromOSM(OSMMapData mapData, float scale, double originLat, double originLon)
+        {
+            // Không gọi Waypoints.Clear() ở đây!
+            var highways = mapData.GetHighways();
+
+            foreach (var way in highways)
+            {
+                string roadType = way.Tags.ContainsKey("highway") ? way.Tags["highway"] : "";
+                long lastNodeId = -1;
+
+                foreach (long nodeRef in way.NodeRefs)
+                {
+                    if (mapData.Nodes.TryGetValue(nodeRef, out var node))
+                    {
+                        // 1. Nếu chưa có Node này trong Graph tổng thì mới thêm vào
+                        if (!Waypoints.ContainsKey(nodeRef))
+                        {
+                            Vector3 pos = MercatorProjection.LatLonToUnityCorrected(
+                                node.Latitude, node.Longitude, originLat, originLon, scale);
+                            
+                            Waypoints[nodeRef] = new Waypoint 
+                            { 
+                                OSMNodeId = nodeRef, 
+                                Position = pos, 
+                                RoadType = roadType 
+                            };
+                        }
+
+                        // 2. Kết nối với Node trước đó trong cùng một Way (tạo cạnh của Đồ thị)
+                        if (lastNodeId != -1)
+                        {
+                            if (!Waypoints[lastNodeId].ConnectedWaypointIds.Contains(nodeRef))
+                                Waypoints[lastNodeId].ConnectedWaypointIds.Add(nodeRef);
+                                
+                            if (!Waypoints[nodeRef].ConnectedWaypointIds.Contains(lastNodeId))
+                                Waypoints[nodeRef].ConnectedWaypointIds.Add(lastNodeId);
+                        }
+                        lastNodeId = nodeRef;
+                    }
+                }
+            }
+            
+            // Đồng bộ ngược lại vào _entries để dữ liệu được lưu (Persist)
+            SaveToEntries();
+        }
+
 
         // ── Serialization helpers ─────────────────────────────────────────────
 

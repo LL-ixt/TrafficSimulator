@@ -3,57 +3,22 @@ using UnityEditor;
 using System.IO;
 using System.Threading.Tasks;
 using OSMImporter.Data;
-using OSMImporter.Generators;
 using OSMImporter.Navigation;
+using OSMImporter.Generators;
 using OSMImporter.Traffic;
-
 namespace OSMImporter.Editor
 {
-    public class OSMImporterWindow : EditorWindow
+    public partial class OSMImporterWindow : EditorWindow
     {
         // ── Tabs ──────────────────────────────────────────────────────────────
-        private enum Tab { Download, File }
+        private enum Tab { Download, File, Texture, Dynamic }
         private Tab _activeTab = Tab.Download;
-
-        // ── Download tab ──────────────────────────────────────────────────────
-        private enum InputMode { Center, BoundingBox }
-        private InputMode _inputMode = InputMode.Center;
-
-        // Center + radius
-        private double _centerLat = 21.0285;   // Hanoi default
-        private double _centerLon = 105.8542;
-        private float  _radiusMeters = 500f;
-
-        // Bounding box
-        private double _minLat = 21.0245, _minLon = 105.8488;
-        private double _maxLat = 21.0320, _maxLon = 105.8600;
-
-        // Download state
-        private bool   _isDownloading = false;
-        private string _downloadStatus = "";
-        private bool   _downloadFailed = false;
-
-        // ── File tab ──────────────────────────────────────────────────────────
-        private string _osmFilePath = "";
-
-        private void OnEnable()
-        {
-            // Auto-populate with the sample file if field is empty
-            if (string.IsNullOrEmpty(_osmFilePath))
-            {
-                string sample = System.IO.Path.Combine(
-                    UnityEngine.Application.dataPath,
-                    "OSMImporter", "SampleData", "sample_hanoi.osm");
-                if (System.IO.File.Exists(sample))
-                    _osmFilePath = sample;
-            }
-        }
 
         // ── Shared settings ───────────────────────────────────────────────────
         private float  _scale = 1f;
         private float  _roadWidthMultiplier = 1f;
         private bool   _generateRoads = true, _generateBuildings = true, _generateWaypoints = true;
-        private bool   _generateGround = true;
+        private bool   _generateGround = true, _generateTrees = true, _generateGrass = true;
         private float  _buildingMinHeight = 6f, _buildingMaxHeight = 20f;
         private Color  _roadColor     = new Color(0.2f, 0.2f, 0.2f, 1f);
         private Color  _buildingColor = new Color(0.7f, 0.7f, 0.65f, 1f);
@@ -71,6 +36,14 @@ namespace OSMImporter.Editor
         private int   _motoCount         = 12;
         private int   _busCount          = 2;
         private float _trafficSpeedScale = 1f;
+
+        // ── Building settings ─────────────────────────────────────────────────
+        [SerializeField]
+        private BuildingMaterialProfileAsset _buildingMaterialProfileAsset;
+        private Material _sidewalkMaterial;
+        private Material _grassMaterial;
+        // ── Tree settings ─────────────────────────────────────────────────────
+        private GameObject _treePrefab;
 
         // ── Runtime ───────────────────────────────────────────────────────────
         private GameObject _generatedRoot;
@@ -93,119 +66,52 @@ namespace OSMImporter.Editor
 
             // Tabs
             _activeTab = (Tab)GUILayout.Toolbar((int)_activeTab,
-                new[] { "📡  Download from OSM", "📂  Load .osm File" },
+                new[] { "📡  Download from OSM", "📂  Load .osm File" , "Texture Settings", "Generate Dynamic Map"},
                 GUILayout.Height(28));
             GUILayout.Space(10);
 
-            if (_activeTab == Tab.Download) DrawDownloadTab();
-            else                            DrawFileTab();
+            switch (_activeTab)
+            {
+                case Tab.Download: DrawDownloadTab(); break;
+                case Tab.File: DrawFileTab(); break;
+                case Tab.Texture: DrawTextureTab(); break;
+                case Tab.Dynamic: DrawDynamicTab(); break;
+            }
 
-            GUILayout.Space(12);
-            DrawSharedSettings();
-            GUILayout.Space(12);
-            DrawActionButtons();
+            if (_activeTab != Tab.Texture && _activeTab != Tab.Dynamic)
+            {
+                GUILayout.Space(12);
+                DrawSharedSettings();
+                GUILayout.Space(12);
+                DrawActionButtons();
+                
+                GUILayout.Space(12);
+                DrawBuildingSettings();
+
+                GUILayout.Space(12);
+                DrawTreeSettings();
+            }
 
             EditorGUILayout.EndScrollView();
         }
 
-        // ── Download Tab ─────────────────────────────────────────────────────
-        private void DrawDownloadTab()
+        private SerializedObject _so;
+
+        private void OnEnable()
         {
-            EditorGUILayout.HelpBox(
-                "Fetch map data directly from OpenStreetMap via the Overpass API.\n" +
-                "Choose a center point + radius, or specify an exact bounding box.",
-                MessageType.Info);
-            GUILayout.Space(6);
+            _so = new SerializedObject(this);
 
-            // Input mode toggle
-            _inputMode = (InputMode)EditorGUILayout.EnumPopup("Input Mode", _inputMode);
-            GUILayout.Space(4);
-
-            if (_inputMode == InputMode.Center)
+            // Auto-populate with the sample file if field is empty
+            if (string.IsNullOrEmpty(_osmFilePath))
             {
-                _centerLat    = EditorGUILayout.DoubleField("Center Latitude",  _centerLat);
-                _centerLon    = EditorGUILayout.DoubleField("Center Longitude", _centerLon);
-                _radiusMeters = EditorGUILayout.Slider("Radius (m)", _radiusMeters, 100f, 5000f);
-
-                // Preview bbox
-                var (mn, mw, mx, me) = OSMDownloader.BBoxFromCenter(_centerLat, _centerLon, _radiusMeters);
-                EditorGUI.BeginDisabledGroup(true);
-                EditorGUILayout.LabelField("→ BBox",
-                    $"{mn:F5},{mw:F5}  →  {mx:F5},{me:F5}",
-                    EditorStyles.miniLabel);
-                EditorGUI.EndDisabledGroup();
+                string sample = System.IO.Path.Combine(
+                    UnityEngine.Application.dataPath,
+                    "OSMImporter", "SampleData", "sample_hanoi.osm");
+                if (System.IO.File.Exists(sample))
+                    _osmFilePath = sample;
             }
-            else
-            {
-                EditorGUILayout.LabelField("South-West corner", EditorStyles.boldLabel);
-                _minLat = EditorGUILayout.DoubleField("  Min Lat (South)", _minLat);
-                _minLon = EditorGUILayout.DoubleField("  Min Lon (West)",  _minLon);
-                EditorGUILayout.LabelField("North-East corner", EditorStyles.boldLabel);
-                _maxLat = EditorGUILayout.DoubleField("  Max Lat (North)", _maxLat);
-                _maxLon = EditorGUILayout.DoubleField("  Max Lon (East)",  _maxLon);
-            }
-
-            GUILayout.Space(8);
-
-            // Status area
-            if (_isDownloading)
-            {
-                EditorGUILayout.HelpBox(_downloadStatus, MessageType.None);
-                Repaint();
-            }
-            else if (_downloadFailed)
-                EditorGUILayout.HelpBox(_downloadStatus, MessageType.Error);
-            else if (!string.IsNullOrEmpty(_downloadStatus))
-                EditorGUILayout.HelpBox(_downloadStatus, MessageType.None);
-
-            GUILayout.Space(4);
-
-            // Download + Generate button
-            EditorGUI.BeginDisabledGroup(_isDownloading);
-            if (GUILayout.Button(_isDownloading ? "⏳  Downloading..." : "⬇  Download & Generate", GUILayout.Height(38)))
-                _ = DownloadAndGenerateAsync();
-            EditorGUI.EndDisabledGroup();
-
-            GUILayout.Space(4);
-            EditorGUILayout.LabelField(
-                "💡 Tip: Keep the area small (< 1 km²) to stay within Overpass limits.",
-                EditorStyles.wordWrappedMiniLabel);
-
-            // Quick preset buttons
-            GUILayout.Space(6);
-            EditorGUILayout.LabelField("Quick Presets", EditorStyles.boldLabel);
-            EditorGUILayout.BeginHorizontal();
-            if (GUILayout.Button("Hanoi Center")) SetCenter(21.0285, 105.8542);
-            if (GUILayout.Button("Ho Chi Minh")) SetCenter(10.7769, 106.7009);
-            if (GUILayout.Button("Da Nang"))     SetCenter(16.0544, 108.2022);
-            EditorGUILayout.EndHorizontal();
         }
-
-        private void SetCenter(double lat, double lon)
-        {
-            _centerLat = lat; _centerLon = lon;
-            _inputMode = InputMode.Center;
-        }
-
-        // ── File Tab ──────────────────────────────────────────────────────────
-        private void DrawFileTab()
-        {
-            EditorGUILayout.HelpBox(
-                "1. Export a .osm file from openstreetmap.org\n" +
-                "2. Place it anywhere on disk\n" +
-                "3. Select it below and click Generate",
-                MessageType.Info);
-            GUILayout.Space(6);
-            EditorGUILayout.BeginHorizontal();
-            _osmFilePath = EditorGUILayout.TextField("File Path", _osmFilePath);
-            if (GUILayout.Button("Browse", GUILayout.Width(70)))
-            {
-                string p = EditorUtility.OpenFilePanel("Select OSM File", Application.dataPath, "osm");
-                if (!string.IsNullOrEmpty(p)) _osmFilePath = p;
-            }
-            EditorGUILayout.EndHorizontal();
-        }
-
+        
         // ── Shared Settings ───────────────────────────────────────────────────
         private void DrawSharedSettings()
         {
@@ -219,6 +125,8 @@ namespace OSMImporter.Editor
             _generateWaypoints = EditorGUILayout.Toggle("Generate Waypoints", _generateWaypoints);
             _generateLabels    = EditorGUILayout.Toggle("Generate Labels",    _generateLabels);
             _generateGround    = EditorGUILayout.Toggle("Generate Ground Plane", _generateGround);
+            _generateTrees     = EditorGUILayout.Toggle("Generate Trees",     _generateTrees);
+            _generateGrass     = EditorGUILayout.Toggle("Generate Grass",     _generateGrass);
 
             if (_generateBuildings)
             {
@@ -317,12 +225,43 @@ namespace OSMImporter.Editor
                     GenerateFromFile(_osmFilePath);
                 EditorGUI.EndDisabledGroup();
             }
-
+            GUILayout.Space(10);
+            GUI.color = Color.cyan; // Đổi màu nút cho nổi bật
+            if (GUILayout.Button("🚗 Spawn Traffic", GUILayout.Height(30)))
+            {
+                OnSpawnTrafficClicked();
+            }
+            GUI.color = Color.white;
             GUILayout.Space(4);
             if (GUILayout.Button("Clear Generated Objects", GUILayout.Height(28)))
                 ClearGenerated();
         }
 
+        // ── Building Settings ─────────────────────────────────────────────────
+        private void DrawBuildingSettings()
+        {
+            EditorGUILayout.LabelField("Building Materials", EditorStyles.boldLabel);
+            if (_so != null)
+            {
+                _so.Update();
+                EditorGUILayout.PropertyField(_so.FindProperty("_buildingMaterialProfileAsset"), true);
+                _so.ApplyModifiedProperties();
+                
+                // Show asset selection help
+                if (_buildingMaterialProfileAsset == null)
+                {
+                    EditorGUILayout.HelpBox("⚠ Drag BuildingMaterialProfile.asset here, or create one via: Create > OSM Importer > Building Material Profile", MessageType.Warning);
+                }
+            }
+        }
+
+        // ── Tree Settings ─────────────────────────────────────────────────────
+        private void DrawTreeSettings()
+        {
+            EditorGUILayout.LabelField("Tree Settings", EditorStyles.boldLabel);
+            _treePrefab = (GameObject)EditorGUILayout.ObjectField("Tree Prefab", _treePrefab, typeof(GameObject), false);
+        }
+    
         // ── Download & Generate ───────────────────────────────────────────────
         private async Task DownloadAndGenerateAsync()
         {
@@ -362,6 +301,27 @@ namespace OSMImporter.Editor
             Repaint();
         }
 
+        private void OnSpawnTrafficClicked()
+        {
+            // Tìm đối tượng TrafficSpawner trong Scene
+            TrafficSpawner spawner = FindFirstObjectByType<TrafficSpawner>();
+
+            if (spawner == null)
+            {
+                // Nếu chưa có script trong Scene, tự động tạo một GameObject mới
+                GameObject go = new GameObject("TrafficManager");
+                spawner = go.AddComponent<TrafficSpawner>();
+                
+                // Gán các thông số mặc định nếu cần
+                spawner.CarCount = 15;
+                spawner.MotoCount = 20;
+            }
+
+            // Thực hiện Spawn
+            spawner.ManualSpawn();
+            
+            Debug.Log("Traffic spawned successfully from Editor!");
+        }
         // ── Generate from a file path ─────────────────────────────────────────
         private void GenerateFromFile(string filePath)
         {
@@ -392,7 +352,7 @@ namespace OSMImporter.Editor
                     EditorUtility.DisplayProgressBar("OSM Import", "Generating roads...", 0.35f);
                     var p = new GameObject("Roads");
                     p.transform.SetParent(_generatedRoot.transform, false);
-                    RoadGenerator.Generate(mapData, p.transform, CreateMaterial("OSM_Road", _roadColor), _scale, _roadWidthMultiplier);
+                    RoadGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.roadMaterial, _scale, _roadWidthMultiplier);
                 }
 
                 if (_generateBuildings)
@@ -400,7 +360,17 @@ namespace OSMImporter.Editor
                     EditorUtility.DisplayProgressBar("OSM Import", "Generating buildings...", 0.65f);
                     var p = new GameObject("Buildings");
                     p.transform.SetParent(_generatedRoot.transform, false);
-                    BuildingGenerator.Generate(mapData, p.transform, CreateMaterial("OSM_Building", _buildingColor), _scale, _buildingMinHeight, _buildingMaxHeight);
+
+                    if (_buildingMaterialProfileAsset != null)
+                    {
+                        BuildingMaker.Generate(mapData, p.transform, _buildingMaterialProfileAsset, _scale, _buildingMinHeight, _buildingMaxHeight);
+                    }
+                    else
+                    {
+                        Debug.LogWarning("[OSM Importer] No BuildingMaterialProfileAsset assigned. Skipping building generation.");
+                    }
+                    //BuildingGenerator.CombineBuildingsMultiMaterial(p);
+
                 }
 
                 if (_generateWaypoints)
@@ -423,24 +393,24 @@ namespace OSMImporter.Editor
                     LabelGenerator.Generate(mapData, p.transform, _labelSettings, _scale);
 
                     // Spawn MapAreaPanel if not already in scene
-                    if (UnityEngine.Object.FindFirstObjectByType<OSMImporter.MapAreaPanel>() == null)
+                    if (UnityEngine.Object.FindFirstObjectByType<OSMImporter.Map.MapAreaPanel>() == null)
                     {
                         var uiGO = new GameObject("OSM_AreaPanel");
-                        uiGO.AddComponent<OSMImporter.MapAreaPanel>();
+                        uiGO.AddComponent<OSMImporter.Map.MapAreaPanel>();
                         Undo.RegisterCreatedObjectUndo(uiGO, "Spawn OSM Area Panel");
                     }
 
                     // Auto-attach MapCameraController to Main Camera if not present
-                    Camera mainCam = Camera.main;
-                    if (mainCam != null && mainCam.GetComponent<OSMImporter.MapCameraController>() == null)
-                    {
-                        var ctrl = mainCam.gameObject.AddComponent<OSMImporter.MapCameraController>();
-                        // Position camera top-down over the map centre
-                        mainCam.transform.position = new Vector3(0, 150f * _scale, 0);
-                        mainCam.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
-                        Undo.RegisterCreatedObjectUndo(ctrl, "Add MapCameraController");
-                        Debug.Log("[OSM] MapCameraController added to Main Camera. WASD/scroll/middle-drag to navigate.");
-                    }
+                    // Camera mainCam = Camera.main;
+                    // if (mainCam != null && mainCam.GetComponent<OSMImporter.MapCameraController>() == null)
+                    // {
+                    //     var ctrl = mainCam.gameObject.AddComponent<OSMImporter.MapCameraController>();
+                    //     // Position camera top-down over the map centre
+                    //     mainCam.transform.position = new Vector3(0, 150f * _scale, 0);
+                    //     mainCam.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
+                    //     Undo.RegisterCreatedObjectUndo(ctrl, "Add MapCameraController");
+                    //     Debug.Log("[OSM] MapCameraController added to Main Camera. WASD/scroll/middle-drag to navigate.");
+                    // }
                 }
 
                 if (_generateGround)
@@ -466,6 +436,38 @@ namespace OSMImporter.Editor
                     Debug.Log($"[OSM] TrafficSpawner added — {_carCount} cars, {_motoCount} motos, {_busCount} buses. Press Play to start traffic.");
                 }
 
+                if (_generateTrees)
+                {
+                    if (_treePrefab == null)
+                    {
+                        Debug.LogWarning("[OSM Importer] Tree generation enabled but no Prefab assigned.");
+                    }
+                    else
+                    {
+                        EditorUtility.DisplayProgressBar("OSM Import", "Generating trees...", 0.75f);
+                        var p = new GameObject("Trees");
+                        p.transform.SetParent(_generatedRoot.transform, false);
+                        // Gọi TreeGenerator để tạo cây dựa trên dữ liệu bản đồ và prefab[cite: 3]
+                        TreeGenerator.Generate(mapData, p.transform, _treePrefab, _scale);
+                    }
+                }
+
+                if (_generateGrass)
+                {
+                    if (_buildingMaterialProfileAsset.grassMaterial == null)
+                    {
+                        Debug.LogWarning("[OSM Importer] Grass generation enabled but no Material assigned.");
+                    }
+                    else
+                    {
+                        EditorUtility.DisplayProgressBar("OSM Import", "Generating grass...", 0.80f);
+                        var p = new GameObject("Grass");
+                        p.transform.SetParent(_generatedRoot.transform, false);
+                        // Gọi GrassGenerator để tạo cỏ dựa trên dữ liệu bản đồ và material[cite: 3]
+                        GrassGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.grassMaterial, _scale);
+                    }
+                }
+
                 if (SceneView.lastActiveSceneView != null)
                     SceneView.lastActiveSceneView.LookAt(Vector3.zero, Quaternion.Euler(60, 0, 0), 500f * _scale);
             }
@@ -486,11 +488,11 @@ namespace OSMImporter.Editor
         /// Creates a flat ground quad sized to the OSM bounding box so the map
         /// rests on a clearly visible coloured surface during Play mode.
         /// </summary>
-        private void CreateGroundPlane(Transform parent, OSMMapData mapData, float scale)
+        public void CreateGroundPlane(Transform parent, OSMMapData mapData, float scale)
         {
             // Estimate world-space extents from the OSM bounds
-            double latSpan = (mapData.Bounds.MaxLat - mapData.Bounds.MinLat);
-            double lonSpan = (mapData.Bounds.MaxLon - mapData.Bounds.MinLon);
+            double latSpan = mapData.Bounds.MaxLat - mapData.Bounds.MinLat;
+            double lonSpan = mapData.Bounds.MaxLon - mapData.Bounds.MinLon;
             const double MetersPerDeg = 111320.0;
             float width  = (float)(lonSpan * MetersPerDeg * scale) * 3.5f;
             float depth  = (float)(latSpan * MetersPerDeg * scale) * 3.5f;
@@ -509,8 +511,19 @@ namespace OSMImporter.Editor
             Object.DestroyImmediate(go.GetComponent<MeshCollider>());
 
             // Apply ground material
-            var mat = CreateMaterial("OSM_Ground", _groundColor);
+            //var mat = CreateMaterial("OSM_Ground", _groundColor);
             // Make it slightly rougher / unlit so it doesn't wash out under directional light
+            var mat = _sidewalkMaterial != null ? _sidewalkMaterial : CreateMaterial("OSM_Ground", _groundColor);
+
+            float tileSize = 2.0f; 
+            float tilingX = width / tileSize;
+            float tilingZ = depth / tileSize;
+
+            // Thiết lập độ lặp lại của Texture
+            if (mat.HasProperty("_BaseMap"))
+            {
+                mat.SetTextureScale("_BaseMap", new Vector2(tilingX, tilingZ));
+            }
             if (mat.HasProperty("_Smoothness")) mat.SetFloat("_Smoothness", 0.05f);
             if (mat.HasProperty("_Metallic"))   mat.SetFloat("_Metallic",   0f);
             go.GetComponent<MeshRenderer>().sharedMaterial = mat;
@@ -520,6 +533,7 @@ namespace OSMImporter.Editor
 
         private Material CreateMaterial(string name, Color color)
         {
+            Debug.Log("called");
             Shader shader = Shader.Find("Universal Render Pipeline/Lit");
             bool isUrp = shader != null;
             if (!isUrp) shader = Shader.Find("Standard");

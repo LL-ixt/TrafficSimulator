@@ -1,0 +1,3170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osm version="0.6" generator="Overpass API 0.7.62.11 87bfad18">
+<note>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</note>
+<meta osm_base="2026-05-06T10:05:48Z"/>
+
+  <bounds minlat="21.0055883" minlon="105.8408187" maxlat="21.0073849" maxlon="105.8427432"/>
+
+  <node id="436170718" lat="21.0071533" lon="105.8415156"/>
+  <node id="724829837" lat="21.0073802" lon="105.8408485">
+    <tag k="amenity" v="atm"/>
+    <tag k="operator" v="BIDV - ATM"/>
+  </node>
+  <node id="1495022752" lat="21.0070450" lon="105.8413254"/>
+  <node id="1495022753" lat="21.0072019" lon="105.8411998">
+    <tag k="crossing:barrier" v="full"/>
+    <tag k="crossing:bell" v="yes"/>
+    <tag k="crossing:light" v="yes"/>
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="1495022754" lat="21.0073795" lon="105.8410210"/>
+  <node id="1706569255" lat="21.0067279" lon="105.8424877"/>
+  <node id="1706569258" lat="21.0059248" lon="105.8417779"/>
+  <node id="1706569275" lat="21.0061263" lon="105.8421477"/>
+  <node id="1706569292" lat="21.0070868" lon="105.8423602"/>
+  <node id="1706569311" lat="21.0057759" lon="105.8419421"/>
+  <node id="1706569349" lat="21.0060692" lon="105.8424771"/>
+  <node id="1706569354" lat="21.0069798" lon="105.8423240"/>
+  <node id="1706569357" lat="21.0057700" lon="105.8426479"/>
+  <node id="1706569367" lat="21.0058857" lon="105.8426490"/>
+  <node id="1706569405" lat="21.0067324" lon="105.8421576"/>
+  <node id="1755146730" lat="21.0072870" lon="105.8415666"/>
+  <node id="1904409159" lat="21.0072266" lon="105.8426544"/>
+  <node id="5662903997" lat="21.0063248" lon="105.8411847">
+    <tag k="crossing:barrier" v="no"/>
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="5662903998" lat="21.0063215" lon="105.8413094"/>
+  <node id="5684247714" lat="21.0058280" lon="105.8410141"/>
+  <node id="5684247715" lat="21.0063309" lon="105.8410428"/>
+  <node id="5684247716" lat="21.0061558" lon="105.8410382"/>
+  <node id="5718888805" lat="21.0056436" lon="105.8411399"/>
+  <node id="5718888806" lat="21.0063246" lon="105.8411375"/>
+  <node id="5718888807" lat="21.0072746" lon="105.8411266"/>
+  <node id="7368395546" lat="21.0062067" lon="105.8426706">
+    <tag k="historic" v="memorial"/>
+    <tag k="inscription" v="Từ quảng trường này, bao thế hệ cán bộ và sinh viên đã lên đường nhập ngũ vì sự nghiệp bảo vệ Tổ quốc"/>
+    <tag k="material" v="marble"/>
+    <tag k="memorial" v="war_memorial"/>
+    <tag k="name" v="Tượng đài Sinh viên lên đường bảo vệ Tổ quốc"/>
+    <tag k="official_name" v="Tượng đài Cán bộ và sinh viên xếp bút nghiên lên đường bảo vệ Tổ quốc"/>
+  </node>
+  <node id="7619992564" lat="21.0067751" lon="105.8411881">
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="7619993860" lat="21.0069615" lon="105.8411878">
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="7619994638" lat="21.0063956" lon="105.8411814">
+    <tag k="crossing:barrier" v="half"/>
+    <tag k="railway" v="level_crossing"/>
+  </node>
+  <node id="7668352970" lat="21.0070285" lon="105.8423602"/>
+  <node id="7668352971" lat="21.0070287" lon="105.8423243"/>
+  <node id="7668352972" lat="21.0069796" lon="105.8423593"/>
+  <node id="7668352973" lat="21.0069312" lon="105.8423590"/>
+  <node id="7668352974" lat="21.0069304" lon="105.8425220"/>
+  <node id="7668352982" lat="21.0069693" lon="105.8425222"/>
+  <node id="7668352984" lat="21.0061259" lon="105.8421781"/>
+  <node id="7668359985" lat="21.0060735" lon="105.8421773"/>
+  <node id="7668359986" lat="21.0069306" lon="105.8424922"/>
+  <node id="7668359987" lat="21.0067286" lon="105.8424368"/>
+  <node id="7668359988" lat="21.0069308" lon="105.8424413"/>
+  <node id="7668532062" lat="21.0059234" lon="105.8419493"/>
+  <node id="7668532063" lat="21.0058915" lon="105.8419490"/>
+  <node id="7668532064" lat="21.0057277" lon="105.8417760"/>
+  <node id="7668532065" lat="21.0057263" lon="105.8419416"/>
+  <node id="7668532066" lat="21.0058871" lon="105.8424770"/>
+  <node id="7668532067" lat="21.0058876" lon="105.8424128"/>
+  <node id="7668532068" lat="21.0060701" lon="105.8424135"/>
+  <node id="7984241334" lat="21.0072148" lon="105.8416564"/>
+  <node id="8018034356" lat="21.0057736" lon="105.8410033"/>
+  <node id="8040029471" lat="21.0073632" lon="105.8409587"/>
+  <node id="8040029472" lat="21.0073311" lon="105.8410354"/>
+  <node id="8040029473" lat="21.0073209" lon="105.8416253"/>
+  <node id="8040029474" lat="21.0073831" lon="105.8417113"/>
+  <node id="8137323540" lat="21.0070850" lon="105.8411947"/>
+  <node id="8407730159" lat="21.0071557" lon="105.8423888"/>
+  <node id="8407730160" lat="21.0070751" lon="105.8420513"/>
+  <node id="8407730161" lat="21.0070246" lon="105.8419381"/>
+  <node id="8407730162" lat="21.0069589" lon="105.8418530"/>
+  <node id="8407730163" lat="21.0068990" lon="105.8418088"/>
+  <node id="8407730164" lat="21.0068228" lon="105.8417954"/>
+  <node id="8407730165" lat="21.0067568" lon="105.8417945"/>
+  <node id="8407730166" lat="21.0060131" lon="105.8417738"/>
+  <node id="8407730167" lat="21.0059438" lon="105.8417404"/>
+  <node id="8407730168" lat="21.0059135" lon="105.8417230"/>
+  <node id="8407730169" lat="21.0058606" lon="105.8417218"/>
+  <node id="8407730172" lat="21.0056875" lon="105.8417204"/>
+  <node id="9439560324" lat="21.0061100" lon="105.8409936"/>
+  <node id="9439560325" lat="21.0066033" lon="105.8410017"/>
+  <node id="9439560331" lat="21.0064253" lon="105.8409925">
+    <tag k="barrier" v="gate"/>
+  </node>
+  <node id="9582189351" lat="21.0067491" lon="105.8411402"/>
+  <node id="9582523181" lat="21.0068809" lon="105.8409673"/>
+  <node id="9582523184" lat="21.0068901" lon="105.8411210"/>
+  <node id="9582523185" lat="21.0067634" lon="105.8411283"/>
+  <node id="9582523186" lat="21.0067594" lon="105.8409653"/>
+  <node id="9582525929" lat="21.0071472" lon="105.8411266"/>
+  <node id="9582525930" lat="21.0070693" lon="105.8411267"/>
+  <node id="9582525931" lat="21.0070693" lon="105.8410823"/>
+  <node id="9582525932" lat="21.0071472" lon="105.8410821"/>
+  <node id="9582566200" lat="21.0060447" lon="105.8409498"/>
+  <node id="9582566201" lat="21.0058169" lon="105.8409538"/>
+  <node id="10126205553" lat="21.0073278" lon="105.8416606"/>
+  <node id="10126205554" lat="21.0072891" lon="105.8416416"/>
+  <node id="10126205555" lat="21.0072326" lon="105.8416353"/>
+  <node id="10126205556" lat="21.0071139" lon="105.8416308"/>
+  <node id="10126205557" lat="21.0067307" lon="105.8416290"/>
+  <node id="10126205558" lat="21.0060493" lon="105.8416128"/>
+  <node id="10126309007" lat="21.0072478" lon="105.8410766"/>
+  <node id="10126309008" lat="21.0071763" lon="105.8411515"/>
+  <node id="10126309009" lat="21.0071318" lon="105.8411967">
+    <tag k="railway" v="crossing"/>
+  </node>
+  <node id="10126309010" lat="21.0070819" lon="105.8412254"/>
+  <node id="10126309011" lat="21.0070322" lon="105.8412345"/>
+  <node id="10126309012" lat="21.0068562" lon="105.8412300"/>
+  <node id="10126309013" lat="21.0063778" lon="105.8412155"/>
+  <node id="10126309014" lat="21.0059601" lon="105.8412119"/>
+  <node id="10126309046" lat="21.0063239" lon="105.8412184">
+    <tag k="crossing:island" v="yes"/>
+    <tag k="crossing:markings" v="yes"/>
+    <tag k="crossing:signals" v="no"/>
+    <tag k="highway" v="crossing"/>
+  </node>
+  <node id="10686179422" lat="21.0063574" lon="105.8411827">
+    <tag k="railway" v="milestone"/>
+    <tag k="railway:position" v="2"/>
+  </node>
+  <node id="11079780294" lat="21.0069435" lon="105.8414059"/>
+  <node id="11079780295" lat="21.0059596" lon="105.8413946"/>
+  <node id="11101880560" lat="21.0065544" lon="105.8424851"/>
+  <node id="11101880561" lat="21.0065536" lon="105.8425372"/>
+  <node id="11101880562" lat="21.0065007" lon="105.8425364"/>
+  <node id="11101880563" lat="21.0064979" lon="105.8427392"/>
+  <node id="11101880564" lat="21.0064083" lon="105.8427378"/>
+  <node id="11101880565" lat="21.0064111" lon="105.8425300"/>
+  <node id="11101880566" lat="21.0061140" lon="105.8425254"/>
+  <node id="11101880567" lat="21.0061146" lon="105.8424779"/>
+  <node id="11101880568" lat="21.0064578" lon="105.8424843">
+    <tag k="entrance" v="yes"/>
+    <tag k="level" v="0"/>
+  </node>
+  <node id="11101880569" lat="21.0064572" lon="105.8425313"/>
+  <node id="11101880571" lat="21.0064544" lon="105.8427385"/>
+  <node id="11101880572" lat="21.0060456" lon="105.8424778"/>
+  <node id="11101880573" lat="21.0060413" lon="105.8427294"/>
+  <node id="11101880576" lat="21.0060300" lon="105.8421247"/>
+  <node id="11101880578" lat="21.0060265" lon="105.8424134"/>
+  <node id="11101880579" lat="21.0060257" lon="105.8424774"/>
+  <node id="11101880583" lat="21.0060059" lon="105.8424771"/>
+  <node id="11101880584" lat="21.0060016" lon="105.8427286"/>
+  <node id="11101880585" lat="21.0057701" lon="105.8427268"/>
+  <node id="11101880586" lat="21.0056671" lon="105.8417474"/>
+  <node id="11101880592" lat="21.0063271" lon="105.8421508"/>
+  <node id="11101880593" lat="21.0059245" lon="105.8418157"/>
+  <node id="11101880594" lat="21.0065711" lon="105.8418380"/>
+  <node id="11101880595" lat="21.0065667" lon="105.8421549"/>
+  <node id="11101880647" lat="21.0056797" lon="105.8424337"/>
+  <node id="11104946562" lat="21.0065959" lon="105.8426470">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946563" lat="21.0062954" lon="105.8426564">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946564" lat="21.0060981" lon="105.8426521">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946573" lat="21.0068549" lon="105.8426038">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946574" lat="21.0068546" lon="105.8426489">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946575" lat="21.0068542" lon="105.8427031">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946578" lat="21.0061769" lon="105.8425763">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946579" lat="21.0062637" lon="105.8425745">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946580" lat="21.0063504" lon="105.8425745">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946581" lat="21.0060944" lon="105.8425718">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104946582" lat="21.0061792" lon="105.8421485"/>
+  <node id="11104946583" lat="21.0061817" lon="105.8417768"/>
+  <node id="11104946584" lat="21.0063320" lon="105.8418341"/>
+  <node id="11104946585" lat="21.0061794" lon="105.8421263"/>
+  <node id="11104946586" lat="21.0058900" lon="105.8421231"/>
+  <node id="11104946587" lat="21.0059428" lon="105.8421237"/>
+  <node id="11104946588" lat="21.0059436" lon="105.8419589"/>
+  <node id="11104946589" lat="21.0063300" lon="105.8419663"/>
+  <node id="11104946590" lat="21.0061805" lon="105.8419627"/>
+  <node id="11104946591" lat="21.0063311" lon="105.8418948"/>
+  <node id="11104946592" lat="21.0061809" lon="105.8418924"/>
+  <node id="11104946593" lat="21.0064496" lon="105.8418362"/>
+  <node id="11104946594" lat="21.0064506" lon="105.8417851"/>
+  <node id="11104946595" lat="21.0061807" lon="105.8419260"/>
+  <node id="11104946596" lat="21.0063301" lon="105.8419767"/>
+  <node id="11104946597" lat="21.0061905" lon="105.8421480"/>
+  <node id="11104946598" lat="21.0063301" lon="105.8419595"/>
+  <node id="11104946599" lat="21.0061931" lon="105.8419572"/>
+  <node id="11104946600" lat="21.0061939" lon="105.8419004"/>
+  <node id="11104946601" lat="21.0063310" lon="105.8419026"/>
+  <node id="11104946602" lat="21.0061936" lon="105.8419740"/>
+  <node id="11104946603" lat="21.0061965" lon="105.8418310"/>
+  <node id="11104946604" lat="21.0061952" lon="105.8418847"/>
+  <node id="11104949305" lat="21.0063312" lon="105.8418874"/>
+  <node id="11104949306" lat="21.0062618" lon="105.8419293">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949307" lat="21.0062601" lon="105.8420629">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949308" lat="21.0061685" lon="105.8418305"/>
+  <node id="11104949309" lat="21.0059657" lon="105.8418269"/>
+  <node id="11104949310" lat="21.0059645" lon="105.8419494"/>
+  <node id="11104949311" lat="21.0061667" lon="105.8419522"/>
+  <node id="11104949312" lat="21.0061661" lon="105.8419733"/>
+  <node id="11104949313" lat="21.0061646" lon="105.8421159"/>
+  <node id="11104949314" lat="21.0059597" lon="105.8421134"/>
+  <node id="11104949315" lat="21.0059613" lon="105.8419708"/>
+  <node id="11104949316" lat="21.0060072" lon="105.8421470"/>
+  <node id="11104949317" lat="21.0058999" lon="105.8421450"/>
+  <node id="11104949318" lat="21.0058958" lon="105.8423999"/>
+  <node id="11104949319" lat="21.0060031" lon="105.8424019"/>
+  <node id="11104949320" lat="21.0061220" lon="105.8419217">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949321" lat="21.0060639" lon="105.8419202">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949322" lat="21.0061269" lon="105.8420664">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949323" lat="21.0060663" lon="105.8420682">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949324" lat="21.0059863" lon="105.8420691">
+    <tag k="leaf_type" v="broadleaved"/>
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949325" lat="21.0061464" lon="105.8418082">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949326" lat="21.0060922" lon="105.8418076">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949327" lat="21.0060369" lon="105.8418063">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949328" lat="21.0059827" lon="105.8418050">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949329" lat="21.0063250" lon="105.8418133">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949330" lat="21.0062784" lon="105.8418117">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949331" lat="21.0062396" lon="105.8418111">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949332" lat="21.0062009" lon="105.8418105">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949333" lat="21.0059145" lon="105.8421856">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949334" lat="21.0059153" lon="105.8422451">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949335" lat="21.0059153" lon="105.8423029">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949336" lat="21.0059136" lon="105.8423660">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949337" lat="21.0059726" lon="105.8423362">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949338" lat="21.0059768" lon="105.8422442">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949339" lat="21.0068484" lon="105.8425513">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949340" lat="21.0067617" lon="105.8425513">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949341" lat="21.0066749" lon="105.8425531">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949342" lat="21.0065924" lon="105.8425486">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949343" lat="21.0067846" lon="105.8427149">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949344" lat="21.0067223" lon="105.8427126">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949345" lat="21.0066657" lon="105.8427134">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949346" lat="21.0066040" lon="105.8427126">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949347" lat="21.0061009" lon="105.8427070">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949348" lat="21.0061611" lon="105.8427092">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949349" lat="21.0062439" lon="105.8427070">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11104949350" lat="21.0063190" lon="105.8427092">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601175" lat="21.0061884" lon="105.8418582">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <node id="11107601176" lat="21.0063421" lon="105.8418597">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <node id="11107601177" lat="21.0063414" lon="105.8419325">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <node id="11107601178" lat="21.0062608" lon="105.8419717">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <node id="11107601179" lat="21.0061020" lon="105.8421375">
+    <tag k="amenity" v="bench"/>
+  </node>
+  <node id="11107601180" lat="21.0060258" lon="105.8417113">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601181" lat="21.0061139" lon="105.8417483">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601182" lat="21.0061806" lon="105.8416909">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601183" lat="21.0062688" lon="105.8417496">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601184" lat="21.0063414" lon="105.8416935">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601185" lat="21.0064284" lon="105.8417534">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601186" lat="21.0065308" lon="105.8417037">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601187" lat="21.0066368" lon="105.8417573">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601188" lat="21.0065705" lon="105.8418985"/>
+  <node id="11107601189" lat="21.0065694" lon="105.8419707"/>
+  <node id="11107601190" lat="21.0063478" lon="105.8419563">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601191" lat="21.0065490" lon="105.8419489">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601192" lat="21.0067199" lon="105.8421574"/>
+  <node id="11107601193" lat="21.0067242" lon="105.8417935"/>
+  <node id="11107601194" lat="21.0067229" lon="105.8419019"/>
+  <node id="11107601195" lat="21.0067221" lon="105.8419733"/>
+  <node id="11107601196" lat="21.0067150" lon="105.8418402"/>
+  <node id="11107601197" lat="21.0067142" lon="105.8418948"/>
+  <node id="11107601198" lat="21.0065703" lon="105.8418925"/>
+  <node id="11107601199" lat="21.0067131" lon="105.8419059"/>
+  <node id="11107601200" lat="21.0067123" lon="105.8419683"/>
+  <node id="11107601201" lat="21.0065694" lon="105.8419662"/>
+  <node id="11107601202" lat="21.0065702" lon="105.8419038"/>
+  <node id="11107601203" lat="21.0067121" lon="105.8419783"/>
+  <node id="11107601204" lat="21.0067100" lon="105.8421569"/>
+  <node id="11107601505" lat="21.0065689" lon="105.8419763"/>
+  <node id="11107601506" lat="21.0066828" lon="105.8418186">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601507" lat="21.0066362" lon="105.8418170">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601508" lat="21.0065974" lon="105.8418164">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601509" lat="21.0065587" lon="105.8418158">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601510" lat="21.0066317" lon="105.8418622">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601511" lat="21.0066598" lon="105.8419341">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601512" lat="21.0066448" lon="105.8419964">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601513" lat="21.0066448" lon="105.8420607">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601514" lat="21.0066428" lon="105.8421326">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601515" lat="21.0065576" lon="105.8420575">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601516" lat="21.0067441" lon="105.8418389">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601517" lat="21.0067408" lon="105.8421258">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601518" lat="21.0067434" lon="105.8419039">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601519" lat="21.0067426" lon="105.8419688">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107601520" lat="21.0067417" lon="105.8420455">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107781296" lat="21.0059680" lon="105.8426931">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107781297" lat="21.0059029" lon="105.8426941">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107781298" lat="21.0058318" lon="105.8426931">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107781299" lat="21.0057467" lon="105.8426941">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11107781300" lat="21.0056665" lon="105.8426941">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11169867112" lat="21.0072944" lon="105.8416848"/>
+  <node id="11169867114" lat="21.0070238" lon="105.8416526"/>
+  <node id="11169867130" lat="21.0071079" lon="105.8421752"/>
+  <node id="11169867131" lat="21.0071981" lon="105.8425445"/>
+  <node id="11178807921" lat="21.0057138" lon="105.8421104">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807922" lat="21.0057147" lon="105.8421879">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807923" lat="21.0057121" lon="105.8422619">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807924" lat="21.0067537" lon="105.8422375">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807925" lat="21.0067632" lon="105.8423881">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807926" lat="21.0068633" lon="105.8423064">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807927" lat="21.0067971" lon="105.8418175">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807928" lat="21.0068611" lon="105.8418581">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807929" lat="21.0069142" lon="105.8418987">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807930" lat="21.0069479" lon="105.8419447">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807931" lat="21.0069807" lon="105.8419880">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807932" lat="21.0070144" lon="105.8420277">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807933" lat="21.0070346" lon="105.8420818">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807934" lat="21.0073739" lon="105.8419790">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807935" lat="21.0071826" lon="105.8420713">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178807936" lat="21.0071485" lon="105.8417226">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811437" lat="21.0072447" lon="105.8417140">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811438" lat="21.0073318" lon="105.8417591">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811439" lat="21.0067400" lon="105.8416969">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811440" lat="21.0068460" lon="105.8417505">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811441" lat="21.0070246" lon="105.8418645"/>
+  <node id="11178811442" lat="21.0071368" lon="105.8418677"/>
+  <node id="11178811443" lat="21.0071578" lon="105.8423484"/>
+  <node id="11178811444" lat="21.0072059" lon="105.8423462"/>
+  <node id="11178811445" lat="21.0072149" lon="105.8425190"/>
+  <node id="11178811446" lat="21.0072770" lon="105.8425791"/>
+  <node id="11178811447" lat="21.0073291" lon="105.8426048"/>
+  <node id="11178811497" lat="21.0056109" lon="105.8422396">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811498" lat="21.0056098" lon="105.8423097">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811499" lat="21.0056087" lon="105.8423799">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811500" lat="21.0056119" lon="105.8421758">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811501" lat="21.0056133" lon="105.8420852">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811502" lat="21.0056147" lon="105.8419958">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811503" lat="21.0056160" lon="105.8419141">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11178811504" lat="21.0056175" lon="105.8418197">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11179121041" lat="21.0056031" lon="105.8416821">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11180381344" lat="21.0071031" lon="105.8427315">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11180381345" lat="21.0071037" lon="105.8426345">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11180381346" lat="21.0071042" lon="105.8425375">
+    <tag k="natural" v="tree"/>
+  </node>
+  <node id="11180381352" lat="21.0073086" lon="105.8426518"/>
+  <node id="11180381356" lat="21.0071790" lon="105.8424769"/>
+  <node id="11180381357" lat="21.0072171" lon="105.8426080"/>
+  <node id="11180381359" lat="21.0073574" lon="105.8417284"/>
+  <node id="11180381363" lat="21.0072311" lon="105.8426881"/>
+  <node id="11180381366" lat="21.0073746" lon="105.8427325"/>
+  <node id="11180381382" lat="21.0071202" lon="105.8423603"/>
+  <node id="11183802097" lat="21.0071903" lon="105.8425788"/>
+  <node id="11183802098" lat="21.0071196" lon="105.8425785"/>
+  <node id="11185061826" lat="21.0062348" lon="105.8424801">
+    <tag k="entrance" v="yes"/>
+    <tag k="level" v="0"/>
+  </node>
+  <node id="11185061827" lat="21.0064433" lon="105.8421528">
+    <tag k="entrance" v="yes"/>
+    <tag k="level" v="0"/>
+  </node>
+  <node id="11185083444" lat="21.0058150" lon="105.8423645">
+    <tag k="email" v="sem@hust.edu.vn"/>
+    <tag k="faculty" v="economics"/>
+    <tag k="level" v="2"/>
+    <tag k="name" v="Trường Kinh tế"/>
+    <tag k="name:en" v="School of Economics and Management"/>
+    <tag k="office" v="university"/>
+    <tag k="old_name" v="Viện Kinh tế và Quản lý"/>
+    <tag k="operator" v="Đại học Bách khoa Hà Nội"/>
+    <tag k="phone" v="+84 24 38 692 304"/>
+    <tag k="website" v="https://sem.hust.edu.vn/"/>
+  </node>
+  <node id="11186157239" lat="21.0064484" lon="105.8418966"/>
+  <node id="11186157240" lat="21.0064470" lon="105.8419684"/>
+  <node id="11187188353" lat="21.0070338" lon="105.8408261"/>
+  <node id="11187188358" lat="21.0072013" lon="105.8410655"/>
+  <node id="11187188359" lat="21.0070690" lon="105.8409082"/>
+  <node id="11187188365" lat="21.0067497" lon="105.8408444"/>
+  <node id="11187188366" lat="21.0067652" lon="105.8408801"/>
+  <node id="11187188367" lat="21.0068033" lon="105.8409018"/>
+  <node id="11187188368" lat="21.0068490" lon="105.8408991"/>
+  <node id="11187188369" lat="21.0068926" lon="105.8408789"/>
+  <node id="11188251321" lat="21.0057025" lon="105.8427260"/>
+  <node id="11188251323" lat="21.0059103" lon="105.8417513"/>
+  <node id="11188251324" lat="21.0059102" lon="105.8417778"/>
+  <node id="11188251325" lat="21.0060054" lon="105.8417994"/>
+  <node id="11188251326" lat="21.0061815" lon="105.8418019"/>
+  <node id="11188251327" lat="21.0067239" lon="105.8418160"/>
+  <node id="11188251328" lat="21.0067361" lon="105.8418161"/>
+  <node id="11188251329" lat="21.0059438" lon="105.8417800"/>
+  <node id="11188251330" lat="21.0060226" lon="105.8427291"/>
+  <node id="11188251331" lat="21.0056871" lon="105.8417608"/>
+  <node id="11188251332" lat="21.0059102" lon="105.8417647"/>
+  <node id="11188251333" lat="21.0060024" lon="105.8418107"/>
+  <node id="11188251334" lat="21.0061814" lon="105.8418143"/>
+  <node id="11188251335" lat="21.0064499" lon="105.8418212"/>
+  <node id="11188251336" lat="21.0067238" lon="105.8418282"/>
+  <node id="11188259037" lat="21.0059438" lon="105.8417682"/>
+  <node id="11188259038" lat="21.0056872" lon="105.8417477"/>
+  <node id="11188259039" lat="21.0056589" lon="105.8424334"/>
+  <node id="11335544612" lat="21.0069700" lon="105.8408191"/>
+  <node id="11335544613" lat="21.0072027" lon="105.8411035"/>
+  <node id="11770725987" lat="21.0057717" lon="105.8424448">
+    <tag k="entrance" v="yes"/>
+    <tag k="level" v="0"/>
+  </node>
+  <node id="12353733517" lat="21.0067470" lon="105.8409109"/>
+  <node id="12353733520" lat="21.0071490" lon="105.8411370">
+    <tag k="addr:housenumber" v="2"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12353733521" lat="21.0070098" lon="105.8411054">
+    <tag k="addr:housenumber" v="4"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12353733522" lat="21.0069589" lon="105.8413234"/>
+  <node id="12353733523" lat="21.0069654" lon="105.8411458"/>
+  <node id="12353733524" lat="21.0069610" lon="105.8412331"/>
+  <node id="12353733525" lat="21.0069012" lon="105.8410961">
+    <tag k="addr:housenumber" v="6"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12353733526" lat="21.0068261" lon="105.8410962">
+    <tag k="addr:housenumber" v="8"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12353733529" lat="21.0064208" lon="105.8408592"/>
+  <node id="12353733530" lat="21.0061633" lon="105.8408499"/>
+  <node id="12353733531" lat="21.0064105" lon="105.8410383"/>
+  <node id="12357563192" lat="21.0066452" lon="105.8410837">
+    <tag k="addr:housenumber" v="12"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563193" lat="21.0064755" lon="105.8410749">
+    <tag k="addr:housenumber" v="16"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563194" lat="21.0065619" lon="105.8410705">
+    <tag k="addr:housenumber" v="14"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563195" lat="21.0057352" lon="105.8411396"/>
+  <node id="12357563196" lat="21.0057351" lon="105.8410419"/>
+  <node id="12357563197" lat="21.0058586" lon="105.8410906">
+    <tag k="addr:housenumber" v="20"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563198" lat="21.0057944" lon="105.8410896">
+    <tag k="addr:housenumber" v="22"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563199" lat="21.0057627" lon="105.8410856">
+    <tag k="addr:housenumber" v="24"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357563200" lat="21.0056553" lon="105.8410945">
+    <tag k="addr:housenumber" v="26A"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357594701" lat="21.0056089" lon="105.8410969">
+    <tag k="addr:housenumber" v="26B"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12357594702" lat="21.0057025" lon="105.8410970">
+    <tag k="addr:housenumber" v="26"/>
+    <tag k="addr:street" v="Đường Giải Phóng"/>
+  </node>
+  <node id="12553823363" lat="21.0073698" lon="105.8414962"/>
+  <node id="13266929121" lat="21.0070840" lon="105.8422363"/>
+  <node id="13266929122" lat="21.0070709" lon="105.8421144"/>
+  <node id="13266929123" lat="21.0070233" lon="105.8419998"/>
+  <node id="13266929124" lat="21.0069756" lon="105.8419134"/>
+  <node id="13266929125" lat="21.0069289" lon="105.8418555"/>
+  <node id="13266929126" lat="21.0068697" lon="105.8418275"/>
+  <node id="13266971705" lat="21.0069317" lon="105.8421892"/>
+  <node id="13266971706" lat="21.0068526" lon="105.8421886"/>
+  <node id="13266971707" lat="21.0067333" lon="105.8420754"/>
+  <node id="13266971710" lat="21.0066083" lon="105.8423296">
+    <tag k="email" v="hsv@hust.edu.vn"/>
+    <tag k="level" v="1"/>
+    <tag k="name" v="Đoàn Thanh niên Đại học Bách khoa Hà Nội"/>
+    <tag k="name:en" v="HUST Youth Union"/>
+    <tag k="office" v="university"/>
+    <tag k="operator" v="Đại học Bách khoa Hà Nội"/>
+    <tag k="website" v="https://svbk.hust.edu.vn"/>
+  </node>
+  <node id="13700199490" lat="21.0071697" lon="105.8411451"/>
+  <node id="13700199491" lat="21.0070454" lon="105.8412220"/>
+  <node id="13700199492" lat="21.0070398" lon="105.8416418"/>
+  <node id="13700199493" lat="21.0073264" lon="105.8416857"/>
+  <node id="13700201103" lat="21.0072217" lon="105.8416479"/>
+  <node id="13700201104" lat="21.0070867" lon="105.8412139"/>
+  <way id="136258914">
+    <nd ref="1495022756"/>
+    <nd ref="2499827549"/>
+    <nd ref="6601172990"/>
+    <nd ref="1495022754"/>
+    <nd ref="5718888807"/>
+    <nd ref="1495022753"/>
+    <nd ref="1495022752"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed:type" v="VN:urban"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="sidewalk:both:surface" v="paving_stones"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="156006453">
+    <nd ref="436170718"/>
+    <nd ref="1755146730"/>
+    <nd ref="6601256803"/>
+    <nd ref="1755146736"/>
+    <nd ref="1755146740"/>
+    <nd ref="10108025391"/>
+    <nd ref="443770462"/>
+    <tag k="highway" v="primary_link"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="158465666">
+    <nd ref="1706569255"/>
+    <nd ref="7668359987"/>
+    <nd ref="1706569405"/>
+    <nd ref="11107601192"/>
+    <nd ref="11107601204"/>
+    <nd ref="11101880595"/>
+    <nd ref="11185061827"/>
+    <nd ref="11101880592"/>
+    <nd ref="11104946597"/>
+    <nd ref="11104946582"/>
+    <nd ref="1706569275"/>
+    <nd ref="7668352984"/>
+    <nd ref="7668359985"/>
+    <nd ref="7668532068"/>
+    <nd ref="1706569349"/>
+    <nd ref="11101880567"/>
+    <nd ref="11185061826"/>
+    <nd ref="11101880568"/>
+    <nd ref="11101880560"/>
+    <nd ref="1706569255"/>
+    <tag k="building" v="university"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="name" v="C2"/>
+  </way>
+  <way id="158465672">
+    <nd ref="1706569292"/>
+    <nd ref="11180381375"/>
+    <nd ref="11180381381"/>
+    <nd ref="11180381377"/>
+    <nd ref="11180381378"/>
+    <nd ref="11180381379"/>
+    <nd ref="11180381376"/>
+    <nd ref="1706569361"/>
+    <nd ref="1706569254"/>
+    <nd ref="7668352976"/>
+    <nd ref="7668352975"/>
+    <nd ref="7668408795"/>
+    <nd ref="7668352978"/>
+    <nd ref="7668352977"/>
+    <nd ref="11104946570"/>
+    <nd ref="11101880555"/>
+    <nd ref="7668352979"/>
+    <nd ref="7668352980"/>
+    <nd ref="11101880556"/>
+    <nd ref="7668352981"/>
+    <nd ref="7668352983"/>
+    <nd ref="11101880552"/>
+    <nd ref="11104946572"/>
+    <nd ref="7668352982"/>
+    <nd ref="7668352974"/>
+    <nd ref="7668359986"/>
+    <nd ref="7668359988"/>
+    <nd ref="7668352973"/>
+    <nd ref="7668352972"/>
+    <nd ref="1706569354"/>
+    <nd ref="7668352971"/>
+    <nd ref="7668352970"/>
+    <nd ref="1706569292"/>
+    <tag k="building" v="university"/>
+    <tag k="image" v="https://xdcs.cdnchinhphu.vn/446259493575335936/2023/2/11/bk-16760843813451594096492.jpg"/>
+    <tag k="name" v="C1"/>
+  </way>
+  <way id="158465683">
+    <nd ref="1706569258"/>
+    <nd ref="11101880593"/>
+    <nd ref="7668532062"/>
+    <nd ref="7668532063"/>
+    <nd ref="11104946586"/>
+    <nd ref="7668532067"/>
+    <nd ref="7668532066"/>
+    <nd ref="1706569367"/>
+    <nd ref="1706569357"/>
+    <nd ref="11770725987"/>
+    <nd ref="1706569311"/>
+    <nd ref="7668532065"/>
+    <nd ref="7668532064"/>
+    <nd ref="11188251324"/>
+    <nd ref="1706569258"/>
+    <tag k="building" v="university"/>
+    <tag k="building:levels" v="4"/>
+    <tag k="name" v="C9"/>
+  </way>
+  <way id="179997645">
+    <nd ref="1904409159"/>
+    <nd ref="11180381352"/>
+    <nd ref="7984241342"/>
+    <nd ref="8137323544"/>
+    <nd ref="443770467"/>
+    <tag k="highway" v="service"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="391133906">
+    <nd ref="1497969796"/>
+    <nd ref="98024389"/>
+    <nd ref="443766296"/>
+    <nd ref="1495022753"/>
+    <tag k="electrified" v="no"/>
+    <tag k="gauge" v="1000"/>
+    <tag k="maxspeed" v="100"/>
+    <tag k="name" v="Đường sắt Bắc–Nam"/>
+    <tag k="name:fr" v="Chemin de fer Nord-Sud"/>
+    <tag k="name:ja" v="南北鉄道"/>
+    <tag k="passenger_lines" v="1"/>
+    <tag k="railway" v="rail"/>
+    <tag k="usage" v="main"/>
+  </way>
+  <way id="593642478">
+    <nd ref="5684247715"/>
+    <nd ref="5718888806"/>
+    <nd ref="5662903997"/>
+    <nd ref="10126309046"/>
+    <nd ref="5662903998"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lane_markings" v="no"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed:type" v="VN:urban"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="596788386">
+    <nd ref="8018034356"/>
+    <nd ref="8018034357"/>
+    <nd ref="8018034358"/>
+    <nd ref="8018034359"/>
+    <nd ref="8018034360"/>
+    <nd ref="8018034361"/>
+    <nd ref="2294884803"/>
+    <nd ref="11083505897"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed:type" v="VN:urban"/>
+    <tag k="name" v="Ngõ 24 Giải Phóng"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="sidewalk:both:surface" v="paving_stones"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="601861003">
+    <nd ref="9582189351"/>
+    <nd ref="5718888806"/>
+    <nd ref="12357563195"/>
+    <nd ref="5718888805"/>
+    <nd ref="6689500341"/>
+    <tag k="highway" v="service"/>
+    <tag k="moped" v="yes"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="motorcycle" v="yes"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="685021659">
+    <nd ref="1495022753"/>
+    <nd ref="10126309009"/>
+    <nd ref="8137323540"/>
+    <nd ref="7619993860"/>
+    <nd ref="7619992564"/>
+    <nd ref="7619994638"/>
+    <nd ref="10686179422"/>
+    <nd ref="5662903997"/>
+    <nd ref="7619994338"/>
+    <nd ref="6689500340"/>
+    <nd ref="7619993040"/>
+    <nd ref="7619970607"/>
+    <nd ref="10130399540"/>
+    <nd ref="104782505"/>
+    <nd ref="10130399549"/>
+    <nd ref="7619992831"/>
+    <nd ref="13015219627"/>
+    <nd ref="5835713070"/>
+    <tag k="electrified" v="no"/>
+    <tag k="gauge" v="1000"/>
+    <tag k="maxspeed" v="100"/>
+    <tag k="name" v="Đường sắt Bắc–Nam"/>
+    <tag k="name:fr" v="Chemin de fer Nord-Sud"/>
+    <tag k="name:ja" v="南北鉄道"/>
+    <tag k="passenger_lines" v="1"/>
+    <tag k="railway" v="rail"/>
+    <tag k="usage" v="main"/>
+  </way>
+  <way id="702919609">
+    <nd ref="436170718"/>
+    <nd ref="12553823363"/>
+    <nd ref="10108025390"/>
+    <nd ref="1755146742"/>
+    <tag k="foot" v="no"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="3"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="name:en" v="Giai Phong Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="no"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="711379743">
+    <nd ref="1495022752"/>
+    <nd ref="12353733522"/>
+    <nd ref="5662903998"/>
+    <nd ref="6601172989"/>
+    <nd ref="8340838066"/>
+    <nd ref="6688326498"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed" v="60"/>
+    <tag k="maxspeed:type" v="sign"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="name:en" v="Giai Phong Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="sidewalk:right:surface" v="paving_stones"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="821287771">
+    <nd ref="7668359986"/>
+    <nd ref="1706569255"/>
+    <nd ref="7668359987"/>
+    <nd ref="7668359988"/>
+    <nd ref="7668359986"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="level" v="2"/>
+  </way>
+  <way id="821304200">
+    <nd ref="1706569349"/>
+    <nd ref="11101880572"/>
+    <nd ref="11101880579"/>
+    <nd ref="11101880583"/>
+    <nd ref="7668532066"/>
+    <nd ref="7668532067"/>
+    <nd ref="11101880578"/>
+    <nd ref="7668532068"/>
+    <nd ref="1706569349"/>
+    <tag k="building" v="yes"/>
+    <tag k="building:levels" v="2"/>
+    <tag k="level" v="2"/>
+  </way>
+  <way id="832454953">
+    <nd ref="6352370296"/>
+    <nd ref="11079780295"/>
+    <nd ref="11079780294"/>
+    <nd ref="444240487"/>
+    <tag k="admin_level" v="6"/>
+    <tag k="boundary" v="administrative"/>
+  </way>
+  <way id="838425491">
+    <nd ref="1494034249"/>
+    <nd ref="6617184332"/>
+    <nd ref="8340858386"/>
+    <nd ref="84832232"/>
+    <nd ref="6601172988"/>
+    <nd ref="436170718"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxheight" v="4.5"/>
+    <tag k="maxspeed:type" v="VN:urban"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="name:en" v="Giai Phong Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="sidewalk:right:surface" v="paving_stones"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="856290144">
+    <nd ref="8407730172"/>
+    <nd ref="11188259038"/>
+    <nd ref="11188251331"/>
+    <nd ref="11101880647"/>
+    <nd ref="11107781301"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="863044702">
+    <nd ref="6601256829"/>
+    <nd ref="6601172990"/>
+    <nd ref="8040029471"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="863044703">
+    <nd ref="8040029471"/>
+    <nd ref="8040029472"/>
+    <tag k="access" v="yes"/>
+    <tag k="handrail" v="yes"/>
+    <tag k="highway" v="steps"/>
+    <tag k="incline" v="down"/>
+    <tag k="ramp" v="yes"/>
+  </way>
+  <way id="863044704">
+    <nd ref="8040029472"/>
+    <nd ref="8040029473"/>
+    <tag k="highway" v="footway"/>
+    <tag k="layer" v="-1"/>
+    <tag k="tunnel" v="yes"/>
+  </way>
+  <way id="863044705">
+    <nd ref="8040029473"/>
+    <nd ref="8040029474"/>
+    <tag k="handrail" v="yes"/>
+    <tag k="highway" v="steps"/>
+    <tag k="incline" v="up"/>
+    <tag k="ramp" v="yes"/>
+  </way>
+  <way id="863044706">
+    <nd ref="8040029474"/>
+    <nd ref="1755146736"/>
+    <nd ref="6601172986"/>
+    <tag k="bicycle" v="designated"/>
+    <tag k="crossing" v="traffic_signals"/>
+    <tag k="crossing:markings" v="zebra"/>
+    <tag k="cycleway" v="crossing"/>
+    <tag k="foot" v="designated"/>
+    <tag k="highway" v="cycleway"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="905363915">
+    <nd ref="11280657890"/>
+    <nd ref="8407730154"/>
+    <nd ref="11101876401"/>
+    <nd ref="8407730155"/>
+    <nd ref="11184994351"/>
+    <nd ref="8407730156"/>
+    <nd ref="10126209678"/>
+    <nd ref="11180381358"/>
+    <nd ref="8407730157"/>
+    <nd ref="7984241344"/>
+    <nd ref="11180381384"/>
+    <nd ref="8407730158"/>
+    <nd ref="11180381363"/>
+    <nd ref="1904409159"/>
+    <nd ref="11180381357"/>
+    <nd ref="11169867131"/>
+    <nd ref="11180381356"/>
+    <nd ref="8407730159"/>
+    <nd ref="11169867130"/>
+    <nd ref="8407730160"/>
+    <nd ref="8407730161"/>
+    <nd ref="8407730162"/>
+    <nd ref="8407730163"/>
+    <nd ref="8407730164"/>
+    <nd ref="8407730165"/>
+    <nd ref="11107601193"/>
+    <nd ref="11104946594"/>
+    <nd ref="11104946583"/>
+    <nd ref="8407730166"/>
+    <nd ref="8407730167"/>
+    <nd ref="8407730168"/>
+    <nd ref="8407730169"/>
+    <nd ref="8407730172"/>
+    <nd ref="11101880639"/>
+    <nd ref="11101880641"/>
+    <nd ref="11101880643"/>
+    <nd ref="11101880645"/>
+    <nd ref="11182952756"/>
+    <nd ref="8407730170"/>
+    <tag k="highway" v="service"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="962177672">
+    <nd ref="1755146759"/>
+    <nd ref="12925548508"/>
+    <nd ref="1495022752"/>
+    <tag k="highway" v="primary"/>
+    <tag k="lanes" v="4"/>
+    <tag k="lit" v="yes"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="name:en" v="Giai Phong Road"/>
+    <tag k="oneway" v="yes"/>
+    <tag k="sidewalk" v="right"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1023619578">
+    <nd ref="5662903993"/>
+    <nd ref="5662903992"/>
+    <nd ref="9439560324"/>
+    <nd ref="9439560331"/>
+    <nd ref="9439560325"/>
+    <nd ref="9439560326"/>
+    <nd ref="9439560327"/>
+    <nd ref="9439560328"/>
+    <nd ref="9439560329"/>
+    <nd ref="9439560330"/>
+    <nd ref="5662903993"/>
+    <tag k="landuse" v="commercial"/>
+  </way>
+  <way id="1023619579">
+    <nd ref="5684247716"/>
+    <nd ref="12353733530"/>
+    <nd ref="12353733529"/>
+    <nd ref="9439560331"/>
+    <nd ref="12353733531"/>
+    <nd ref="5684247715"/>
+    <tag k="highway" v="service"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1040765157">
+    <nd ref="9582523181"/>
+    <nd ref="9582523184"/>
+    <nd ref="9582523185"/>
+    <nd ref="9582523186"/>
+    <nd ref="9582523181"/>
+    <tag k="building" v="yes"/>
+    <tag k="import" v="grabremote"/>
+  </way>
+  <way id="1040765168">
+    <nd ref="9582525932"/>
+    <nd ref="9582525929"/>
+    <nd ref="9582525930"/>
+    <nd ref="9582525931"/>
+    <nd ref="9582525932"/>
+    <tag k="building" v="yes"/>
+    <tag k="import" v="grabremote"/>
+  </way>
+  <way id="1040770332">
+    <nd ref="9582566203"/>
+    <nd ref="9582566200"/>
+    <nd ref="9582566201"/>
+    <nd ref="9582566202"/>
+    <nd ref="9582566203"/>
+    <tag k="building" v="yes"/>
+    <tag k="import" v="grabremote"/>
+  </way>
+  <way id="1106598506">
+    <nd ref="8040029474"/>
+    <nd ref="10126205553"/>
+    <nd ref="10126205554"/>
+    <nd ref="10126205555"/>
+    <nd ref="10126205556"/>
+    <nd ref="10126205557"/>
+    <nd ref="10126205558"/>
+    <nd ref="10126205560"/>
+    <nd ref="11182952755"/>
+    <nd ref="10126205561"/>
+    <nd ref="11179121093"/>
+    <nd ref="10126205559"/>
+    <nd ref="10126209758"/>
+    <nd ref="10126209770"/>
+    <nd ref="10126205562"/>
+    <nd ref="11655843015"/>
+    <nd ref="10126205563"/>
+    <nd ref="10126209757"/>
+    <nd ref="10126205564"/>
+    <nd ref="10126209756"/>
+    <nd ref="10126205565"/>
+    <nd ref="10126205566"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1106598515">
+    <nd ref="8040029474"/>
+    <nd ref="8137323541"/>
+    <nd ref="8137323542"/>
+    <nd ref="8137323543"/>
+    <nd ref="8137323544"/>
+    <nd ref="8137323545"/>
+    <nd ref="8137323546"/>
+    <nd ref="8137323547"/>
+    <nd ref="8137323548"/>
+    <nd ref="8137323549"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1107104322">
+    <nd ref="8040029471"/>
+    <nd ref="10126309007"/>
+    <nd ref="10126309008"/>
+    <nd ref="10126309009"/>
+    <nd ref="10126309010"/>
+    <nd ref="10126309011"/>
+    <nd ref="12353733524"/>
+    <nd ref="10126309012"/>
+    <nd ref="10126309013"/>
+    <nd ref="10126309046"/>
+    <nd ref="10126309014"/>
+    <nd ref="10126309015"/>
+    <nd ref="10126309044"/>
+    <nd ref="10126309016"/>
+    <nd ref="10126309043"/>
+    <nd ref="10130399530"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+    <tag k="lit" v="yes"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1107305098">
+    <nd ref="11335544619"/>
+    <nd ref="11335544621"/>
+    <nd ref="11335544620"/>
+    <nd ref="8130257737"/>
+    <nd ref="9120223576"/>
+    <nd ref="8130257738"/>
+    <nd ref="8040029471"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1189683385">
+    <nd ref="1706569276"/>
+    <nd ref="11224700082"/>
+    <nd ref="11224700081"/>
+    <nd ref="1706569335"/>
+    <nd ref="7222683783"/>
+    <nd ref="11296954571"/>
+    <nd ref="11830396487"/>
+    <nd ref="11830396488"/>
+    <nd ref="1706569342"/>
+    <nd ref="1706569298"/>
+    <nd ref="11296954572"/>
+    <nd ref="1706569260"/>
+    <nd ref="11222754970"/>
+    <nd ref="11222754969"/>
+    <nd ref="11222754966"/>
+    <nd ref="1706569264"/>
+    <nd ref="13266929118"/>
+    <nd ref="1706569330"/>
+    <nd ref="2266120491"/>
+    <nd ref="8016235099"/>
+    <nd ref="7702476980"/>
+    <nd ref="7702492885"/>
+    <nd ref="7702476984"/>
+    <nd ref="7702476983"/>
+    <nd ref="1706569262"/>
+    <nd ref="13266929119"/>
+    <nd ref="11393648044"/>
+    <nd ref="1706569341"/>
+    <nd ref="11393648056"/>
+    <nd ref="11400065156"/>
+    <nd ref="11400065159"/>
+    <nd ref="11393648053"/>
+    <nd ref="11393668774"/>
+    <nd ref="13266929103"/>
+    <nd ref="13266929104"/>
+    <nd ref="7966635637"/>
+    <nd ref="11182952757"/>
+    <nd ref="11169867114"/>
+    <nd ref="7984241334"/>
+    <nd ref="11169867112"/>
+    <nd ref="11180381359"/>
+    <nd ref="1706569322"/>
+    <nd ref="11180381360"/>
+    <nd ref="11169867113"/>
+    <nd ref="11178811448"/>
+    <nd ref="7984241342"/>
+    <nd ref="11180381364"/>
+    <nd ref="11180381362"/>
+    <nd ref="11180381374"/>
+    <nd ref="7984241345"/>
+    <nd ref="1706569263"/>
+    <nd ref="1706569323"/>
+    <nd ref="1706569340"/>
+    <nd ref="1706569321"/>
+    <nd ref="7190777926"/>
+    <nd ref="11101880678"/>
+    <nd ref="1706569285"/>
+    <nd ref="11101880677"/>
+    <nd ref="1706569276"/>
+  </way>
+  <way id="1196399772">
+    <nd ref="11101880560"/>
+    <nd ref="11101880561"/>
+    <nd ref="11101880562"/>
+    <nd ref="11101880563"/>
+    <nd ref="11101880571"/>
+    <nd ref="11101880564"/>
+    <nd ref="11101880565"/>
+    <nd ref="11101880566"/>
+    <nd ref="11101880567"/>
+    <nd ref="11185061826"/>
+    <nd ref="11101880568"/>
+    <nd ref="11101880560"/>
+    <tag k="area" v="yes"/>
+    <tag k="highway" v="pedestrian"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1196399773">
+    <nd ref="11101880568"/>
+    <nd ref="11101880569"/>
+    <tag k="highway" v="steps"/>
+  </way>
+  <way id="1196399774">
+    <nd ref="11101880569"/>
+    <nd ref="11101880571"/>
+    <nd ref="11182952818"/>
+    <nd ref="11101880570"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196399775">
+    <nd ref="11101880572"/>
+    <nd ref="11101880573"/>
+    <nd ref="11101880564"/>
+    <nd ref="11101880565"/>
+    <nd ref="11101880566"/>
+    <nd ref="11101880567"/>
+    <nd ref="11101880572"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196399776">
+    <nd ref="11101880553"/>
+    <nd ref="11101880574"/>
+    <nd ref="11101880563"/>
+    <nd ref="11101880562"/>
+    <nd ref="11101880561"/>
+    <nd ref="11101880560"/>
+    <nd ref="1706569255"/>
+    <nd ref="7668359986"/>
+    <nd ref="7668352974"/>
+    <nd ref="7668352982"/>
+    <nd ref="11104946572"/>
+    <nd ref="11101880552"/>
+    <nd ref="11101880553"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196399778">
+    <nd ref="11101880579"/>
+    <nd ref="11188251330"/>
+    <nd ref="11182952817"/>
+    <nd ref="11101880577"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196399779">
+    <nd ref="11101880576"/>
+    <nd ref="11101880578"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196399780">
+    <nd ref="11101880578"/>
+    <nd ref="11101880579"/>
+    <tag k="highway" v="footway"/>
+    <tag k="layer" v="-1"/>
+    <tag k="tunnel" v="building_passage"/>
+  </way>
+  <way id="1196399782">
+    <nd ref="11101880583"/>
+    <nd ref="11101880584"/>
+    <nd ref="11101880585"/>
+    <nd ref="1706569357"/>
+    <nd ref="1706569367"/>
+    <nd ref="7668532066"/>
+    <nd ref="11101880583"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196399783">
+    <nd ref="11101880586"/>
+    <nd ref="11101880587"/>
+    <nd ref="11101880588"/>
+    <nd ref="11101880590"/>
+    <nd ref="11101880589"/>
+    <nd ref="11188259039"/>
+    <nd ref="11101880586"/>
+    <tag k="access" v="private"/>
+    <tag k="amenity" v="parking"/>
+    <tag k="parking" v="surface"/>
+  </way>
+  <way id="1196399801">
+    <nd ref="11101880647"/>
+    <nd ref="11188259039"/>
+    <nd ref="11101880651"/>
+    <nd ref="11101880650"/>
+    <nd ref="11101880649"/>
+    <nd ref="11101880648"/>
+    <tag k="highway" v="service"/>
+    <tag k="service" v="parking_aisle"/>
+  </way>
+  <way id="1196812862">
+    <nd ref="11104946582"/>
+    <nd ref="11104946585"/>
+    <nd ref="11104946590"/>
+    <nd ref="11104946595"/>
+    <nd ref="11104946592"/>
+    <nd ref="11188251334"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812864">
+    <nd ref="11104946585"/>
+    <nd ref="11101880576"/>
+    <nd ref="11104946587"/>
+    <nd ref="11104946586"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812865">
+    <nd ref="11188251329"/>
+    <nd ref="11104946588"/>
+    <nd ref="11104946587"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812866">
+    <nd ref="11104946588"/>
+    <nd ref="11104946590"/>
+    <nd ref="11104946589"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812867">
+    <nd ref="11104946591"/>
+    <nd ref="11104946592"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812868">
+    <nd ref="11185061827"/>
+    <nd ref="11186157240"/>
+    <nd ref="11186157239"/>
+    <nd ref="11104946593"/>
+    <nd ref="11188251335"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1196812869">
+    <nd ref="11104946598"/>
+    <nd ref="11104946599"/>
+    <nd ref="11104946600"/>
+    <nd ref="11104946601"/>
+    <nd ref="11104946598"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196812870">
+    <nd ref="11104946596"/>
+    <nd ref="11104946602"/>
+    <nd ref="11104946597"/>
+    <nd ref="11101880592"/>
+    <nd ref="11104946596"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196812871">
+    <nd ref="11104946584"/>
+    <nd ref="11104946603"/>
+    <nd ref="11104946604"/>
+    <nd ref="11104949305"/>
+    <nd ref="11104946584"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196812872">
+    <nd ref="11104949308"/>
+    <nd ref="11104949309"/>
+    <nd ref="11104949310"/>
+    <nd ref="11104949311"/>
+    <nd ref="11104949308"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196812873">
+    <nd ref="11104949312"/>
+    <nd ref="11104949313"/>
+    <nd ref="11104949314"/>
+    <nd ref="11104949315"/>
+    <nd ref="11104949312"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1196812874">
+    <nd ref="11104949316"/>
+    <nd ref="11104949317"/>
+    <nd ref="11104949318"/>
+    <nd ref="11104949319"/>
+    <nd ref="11104949316"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1197061353">
+    <nd ref="11107601192"/>
+    <nd ref="11107601195"/>
+    <nd ref="11107601194"/>
+    <nd ref="11188251336"/>
+    <nd ref="11188251327"/>
+    <nd ref="11107601193"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1197061354">
+    <nd ref="11104946591"/>
+    <nd ref="11186157239"/>
+    <nd ref="11107601188"/>
+    <nd ref="11107601194"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1197061355">
+    <nd ref="11104946589"/>
+    <nd ref="11186157240"/>
+    <nd ref="11107601189"/>
+    <nd ref="11107601195"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1197061356">
+    <nd ref="11107601196"/>
+    <nd ref="11107601197"/>
+    <nd ref="11107601198"/>
+    <nd ref="11101880594"/>
+    <nd ref="11107601196"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1197061357">
+    <nd ref="11107601199"/>
+    <nd ref="11107601200"/>
+    <nd ref="11107601201"/>
+    <nd ref="11107601202"/>
+    <nd ref="11107601199"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1197061358">
+    <nd ref="11107601203"/>
+    <nd ref="11107601204"/>
+    <nd ref="11101880595"/>
+    <nd ref="11107601505"/>
+    <nd ref="11107601203"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1206386955">
+    <nd ref="11169867114"/>
+    <nd ref="11178811441"/>
+    <nd ref="11178811442"/>
+    <nd ref="11178811443"/>
+    <nd ref="11178811444"/>
+    <nd ref="11178811445"/>
+    <nd ref="11178811446"/>
+    <nd ref="11178811447"/>
+    <nd ref="11178811448"/>
+    <nd ref="11169867113"/>
+    <nd ref="11180381360"/>
+    <nd ref="1706569322"/>
+    <nd ref="11180381359"/>
+    <nd ref="11169867112"/>
+    <nd ref="7984241334"/>
+    <nd ref="11169867114"/>
+    <tag k="access" v="private"/>
+    <tag k="amenity" v="parking"/>
+    <tag k="parking" v="carports"/>
+  </way>
+  <way id="1206532589">
+    <nd ref="11180381352"/>
+    <nd ref="11180381353"/>
+    <nd ref="11180381355"/>
+    <nd ref="11180381383"/>
+    <nd ref="11769130926"/>
+    <nd ref="11180381354"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1206532591">
+    <nd ref="11180381364"/>
+    <nd ref="11180381365"/>
+    <nd ref="11180381366"/>
+    <nd ref="11183802099"/>
+    <nd ref="11180381367"/>
+    <nd ref="11180381368"/>
+    <nd ref="11180381369"/>
+    <nd ref="11180381370"/>
+    <nd ref="11180381371"/>
+    <nd ref="11183802108"/>
+    <nd ref="11180381372"/>
+    <nd ref="11180381373"/>
+    <nd ref="11180381374"/>
+    <nd ref="11180381362"/>
+    <nd ref="11180381364"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1206532593">
+    <nd ref="7668352971"/>
+    <nd ref="1706569354"/>
+    <nd ref="7668352972"/>
+    <nd ref="7668352973"/>
+    <nd ref="7668359988"/>
+    <nd ref="7668359986"/>
+    <nd ref="7668352974"/>
+    <nd ref="7668352982"/>
+    <nd ref="11104946572"/>
+    <nd ref="11101880552"/>
+    <nd ref="7668352983"/>
+    <nd ref="7668352981"/>
+    <nd ref="11101880556"/>
+    <nd ref="7668352980"/>
+    <nd ref="7668352979"/>
+    <nd ref="11101880555"/>
+    <nd ref="11104946570"/>
+    <nd ref="7668352977"/>
+    <nd ref="7668352978"/>
+    <nd ref="7668408795"/>
+    <nd ref="7668352975"/>
+    <nd ref="7668352976"/>
+    <nd ref="1706569254"/>
+    <nd ref="1706569361"/>
+    <nd ref="11180381376"/>
+    <nd ref="11180381375"/>
+    <nd ref="1706569292"/>
+    <nd ref="7668352970"/>
+    <nd ref="7668352971"/>
+    <tag k="building:levels" v="4"/>
+    <tag k="building:part" v="yes"/>
+  </way>
+  <way id="1206532595">
+    <nd ref="11180381381"/>
+    <nd ref="11180381375"/>
+    <nd ref="1706569292"/>
+    <nd ref="11180381382"/>
+    <nd ref="11183802098"/>
+    <nd ref="11180381381"/>
+    <tag k="landuse" v="grass"/>
+  </way>
+  <way id="1206943172">
+    <nd ref="11180381377"/>
+    <nd ref="11183802097"/>
+    <nd ref="11183802098"/>
+    <nd ref="11180381381"/>
+    <nd ref="11180381377"/>
+    <tag k="access" v="customers"/>
+    <tag k="amenity" v="parking"/>
+    <tag k="parking" v="lane"/>
+  </way>
+  <way id="1207347224">
+    <nd ref="11187188352"/>
+    <nd ref="8130257736"/>
+    <nd ref="13437119677"/>
+    <nd ref="2499827547"/>
+    <nd ref="13437119685"/>
+    <nd ref="11187188353"/>
+    <tag k="highway" v="service"/>
+  </way>
+  <way id="1207347225">
+    <nd ref="11187188355"/>
+    <nd ref="11187188356"/>
+    <nd ref="11187188357"/>
+    <nd ref="11187188358"/>
+    <nd ref="11187188359"/>
+    <nd ref="11187188360"/>
+    <nd ref="11187188355"/>
+    <tag k="amenity" v="parking"/>
+  </way>
+  <way id="1207347226">
+    <nd ref="11187188364"/>
+    <nd ref="11200046225"/>
+    <nd ref="11187188365"/>
+    <nd ref="11187188366"/>
+    <nd ref="11187188367"/>
+    <nd ref="11187188368"/>
+    <nd ref="11187188369"/>
+    <nd ref="11335544612"/>
+    <nd ref="10131967264"/>
+    <nd ref="11335544622"/>
+    <nd ref="11187188371"/>
+    <nd ref="7837621699"/>
+    <nd ref="7837621698"/>
+    <nd ref="7595842011"/>
+    <nd ref="9439560316"/>
+    <nd ref="9439560314"/>
+    <nd ref="9439560315"/>
+    <nd ref="11187188364"/>
+  </way>
+  <way id="1207479209">
+    <nd ref="11101880585"/>
+    <nd ref="11188251321"/>
+    <nd ref="11188259040"/>
+    <nd ref="11188259041"/>
+    <nd ref="11188251322"/>
+    <nd ref="11188259043"/>
+    <nd ref="11188259042"/>
+    <nd ref="11182952814"/>
+    <nd ref="11101880589"/>
+    <nd ref="11188259039"/>
+    <nd ref="11101880586"/>
+    <nd ref="11188259038"/>
+    <nd ref="11188251323"/>
+    <nd ref="11188251332"/>
+    <nd ref="11188251324"/>
+    <nd ref="7668532064"/>
+    <nd ref="7668532065"/>
+    <nd ref="1706569311"/>
+    <nd ref="11770725987"/>
+    <nd ref="1706569357"/>
+    <nd ref="11101880585"/>
+    <tag k="area" v="yes"/>
+    <tag k="highway" v="pedestrian"/>
+  </way>
+  <way id="1207479210">
+    <nd ref="1706569405"/>
+    <nd ref="11107601192"/>
+    <nd ref="11107601204"/>
+    <nd ref="11107601203"/>
+    <nd ref="11107601505"/>
+    <nd ref="11101880595"/>
+    <nd ref="11185061827"/>
+    <nd ref="11101880592"/>
+    <nd ref="11104946596"/>
+    <nd ref="11104946602"/>
+    <nd ref="11104946597"/>
+    <nd ref="11104946582"/>
+    <nd ref="1706569275"/>
+    <nd ref="7668352984"/>
+    <nd ref="7668359985"/>
+    <nd ref="7668532068"/>
+    <nd ref="11101880578"/>
+    <nd ref="7668532067"/>
+    <nd ref="11104946586"/>
+    <nd ref="7668532063"/>
+    <nd ref="7668532062"/>
+    <nd ref="11101880593"/>
+    <nd ref="1706569258"/>
+    <nd ref="11188251324"/>
+    <nd ref="11188251332"/>
+    <nd ref="11188251323"/>
+    <nd ref="11188259037"/>
+    <nd ref="11188251325"/>
+    <nd ref="11188251326"/>
+    <nd ref="11188251327"/>
+    <nd ref="11188251328"/>
+    <nd ref="13266971707"/>
+    <nd ref="1706569405"/>
+  </way>
+  <way id="1207479211">
+    <nd ref="11101880572"/>
+    <nd ref="11101880579"/>
+    <nd ref="11101880583"/>
+    <nd ref="11101880584"/>
+    <nd ref="11188251330"/>
+    <nd ref="11101880573"/>
+    <nd ref="11101880572"/>
+    <tag k="area" v="yes"/>
+    <tag k="highway" v="pedestrian"/>
+  </way>
+  <way id="1207479212">
+    <nd ref="11188251331"/>
+    <nd ref="11188251332"/>
+    <nd ref="11188251329"/>
+    <nd ref="11188251333"/>
+    <nd ref="11188251334"/>
+    <nd ref="11188251335"/>
+    <nd ref="11188251336"/>
+    <tag k="footway" v="sidewalk"/>
+    <tag k="highway" v="footway"/>
+  </way>
+  <way id="1210558657">
+    <nd ref="1706569405"/>
+    <nd ref="11107601192"/>
+    <nd ref="11107601204"/>
+    <nd ref="11101880595"/>
+    <nd ref="11185061827"/>
+    <nd ref="11101880592"/>
+    <nd ref="11104946597"/>
+    <nd ref="11104946582"/>
+    <nd ref="1706569275"/>
+    <nd ref="7668352984"/>
+    <nd ref="7668359985"/>
+    <nd ref="7668532068"/>
+    <nd ref="11101880578"/>
+    <nd ref="7668532067"/>
+    <nd ref="11104946586"/>
+    <nd ref="7668532063"/>
+    <nd ref="7668532062"/>
+    <nd ref="11101880593"/>
+    <nd ref="1706569258"/>
+    <nd ref="11188251324"/>
+    <nd ref="11188251332"/>
+    <nd ref="11188251323"/>
+    <nd ref="11188259037"/>
+    <nd ref="11188251325"/>
+    <nd ref="11188251326"/>
+    <nd ref="11188251327"/>
+    <nd ref="11188251328"/>
+    <nd ref="13266971707"/>
+    <nd ref="13266971706"/>
+    <nd ref="13266971705"/>
+    <nd ref="7668359988"/>
+    <nd ref="7668359987"/>
+    <nd ref="1706569405"/>
+    <tag k="name" v="Quảng trường Trần Đại Nghĩa"/>
+    <tag k="place" v="square"/>
+  </way>
+  <way id="1222208994">
+    <nd ref="11187188371"/>
+    <nd ref="7837621699"/>
+    <nd ref="7837621698"/>
+    <nd ref="7595842011"/>
+    <nd ref="9439560316"/>
+    <nd ref="9439560314"/>
+    <nd ref="9439560315"/>
+    <nd ref="11187188364"/>
+    <nd ref="11200046225"/>
+    <nd ref="11187188365"/>
+    <nd ref="11187188366"/>
+    <nd ref="11187188367"/>
+    <nd ref="11187188368"/>
+    <nd ref="11187188369"/>
+    <nd ref="11335544612"/>
+    <nd ref="11335544613"/>
+    <nd ref="11335544614"/>
+    <nd ref="11335544615"/>
+    <nd ref="11335544616"/>
+    <nd ref="10131967264"/>
+    <nd ref="11335544622"/>
+    <nd ref="11187188371"/>
+    <tag k="landuse" v="commercial"/>
+  </way>
+  <way id="1335334253">
+    <nd ref="9582189351"/>
+    <nd ref="12353733517"/>
+    <nd ref="12353733518"/>
+    <nd ref="12353733528"/>
+    <nd ref="12353733519"/>
+    <tag k="highway" v="service"/>
+    <tag k="motorcar" v="destination"/>
+    <tag k="name" v="Ngõ 10 Giải Phóng"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1335334254">
+    <nd ref="12353733522"/>
+    <nd ref="12353733524"/>
+    <nd ref="7619993860"/>
+    <nd ref="12353733523"/>
+    <nd ref="9582189351"/>
+    <tag k="highway" v="service"/>
+    <tag k="moped" v="yes"/>
+    <tag k="motorcar" v="no"/>
+    <tag k="motorcycle" v="yes"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="surface" v="paving_stones"/>
+  </way>
+  <way id="1335894077">
+    <nd ref="12357563195"/>
+    <nd ref="12357563196"/>
+    <nd ref="8018034356"/>
+    <tag k="highway" v="service"/>
+    <tag k="motorcar" v="no"/>
+    <tag k="name" v="Ngõ 24 Giải Phóng"/>
+    <tag k="service" v="alley"/>
+  </way>
+  <way id="1335894078">
+    <nd ref="5684247715"/>
+    <nd ref="5684247716"/>
+    <nd ref="5684247714"/>
+    <nd ref="8018034356"/>
+    <tag k="highway" v="residential"/>
+    <tag k="lanes" v="2"/>
+    <tag k="lit" v="yes"/>
+    <tag k="maxspeed:type" v="VN:urban"/>
+    <tag k="name" v="Đường Giải Phóng"/>
+    <tag k="sidewalk" v="both"/>
+    <tag k="sidewalk:both:surface" v="paving_stones"/>
+    <tag k="smoothness" v="excellent"/>
+    <tag k="surface" v="asphalt"/>
+  </way>
+  <way id="1445978414">
+    <nd ref="7668352973"/>
+    <nd ref="7668352972"/>
+    <nd ref="1706569354"/>
+    <nd ref="7668352971"/>
+    <nd ref="7668352970"/>
+    <nd ref="1706569292"/>
+    <nd ref="13266929121"/>
+    <nd ref="13266929122"/>
+    <nd ref="13266929123"/>
+    <nd ref="13266929124"/>
+    <nd ref="13266929125"/>
+    <nd ref="13266929126"/>
+    <nd ref="11188251328"/>
+    <nd ref="13266971707"/>
+    <nd ref="13266971706"/>
+    <nd ref="13266971705"/>
+    <nd ref="7668352973"/>
+    <tag k="access" v="private"/>
+    <tag k="amenity" v="parking"/>
+    <tag k="parking" v="surface"/>
+  </way>
+  <way id="1495323948">
+    <nd ref="13700199487"/>
+    <nd ref="13700199488"/>
+    <nd ref="13700199489"/>
+    <nd ref="13700199490"/>
+    <nd ref="13700201104"/>
+    <nd ref="13700199491"/>
+    <nd ref="13700199492"/>
+    <nd ref="13700201103"/>
+    <nd ref="13700199493"/>
+    <nd ref="13700199494"/>
+    <nd ref="13700199495"/>
+    <nd ref="13700199496"/>
+    <nd ref="13700201101"/>
+    <nd ref="13700199497"/>
+    <nd ref="13700201102"/>
+    <nd ref="13700199498"/>
+    <nd ref="13700199499"/>
+    <nd ref="13700199500"/>
+    <nd ref="13700199487"/>
+    <tag k="area" v="yes"/>
+    <tag k="junction" v="yes"/>
+    <tag k="name" v="Ngã tư Kim Liên"/>
+    <tag k="name:en" v="Kim Lien Intersection"/>
+  </way>
+  <relation id="16092230">
+    <member type="way" ref="1189683387" role="outer"/>
+    <member type="way" ref="1189683392" role="outer"/>
+    <member type="way" ref="210721031" role="outer"/>
+    <member type="way" ref="1189683394" role="outer"/>
+    <member type="way" ref="1189683393" role="outer"/>
+    <member type="way" ref="1189683390" role="outer"/>
+    <member type="way" ref="1189683391" role="outer"/>
+    <member type="way" ref="1189683386" role="outer"/>
+    <member type="way" ref="1189683389" role="outer"/>
+    <member type="way" ref="1189683388" role="outer"/>
+    <member type="way" ref="1189683385" role="outer"/>
+    <member type="way" ref="1237202846" role="outer"/>
+    <tag k="addr:city" v="Hà Nội"/>
+    <tag k="addr:country" v="VN"/>
+    <tag k="addr:district" v="Hai Bà Trưng"/>
+    <tag k="addr:housenumber" v="1"/>
+    <tag k="addr:province" v="Hà Nội"/>
+    <tag k="addr:street" v="Đường Đại Cồ Việt"/>
+    <tag k="addr:subdistrict" v="Bách Khoa"/>
+    <tag k="amenity" v="university"/>
+    <tag k="contact:facebook" v="https://www.facebook.com/dhbkhanoi"/>
+    <tag k="education" v="university"/>
+    <tag k="internet_access" v="yes"/>
+    <tag k="internet_access:fee" v="customers"/>
+    <tag k="name" v="Đại học Bách khoa Hà Nội"/>
+    <tag k="name:en" v="Hanoi University of Science and Technology"/>
+    <tag k="name:fr" v="Institut Polytechnique de Hanoi"/>
+    <tag k="name:id" v="Universitas Politeknik Hanoi"/>
+    <tag k="name:ja" v="ハノイ工科大学"/>
+    <tag k="name:zh" v="河内百科大学"/>
+    <tag k="phone" v="+84 24 3869 4242"/>
+    <tag k="short_name" v="HUST"/>
+    <tag k="start_date" v="1956"/>
+    <tag k="type" v="multipolygon"/>
+    <tag k="website" v="https://www.hust.edu.vn/"/>
+    <tag k="wikidata" v="Q3075696"/>
+    <tag k="wikipedia" v="vi:Đại học Bách khoa Hà Nội"/>
+  </relation>
+  <relation id="16321026">
+    <member type="way" ref="1207347226" role="outer"/>
+    <member type="way" ref="179997578" role="inner"/>
+    <tag k="area" v="yes"/>
+    <tag k="highway" v="pedestrian"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <relation id="16323089">
+    <member type="way" ref="1207479210" role="outer"/>
+    <member type="way" ref="1196812872" role="inner"/>
+    <member type="way" ref="1196812873" role="inner"/>
+    <member type="way" ref="1196812874" role="inner"/>
+    <member type="way" ref="1196812869" role="inner"/>
+    <member type="way" ref="1196812871" role="inner"/>
+    <member type="way" ref="1197061357" role="inner"/>
+    <member type="way" ref="1197061356" role="inner"/>
+    <tag k="area" v="yes"/>
+    <tag k="highway" v="pedestrian"/>
+    <tag k="type" v="multipolygon"/>
+  </relation>
+  <node id="1904406840" lat="21.0069140" lon="105.8406165"/>
+  <node id="1904406843" lat="21.0068685" lon="105.8405511"/>
+  <node id="1904406847" lat="21.0073435" lon="105.8399742"/>
+  <node id="1904406855" lat="21.0074820" lon="105.8401877"/>
+  <node id="1904406857" lat="21.0067704" lon="105.8403996"/>
+  <node id="2294884803" lat="21.0058087" lon="105.8397586"/>
+  <node id="2499827533" lat="21.0068220" lon="105.8404791"/>
+  <node id="2499827535" lat="21.0068039" lon="105.8405420"/>
+  <node id="2499827540" lat="21.0071147" lon="105.8404712"/>
+  <node id="2499827541" lat="21.0071441" lon="105.8405111"/>
+  <node id="2499827542" lat="21.0071966" lon="105.8405308"/>
+  <node id="2499827543" lat="21.0072681" lon="105.8404974"/>
+  <node id="2499827544" lat="21.0072646" lon="105.8403639"/>
+  <node id="2499827545" lat="21.0072891" lon="105.8404138"/>
+  <node id="2499827546" lat="21.0072826" lon="105.8404734"/>
+  <node id="2499827547" lat="21.0072776" lon="105.8406381"/>
+  <node id="5662903992" lat="21.0061030" lon="105.8405141"/>
+  <node id="5662903993" lat="21.0061170" lon="105.8398000"/>
+  <node id="7595842011" lat="21.0073549" lon="105.8399595"/>
+  <node id="7837621698" lat="21.0075605" lon="105.8399913"/>
+  <node id="7840359701" lat="21.0071763" lon="105.8401001"/>
+  <node id="7840359702" lat="21.0069528" lon="105.8402685"/>
+  <node id="7840359708" lat="21.0070766" lon="105.8404984"/>
+  <node id="7840359709" lat="21.0073059" lon="105.8403289"/>
+  <node id="8018034359" lat="21.0057175" lon="105.8401999"/>
+  <node id="8018034360" lat="21.0056778" lon="105.8398425"/>
+  <node id="8018034361" lat="21.0057075" lon="105.8397752"/>
+  <node id="9439560314" lat="21.0069703" lon="105.8399532"/>
+  <node id="9439560315" lat="21.0067776" lon="105.8400408"/>
+  <node id="9439560316" lat="21.0070726" lon="105.8399142"/>
+  <node id="9439560330" lat="21.0064406" lon="105.8397973"/>
+  <node id="11083505897" lat="21.0060986" lon="105.8397447"/>
+  <node id="11187173536" lat="21.0072232" lon="105.8405274"/>
+  <node id="11187188337" lat="21.0072477" lon="105.8405160"/>
+  <node id="11187188338" lat="21.0072900" lon="105.8404459"/>
+  <node id="11187188339" lat="21.0072803" lon="105.8403869"/>
+  <node id="11187188340" lat="21.0071266" lon="105.8404927"/>
+  <node id="11187188341" lat="21.0071689" lon="105.8405254"/>
+  <node id="11187188361" lat="21.0073853" lon="105.8400402"/>
+  <node id="11187188362" lat="21.0074420" lon="105.8400502"/>
+  <node id="11187188363" lat="21.0074334" lon="105.8401036"/>
+  <node id="11187188364" lat="21.0067570" lon="105.8400392"/>
+  <node id="11200046225" lat="21.0067549" lon="105.8402736"/>
+  <node id="12353733518" lat="21.0067302" lon="105.8405731"/>
+  <node id="12353733519" lat="21.0065855" lon="105.8400751"/>
+  <node id="12353733528" lat="21.0065767" lon="105.8405729"/>
+  <node id="13437119677" lat="21.0075212" lon="105.8404698"/>
+  <node id="7837621699" lat="21.0076705" lon="105.8400065"/>
+  <node id="8130257736" lat="21.0077193" lon="105.8403330"/>
+  <node id="8130257737" lat="21.0076559" lon="105.8405787"/>
+  <node id="10131967264" lat="21.0077318" lon="105.8402306"/>
+  <node id="11187188352" lat="21.0077973" lon="105.8402977"/>
+  <node id="11187188355" lat="21.0076660" lon="105.8404261"/>
+  <node id="11187188356" lat="21.0076289" lon="105.8405666"/>
+  <node id="11187188360" lat="21.0076520" lon="105.8404041"/>
+  <node id="11187188371" lat="21.0077711" lon="105.8400208"/>
+  <node id="11335544615" lat="21.0076524" lon="105.8405720"/>
+  <node id="11335544616" lat="21.0076899" lon="105.8404228"/>
+  <node id="11335544619" lat="21.0077032" lon="105.8404297"/>
+  <node id="11335544620" lat="21.0076764" lon="105.8405241"/>
+  <node id="11335544621" lat="21.0076907" lon="105.8404788"/>
+  <node id="11335544622" lat="21.0077519" lon="105.8401232"/>
+  <node id="13700199488" lat="21.0076528" lon="105.8405976"/>
+  <node id="84832232" lat="21.0051027" lon="105.8415070"/>
+  <node id="104782505" lat="21.0041922" lon="105.8411482"/>
+  <node id="436170718" lat="21.0071533" lon="105.8415156"/>
+  <node id="443766296" lat="21.0075750" lon="105.8412097"/>
+  <node id="443770462" lat="21.0074901" lon="105.8419674"/>
+  <node id="443770467" lat="21.0074931" lon="105.8426492"/>
+  <node id="1494034249" lat="21.0035472" lon="105.8414534"/>
+  <node id="1495022752" lat="21.0070450" lon="105.8413254"/>
+  <node id="1495022753" lat="21.0072019" lon="105.8411998"/>
+  <node id="1495022754" lat="21.0073795" lon="105.8410210"/>
+  <node id="1706569254" lat="21.0069239" lon="105.8439578"/>
+  <node id="1706569255" lat="21.0067279" lon="105.8424877"/>
+  <node id="1706569258" lat="21.0059248" lon="105.8417779"/>
+  <node id="1706569260" lat="21.0036183" lon="105.8445875"/>
+  <node id="1706569262" lat="21.0043418" lon="105.8422626"/>
+  <node id="1706569263" lat="21.0074861" lon="105.8437497"/>
+  <node id="1706569264" lat="21.0036785" lon="105.8437856"/>
+  <node id="1706569271" lat="21.0065913" lon="105.8458384"/>
+  <node id="1706569275" lat="21.0061263" lon="105.8421477"/>
+  <node id="1706569276" lat="21.0061971" lon="105.8455572"/>
+  <node id="1706569281" lat="21.0059867" lon="105.8458118"/>
+  <node id="1706569282" lat="21.0028489" lon="105.8460302"/>
+  <node id="1706569285" lat="21.0065876" lon="105.8451566"/>
+  <node id="1706569292" lat="21.0070868" lon="105.8423602"/>
+  <node id="1706569298" lat="21.0042289" lon="105.8452898"/>
+  <node id="1706569303" lat="21.0065268" lon="105.8458239"/>
+  <node id="1706569304" lat="21.0047931" lon="105.8457773"/>
+  <node id="1706569308" lat="21.0060792" lon="105.8458127"/>
+  <node id="1706569311" lat="21.0057759" lon="105.8419421"/>
+  <node id="1706569321" lat="21.0068190" lon="105.8448843"/>
+  <node id="1706569322" lat="21.0074109" lon="105.8417847"/>
+  <node id="1706569323" lat="21.0071524" lon="105.8442467"/>
+  <node id="1706569325" lat="21.0066568" lon="105.8467744"/>
+  <node id="1706569329" lat="21.0039438" lon="105.8471019"/>
+  <node id="1706569330" lat="21.0037816" lon="105.8422572"/>
+  <node id="1706569335" lat="21.0049549" lon="105.8455673"/>
+  <node id="1706569336" lat="21.0051839" lon="105.8457815"/>
+  <node id="1706569340" lat="21.0069946" lon="105.8445476"/>
+  <node id="1706569341" lat="21.0048709" lon="105.8422807"/>
+  <node id="1706569342" lat="21.0045564" lon="105.8454984"/>
+  <node id="1706569349" lat="21.0060692" lon="105.8424771"/>
+  <node id="1706569350" lat="21.0052718" lon="105.8457825"/>
+  <node id="1706569354" lat="21.0069798" lon="105.8423240"/>
+  <node id="1706569357" lat="21.0057700" lon="105.8426479"/>
+  <node id="1706569361" lat="21.0070797" lon="105.8439583"/>
+  <node id="1706569367" lat="21.0058857" lon="105.8426490"/>
+  <node id="1706569405" lat="21.0067324" lon="105.8421576"/>
+  <node id="1755146730" lat="21.0072870" lon="105.8415666"/>
+  <node id="1755146736" lat="21.0074332" lon="105.8416549"/>
+  <node id="1755146740" lat="21.0074656" lon="105.8416988"/>
+  <node id="1755146742" lat="21.0075347" lon="105.8414823"/>
+  <node id="1755146759" lat="21.0075596" lon="105.8413008"/>
+  <node id="1904409159" lat="21.0072266" lon="105.8426544"/>
+  <node id="1944623872" lat="21.0047246" lon="105.8469604"/>
+  <node id="1944623880" lat="21.0046406" lon="105.8470400"/>
+  <node id="2266120491" lat="21.0041120" lon="105.8422668"/>
+  <node id="2499827549" lat="21.0075057" lon="105.8408993"/>
+  <node id="5662903997" lat="21.0063248" lon="105.8411847"/>
+  <node id="5662903998" lat="21.0063215" lon="105.8413094"/>
+  <node id="5684247714" lat="21.0058280" lon="105.8410141"/>
+  <node id="5684247715" lat="21.0063309" lon="105.8410428"/>
+  <node id="5684247716" lat="21.0061558" lon="105.8410382"/>
+  <node id="5718888805" lat="21.0056436" lon="105.8411399"/>
+  <node id="5718888806" lat="21.0063246" lon="105.8411375"/>
+  <node id="5718888807" lat="21.0072746" lon="105.8411266"/>
+  <node id="5835713070" lat="21.0019230" lon="105.8410892"/>
+  <node id="6352370296" lat="21.0049464" lon="105.8413660"/>
+  <node id="6601172986" lat="21.0074825" lon="105.8416085"/>
+  <node id="6601172988" lat="21.0053534" lon="105.8415181"/>
+  <node id="6601172989" lat="21.0053544" lon="105.8412936"/>
+  <node id="6601172990" lat="21.0074015" lon="105.8409983"/>
+  <node id="6601256803" lat="21.0073966" lon="105.8416248"/>
+  <node id="6601256829" lat="21.0074346" lon="105.8410312"/>
+  <node id="6617184332" lat="21.0044271" lon="105.8414763"/>
+  <node id="6657842577" lat="21.0048686" lon="105.8457795"/>
+  <node id="6657913066" lat="21.0049572" lon="105.8468870"/>
+  <node id="6658352089" lat="21.0022958" lon="105.8470205"/>
+  <node id="6688326498" lat="21.0046970" lon="105.8412795"/>
+  <node id="6689500340" lat="21.0051717" lon="105.8411568"/>
+  <node id="6689500341" lat="21.0051611" lon="105.8411038"/>
+  <node id="7056058608" lat="21.0057167" lon="105.8457917"/>
+  <node id="7056058609" lat="21.0056205" lon="105.8457908"/>
+  <node id="7190777926" lat="21.0066962" lon="105.8450385"/>
+  <node id="7222683783" lat="21.0048462" lon="105.8455544"/>
+  <node id="7619970607" lat="21.0044439" lon="105.8411491"/>
+  <node id="7619992564" lat="21.0067751" lon="105.8411881"/>
+  <node id="7619992831" lat="21.0034061" lon="105.8411313"/>
+  <node id="7619993040" lat="21.0047371" lon="105.8411502"/>
+  <node id="7619993860" lat="21.0069615" lon="105.8411878"/>
+  <node id="7619994338" lat="21.0053786" lon="105.8411639"/>
+  <node id="7619994638" lat="21.0063956" lon="105.8411814"/>
+  <node id="7668352970" lat="21.0070285" lon="105.8423602"/>
+  <node id="7668352971" lat="21.0070287" lon="105.8423243"/>
+  <node id="7668352972" lat="21.0069796" lon="105.8423593"/>
+  <node id="7668352973" lat="21.0069312" lon="105.8423590"/>
+  <node id="7668352974" lat="21.0069304" lon="105.8425220"/>
+  <node id="7668352975" lat="21.0069101" lon="105.8437451"/>
+  <node id="7668352976" lat="21.0069237" lon="105.8437450"/>
+  <node id="7668352977" lat="21.0069602" lon="105.8435861"/>
+  <node id="7668352978" lat="21.0069105" lon="105.8435858"/>
+  <node id="7668352979" lat="21.0069616" lon="105.8431943"/>
+  <node id="7668352980" lat="21.0069302" lon="105.8431941"/>
+  <node id="7668352981" lat="21.0069311" lon="105.8430138"/>
+  <node id="7668352982" lat="21.0069693" lon="105.8425222"/>
+  <node id="7668352983" lat="21.0069671" lon="105.8430140"/>
+  <node id="7668352984" lat="21.0061259" lon="105.8421781"/>
+  <node id="7668359985" lat="21.0060735" lon="105.8421773"/>
+  <node id="7668359986" lat="21.0069306" lon="105.8424922"/>
+  <node id="7668359987" lat="21.0067286" lon="105.8424368"/>
+  <node id="7668359988" lat="21.0069308" lon="105.8424413"/>
+  <node id="7668408795" lat="21.0069101" lon="105.8436767"/>
+  <node id="7668532062" lat="21.0059234" lon="105.8419493"/>
+  <node id="7668532063" lat="21.0058915" lon="105.8419490"/>
+  <node id="7668532064" lat="21.0057277" lon="105.8417760"/>
+  <node id="7668532065" lat="21.0057263" lon="105.8419416"/>
+  <node id="7668532066" lat="21.0058871" lon="105.8424770"/>
+  <node id="7668532067" lat="21.0058876" lon="105.8424128"/>
+  <node id="7668532068" lat="21.0060701" lon="105.8424135"/>
+  <node id="7702476980" lat="21.0041578" lon="105.8418529"/>
+  <node id="7702476983" lat="21.0043462" lon="105.8421154"/>
+  <node id="7702476984" lat="21.0042471" lon="105.8421120"/>
+  <node id="7702492885" lat="21.0042547" lon="105.8418562"/>
+  <node id="7702548093" lat="21.0030242" lon="105.8462413"/>
+  <node id="7702548094" lat="21.0031491" lon="105.8461293"/>
+  <node id="7702548095" lat="21.0024996" lon="105.8463519"/>
+  <node id="7702548096" lat="21.0023605" lon="105.8461863"/>
+  <node id="7702548098" lat="21.0019175" lon="105.8470297"/>
+  <node id="7843976736" lat="21.0020867" lon="105.8464920"/>
+  <node id="7843976739" lat="21.0023483" lon="105.8470773"/>
+  <node id="7843976790" lat="21.0032515" lon="105.8450238"/>
+  <node id="7843976791" lat="21.0030667" lon="105.8448069"/>
+  <node id="7966635637" lat="21.0050992" lon="105.8416150"/>
+  <node id="7984241334" lat="21.0072148" lon="105.8416564"/>
+  <node id="7984241342" lat="21.0074319" lon="105.8426485"/>
+  <node id="7984241344" lat="21.0072331" lon="105.8435635"/>
+  <node id="7984241345" lat="21.0074713" lon="105.8435702"/>
+  <node id="8016235099" lat="21.0041188" lon="105.8418529"/>
+  <node id="8016235115" lat="21.0055317" lon="105.8457892"/>
+  <node id="8016235118" lat="21.0053351" lon="105.8457850"/>
+  <node id="8018034356" lat="21.0057736" lon="105.8410033"/>
+  <node id="8018034357" lat="21.0057736" lon="105.8407874"/>
+  <node id="8018034358" lat="21.0057009" lon="105.8406989"/>
+  <node id="8034817856" lat="21.0045300" lon="105.8458698"/>
+  <node id="8034817858" lat="21.0046941" lon="105.8460996"/>
+  <node id="8034817863" lat="21.0046496" lon="105.8461536"/>
+  <node id="8040029471" lat="21.0073632" lon="105.8409587"/>
+  <node id="8040029472" lat="21.0073311" lon="105.8410354"/>
+  <node id="8040029473" lat="21.0073209" lon="105.8416253"/>
+  <node id="8040029474" lat="21.0073831" lon="105.8417113"/>
+  <node id="8130257738" lat="21.0074581" lon="105.8408471"/>
+  <node id="8137323540" lat="21.0070850" lon="105.8411947"/>
+  <node id="8137323541" lat="21.0074205" lon="105.8417678"/>
+  <node id="8137323542" lat="21.0074463" lon="105.8418418"/>
+  <node id="8137323543" lat="21.0074637" lon="105.8419385"/>
+  <node id="8137323544" lat="21.0074730" lon="105.8426470"/>
+  <node id="8137323545" lat="21.0074775" lon="105.8429886"/>
+  <node id="8137323546" lat="21.0074889" lon="105.8431980"/>
+  <node id="8137323547" lat="21.0075136" lon="105.8434406"/>
+  <node id="8137323548" lat="21.0075300" lon="105.8435620"/>
+  <node id="8137323549" lat="21.0075523" lon="105.8437618"/>
+  <node id="8340838066" lat="21.0051630" lon="105.8412837"/>
+  <node id="8340858386" lat="21.0045406" lon="105.8414856"/>
+  <node id="8407730154" lat="21.0069963" lon="105.8443425"/>
+  <node id="8407730155" lat="21.0070754" lon="105.8442282"/>
+  <node id="8407730156" lat="21.0071699" lon="105.8439894"/>
+  <node id="8407730157" lat="21.0072250" lon="105.8437155"/>
+  <node id="8407730158" lat="21.0072378" lon="105.8430387"/>
+  <node id="8407730159" lat="21.0071557" lon="105.8423888"/>
+  <node id="8407730160" lat="21.0070751" lon="105.8420513"/>
+  <node id="8407730161" lat="21.0070246" lon="105.8419381"/>
+  <node id="8407730162" lat="21.0069589" lon="105.8418530"/>
+  <node id="8407730163" lat="21.0068990" lon="105.8418088"/>
+  <node id="8407730164" lat="21.0068228" lon="105.8417954"/>
+  <node id="8407730165" lat="21.0067568" lon="105.8417945"/>
+  <node id="8407730166" lat="21.0060131" lon="105.8417738"/>
+  <node id="8407730167" lat="21.0059438" lon="105.8417404"/>
+  <node id="8407730168" lat="21.0059135" lon="105.8417230"/>
+  <node id="8407730169" lat="21.0058606" lon="105.8417218"/>
+  <node id="8407730170" lat="21.0050975" lon="105.8417155"/>
+  <node id="8407730172" lat="21.0056875" lon="105.8417204"/>
+  <node id="9439560324" lat="21.0061100" lon="105.8409936"/>
+  <node id="9439560325" lat="21.0066033" lon="105.8410017"/>
+  <node id="9439560326" lat="21.0065758" lon="105.8407710"/>
+  <node id="9439560327" lat="21.0065207" lon="105.8407710"/>
+  <node id="9439560328" lat="21.0065132" lon="105.8406798"/>
+  <node id="9439560329" lat="21.0064380" lon="105.8406798"/>
+  <node id="9439560331" lat="21.0064253" lon="105.8409925"/>
+  <node id="9582189351" lat="21.0067491" lon="105.8411402"/>
+  <node id="9582523181" lat="21.0068809" lon="105.8409673"/>
+  <node id="9582523184" lat="21.0068901" lon="105.8411210"/>
+  <node id="9582523185" lat="21.0067634" lon="105.8411283"/>
+  <node id="9582523186" lat="21.0067594" lon="105.8409653"/>
+  <node id="9582525929" lat="21.0071472" lon="105.8411266"/>
+  <node id="9582525930" lat="21.0070693" lon="105.8411267"/>
+  <node id="9582525931" lat="21.0070693" lon="105.8410823"/>
+  <node id="9582525932" lat="21.0071472" lon="105.8410821"/>
+  <node id="9582566200" lat="21.0060447" lon="105.8409498"/>
+  <node id="9582566201" lat="21.0058169" lon="105.8409538"/>
+  <node id="9582566202" lat="21.0058144" lon="105.8407955"/>
+  <node id="9582566203" lat="21.0060423" lon="105.8407915"/>
+  <node id="9918349790" lat="21.0020738" lon="105.8464718"/>
+  <node id="9918349791" lat="21.0025840" lon="105.8471073"/>
+  <node id="10108025390" lat="21.0074796" lon="105.8414876"/>
+  <node id="10108025391" lat="21.0074888" lon="105.8417609"/>
+  <node id="10126205553" lat="21.0073278" lon="105.8416606"/>
+  <node id="10126205554" lat="21.0072891" lon="105.8416416"/>
+  <node id="10126205555" lat="21.0072326" lon="105.8416353"/>
+  <node id="10126205556" lat="21.0071139" lon="105.8416308"/>
+  <node id="10126205557" lat="21.0067307" lon="105.8416290"/>
+  <node id="10126205558" lat="21.0060493" lon="105.8416128"/>
+  <node id="10126205559" lat="21.0047632" lon="105.8415767"/>
+  <node id="10126205560" lat="21.0053560" lon="105.8415875"/>
+  <node id="10126205561" lat="21.0050998" lon="105.8415819"/>
+  <node id="10126205562" lat="21.0043905" lon="105.8415699"/>
+  <node id="10126205563" lat="21.0037425" lon="105.8415481"/>
+  <node id="10126205564" lat="21.0031708" lon="105.8415328"/>
+  <node id="10126205565" lat="21.0027765" lon="105.8415277"/>
+  <node id="10126205566" lat="21.0021607" lon="105.8415175"/>
+  <node id="10126209544" lat="21.0049047" lon="105.8468620"/>
+  <node id="10126209678" lat="21.0071846" lon="105.8439391"/>
+  <node id="10126209685" lat="21.0050236" lon="105.8469162"/>
+  <node id="10126209756" lat="21.0030279" lon="105.8415309"/>
+  <node id="10126209757" lat="21.0035512" lon="105.8415477"/>
+  <node id="10126209758" lat="21.0045396" lon="105.8415726"/>
+  <node id="10126209770" lat="21.0044289" lon="105.8415713"/>
+  <node id="10126309007" lat="21.0072478" lon="105.8410766"/>
+  <node id="10126309008" lat="21.0071763" lon="105.8411515"/>
+  <node id="10126309009" lat="21.0071318" lon="105.8411967"/>
+  <node id="10126309010" lat="21.0070819" lon="105.8412254"/>
+  <node id="10126309011" lat="21.0070322" lon="105.8412345"/>
+  <node id="10126309012" lat="21.0068562" lon="105.8412300"/>
+  <node id="10126309013" lat="21.0063778" lon="105.8412155"/>
+  <node id="10126309014" lat="21.0059601" lon="105.8412119"/>
+  <node id="10126309015" lat="21.0053487" lon="105.8411919"/>
+  <node id="10126309016" lat="21.0047472" lon="105.8411766"/>
+  <node id="10126309043" lat="21.0044353" lon="105.8411812"/>
+  <node id="10126309044" lat="21.0051708" lon="105.8411848"/>
+  <node id="10126309046" lat="21.0063239" lon="105.8412184"/>
+  <node id="10130399530" lat="21.0042701" lon="105.8411729"/>
+  <node id="10130399540" lat="21.0042534" lon="105.8411484"/>
+  <node id="10130399549" lat="21.0041328" lon="105.8411469"/>
+  <node id="10686179422" lat="21.0063574" lon="105.8411827"/>
+  <node id="11046716582" lat="21.0067375" lon="105.8471600"/>
+  <node id="11046716586" lat="21.0059469" lon="105.8471918"/>
+  <node id="11046716587" lat="21.0054862" lon="105.8471060"/>
+  <node id="11046716588" lat="21.0054261" lon="105.8470872"/>
+  <node id="11046716592" lat="21.0050706" lon="105.8469294"/>
+  <node id="11046716593" lat="21.0048693" lon="105.8468701"/>
+  <node id="11046716594" lat="21.0044671" lon="105.8471408"/>
+  <node id="11046716595" lat="21.0042818" lon="105.8471462"/>
+  <node id="11046716596" lat="21.0041867" lon="105.8471328"/>
+  <node id="11046716597" lat="21.0040915" lon="105.8470791"/>
+  <node id="11046716598" lat="21.0039563" lon="105.8469155"/>
+  <node id="11046716599" lat="21.0039121" lon="105.8468613"/>
+  <node id="11046716600" lat="21.0050770" lon="105.8470805"/>
+  <node id="11046716601" lat="21.0049543" lon="105.8470403"/>
+  <node id="11046716602" lat="21.0048917" lon="105.8470671"/>
+  <node id="11046717037" lat="21.0039482" lon="105.8471820"/>
+  <node id="11046717038" lat="21.0039572" lon="105.8471375"/>
+  <node id="11079780294" lat="21.0069435" lon="105.8414059"/>
+  <node id="11079780295" lat="21.0059596" lon="105.8413946"/>
+  <node id="11101876401" lat="21.0070404" lon="105.8442864"/>
+  <node id="11101880552" lat="21.0069673" lon="105.8429537"/>
+  <node id="11101880553" lat="21.0068098" lon="105.8429523"/>
+  <node id="11101880555" lat="21.0069617" lon="105.8432521"/>
+  <node id="11101880556" lat="21.0069306" lon="105.8431091"/>
+  <node id="11101880560" lat="21.0065544" lon="105.8424851"/>
+  <node id="11101880561" lat="21.0065536" lon="105.8425372"/>
+  <node id="11101880562" lat="21.0065007" lon="105.8425364"/>
+  <node id="11101880563" lat="21.0064979" lon="105.8427392"/>
+  <node id="11101880564" lat="21.0064083" lon="105.8427378"/>
+  <node id="11101880565" lat="21.0064111" lon="105.8425300"/>
+  <node id="11101880566" lat="21.0061140" lon="105.8425254"/>
+  <node id="11101880567" lat="21.0061146" lon="105.8424779"/>
+  <node id="11101880568" lat="21.0064578" lon="105.8424843"/>
+  <node id="11101880569" lat="21.0064572" lon="105.8425313"/>
+  <node id="11101880570" lat="21.0064536" lon="105.8427965"/>
+  <node id="11101880571" lat="21.0064544" lon="105.8427385"/>
+  <node id="11101880572" lat="21.0060456" lon="105.8424778"/>
+  <node id="11101880573" lat="21.0060413" lon="105.8427294"/>
+  <node id="11101880574" lat="21.0068119" lon="105.8427462"/>
+  <node id="11101880576" lat="21.0060300" lon="105.8421247"/>
+  <node id="11101880577" lat="21.0060218" lon="105.8427897"/>
+  <node id="11101880578" lat="21.0060265" lon="105.8424134"/>
+  <node id="11101880579" lat="21.0060257" lon="105.8424774"/>
+  <node id="11101880583" lat="21.0060059" lon="105.8424771"/>
+  <node id="11101880584" lat="21.0060016" lon="105.8427286"/>
+  <node id="11101880585" lat="21.0057701" lon="105.8427268"/>
+  <node id="11101880586" lat="21.0056671" lon="105.8417474"/>
+  <node id="11101880587" lat="21.0051659" lon="105.8417423"/>
+  <node id="11101880588" lat="21.0051611" lon="105.8424363"/>
+  <node id="11101880589" lat="21.0056531" lon="105.8429237"/>
+  <node id="11101880590" lat="21.0055712" lon="105.8429228"/>
+  <node id="11101880592" lat="21.0063271" lon="105.8421508"/>
+  <node id="11101880593" lat="21.0059245" lon="105.8418157"/>
+  <node id="11101880594" lat="21.0065711" lon="105.8418380"/>
+  <node id="11101880595" lat="21.0065667" lon="105.8421549"/>
+  <node id="11101880639" lat="21.0055583" lon="105.8417194"/>
+  <node id="11101880641" lat="21.0054459" lon="105.8417184"/>
+  <node id="11101880643" lat="21.0053490" lon="105.8417176"/>
+  <node id="11101880645" lat="21.0052374" lon="105.8417168"/>
+  <node id="11101880647" lat="21.0056797" lon="105.8424337"/>
+  <node id="11101880648" lat="21.0052328" lon="105.8424292"/>
+  <node id="11101880649" lat="21.0053415" lon="105.8424302"/>
+  <node id="11101880650" lat="21.0054392" lon="105.8424310"/>
+  <node id="11101880651" lat="21.0055552" lon="105.8424321"/>
+  <node id="11101880677" lat="21.0062361" lon="105.8455172"/>
+  <node id="11101880678" lat="21.0066671" lon="105.8450702"/>
+  <node id="11104946570" lat="21.0069610" lon="105.8433970"/>
+  <node id="11104946572" lat="21.0069680" lon="105.8428025"/>
+  <node id="11104946582" lat="21.0061792" lon="105.8421485"/>
+  <node id="11104946583" lat="21.0061817" lon="105.8417768"/>
+  <node id="11104946584" lat="21.0063320" lon="105.8418341"/>
+  <node id="11104946585" lat="21.0061794" lon="105.8421263"/>
+  <node id="11104946586" lat="21.0058900" lon="105.8421231"/>
+  <node id="11104946587" lat="21.0059428" lon="105.8421237"/>
+  <node id="11104946588" lat="21.0059436" lon="105.8419589"/>
+  <node id="11104946589" lat="21.0063300" lon="105.8419663"/>
+  <node id="11104946590" lat="21.0061805" lon="105.8419627"/>
+  <node id="11104946591" lat="21.0063311" lon="105.8418948"/>
+  <node id="11104946592" lat="21.0061809" lon="105.8418924"/>
+  <node id="11104946593" lat="21.0064496" lon="105.8418362"/>
+  <node id="11104946594" lat="21.0064506" lon="105.8417851"/>
+  <node id="11104946595" lat="21.0061807" lon="105.8419260"/>
+  <node id="11104946596" lat="21.0063301" lon="105.8419767"/>
+  <node id="11104946597" lat="21.0061905" lon="105.8421480"/>
+  <node id="11104946598" lat="21.0063301" lon="105.8419595"/>
+  <node id="11104946599" lat="21.0061931" lon="105.8419572"/>
+  <node id="11104946600" lat="21.0061939" lon="105.8419004"/>
+  <node id="11104946601" lat="21.0063310" lon="105.8419026"/>
+  <node id="11104946602" lat="21.0061936" lon="105.8419740"/>
+  <node id="11104946603" lat="21.0061965" lon="105.8418310"/>
+  <node id="11104946604" lat="21.0061952" lon="105.8418847"/>
+  <node id="11104949305" lat="21.0063312" lon="105.8418874"/>
+  <node id="11104949308" lat="21.0061685" lon="105.8418305"/>
+  <node id="11104949309" lat="21.0059657" lon="105.8418269"/>
+  <node id="11104949310" lat="21.0059645" lon="105.8419494"/>
+  <node id="11104949311" lat="21.0061667" lon="105.8419522"/>
+  <node id="11104949312" lat="21.0061661" lon="105.8419733"/>
+  <node id="11104949313" lat="21.0061646" lon="105.8421159"/>
+  <node id="11104949314" lat="21.0059597" lon="105.8421134"/>
+  <node id="11104949315" lat="21.0059613" lon="105.8419708"/>
+  <node id="11104949316" lat="21.0060072" lon="105.8421470"/>
+  <node id="11104949317" lat="21.0058999" lon="105.8421450"/>
+  <node id="11104949318" lat="21.0058958" lon="105.8423999"/>
+  <node id="11104949319" lat="21.0060031" lon="105.8424019"/>
+  <node id="11107601188" lat="21.0065705" lon="105.8418985"/>
+  <node id="11107601189" lat="21.0065694" lon="105.8419707"/>
+  <node id="11107601192" lat="21.0067199" lon="105.8421574"/>
+  <node id="11107601193" lat="21.0067242" lon="105.8417935"/>
+  <node id="11107601194" lat="21.0067229" lon="105.8419019"/>
+  <node id="11107601195" lat="21.0067221" lon="105.8419733"/>
+  <node id="11107601196" lat="21.0067150" lon="105.8418402"/>
+  <node id="11107601197" lat="21.0067142" lon="105.8418948"/>
+  <node id="11107601198" lat="21.0065703" lon="105.8418925"/>
+  <node id="11107601199" lat="21.0067131" lon="105.8419059"/>
+  <node id="11107601200" lat="21.0067123" lon="105.8419683"/>
+  <node id="11107601201" lat="21.0065694" lon="105.8419662"/>
+  <node id="11107601202" lat="21.0065702" lon="105.8419038"/>
+  <node id="11107601203" lat="21.0067121" lon="105.8419783"/>
+  <node id="11107601204" lat="21.0067100" lon="105.8421569"/>
+  <node id="11107601505" lat="21.0065689" lon="105.8419763"/>
+  <node id="11107781301" lat="21.0056753" lon="105.8427847"/>
+  <node id="11169867112" lat="21.0072944" lon="105.8416848"/>
+  <node id="11169867113" lat="21.0074293" lon="105.8425863"/>
+  <node id="11169867114" lat="21.0070238" lon="105.8416526"/>
+  <node id="11169867130" lat="21.0071079" lon="105.8421752"/>
+  <node id="11169867131" lat="21.0071981" lon="105.8425445"/>
+  <node id="11178811441" lat="21.0070246" lon="105.8418645"/>
+  <node id="11178811442" lat="21.0071368" lon="105.8418677"/>
+  <node id="11178811443" lat="21.0071578" lon="105.8423484"/>
+  <node id="11178811444" lat="21.0072059" lon="105.8423462"/>
+  <node id="11178811445" lat="21.0072149" lon="105.8425190"/>
+  <node id="11178811446" lat="21.0072770" lon="105.8425791"/>
+  <node id="11178811447" lat="21.0073291" lon="105.8426048"/>
+  <node id="11178811448" lat="21.0074300" lon="105.8426014"/>
+  <node id="11179121093" lat="21.0050212" lon="105.8415799"/>
+  <node id="11180381352" lat="21.0073086" lon="105.8426518"/>
+  <node id="11180381353" lat="21.0073890" lon="105.8427748"/>
+  <node id="11180381354" lat="21.0073094" lon="105.8435659"/>
+  <node id="11180381355" lat="21.0073931" lon="105.8430419"/>
+  <node id="11180381356" lat="21.0071790" lon="105.8424769"/>
+  <node id="11180381357" lat="21.0072171" lon="105.8426080"/>
+  <node id="11180381358" lat="21.0072109" lon="105.8438251"/>
+  <node id="11180381359" lat="21.0073574" lon="105.8417284"/>
+  <node id="11180381360" lat="21.0074225" lon="105.8418397"/>
+  <node id="11180381362" lat="21.0074656" lon="105.8435031"/>
+  <node id="11180381363" lat="21.0072311" lon="105.8426881"/>
+  <node id="11180381364" lat="21.0074335" lon="105.8426907"/>
+  <node id="11180381365" lat="21.0074006" lon="105.8427110"/>
+  <node id="11180381366" lat="21.0073746" lon="105.8427325"/>
+  <node id="11180381367" lat="21.0073505" lon="105.8427786"/>
+  <node id="11180381368" lat="21.0073315" lon="105.8428366"/>
+  <node id="11180381369" lat="21.0073255" lon="105.8428838"/>
+  <node id="11180381370" lat="21.0073345" lon="105.8434224"/>
+  <node id="11180381371" lat="21.0073475" lon="105.8434674"/>
+  <node id="11180381372" lat="21.0073776" lon="105.8435060"/>
+  <node id="11180381373" lat="21.0074136" lon="105.8435157"/>
+  <node id="11180381374" lat="21.0074661" lon="105.8435198"/>
+  <node id="11180381375" lat="21.0070851" lon="105.8430048"/>
+  <node id="11180381376" lat="21.0070842" lon="105.8432210"/>
+  <node id="11180381377" lat="21.0071891" lon="105.8430051"/>
+  <node id="11180381378" lat="21.0071881" lon="105.8432216"/>
+  <node id="11180381379" lat="21.0071179" lon="105.8432212"/>
+  <node id="11180381381" lat="21.0071184" lon="105.8430049"/>
+  <node id="11180381382" lat="21.0071202" lon="105.8423603"/>
+  <node id="11180381383" lat="21.0073952" lon="105.8432613"/>
+  <node id="11180381384" lat="21.0072358" lon="105.8432604"/>
+  <node id="11182952755" lat="21.0051909" lon="105.8415842"/>
+  <node id="11182952756" lat="21.0051900" lon="105.8417164"/>
+  <node id="11182952757" lat="21.0051898" lon="105.8416159"/>
+  <node id="11182952814" lat="21.0056714" lon="105.8429238"/>
+  <node id="11182952817" lat="21.0060224" lon="105.8427450"/>
+  <node id="11182952818" lat="21.0064543" lon="105.8427493"/>
+  <node id="11183802097" lat="21.0071903" lon="105.8425788"/>
+  <node id="11183802098" lat="21.0071196" lon="105.8425785"/>
+  <node id="11183802099" lat="21.0073600" lon="105.8427605"/>
+  <node id="11183802108" lat="21.0073609" lon="105.8434846"/>
+  <node id="11183804940" lat="21.0045332" lon="105.8457696"/>
+  <node id="11184994351" lat="21.0071657" lon="105.8440001"/>
+  <node id="11185061826" lat="21.0062348" lon="105.8424801"/>
+  <node id="11185061827" lat="21.0064433" lon="105.8421528"/>
+  <node id="11186157239" lat="21.0064484" lon="105.8418966"/>
+  <node id="11186157240" lat="21.0064470" lon="105.8419684"/>
+  <node id="11187188353" lat="21.0070338" lon="105.8408261"/>
+  <node id="11187188358" lat="21.0072013" lon="105.8410655"/>
+  <node id="11187188359" lat="21.0070690" lon="105.8409082"/>
+  <node id="11187188365" lat="21.0067497" lon="105.8408444"/>
+  <node id="11187188366" lat="21.0067652" lon="105.8408801"/>
+  <node id="11187188367" lat="21.0068033" lon="105.8409018"/>
+  <node id="11187188368" lat="21.0068490" lon="105.8408991"/>
+  <node id="11187188369" lat="21.0068926" lon="105.8408789"/>
+  <node id="11188251321" lat="21.0057025" lon="105.8427260"/>
+  <node id="11188251322" lat="21.0056983" lon="105.8429118"/>
+  <node id="11188251323" lat="21.0059103" lon="105.8417513"/>
+  <node id="11188251324" lat="21.0059102" lon="105.8417778"/>
+  <node id="11188251325" lat="21.0060054" lon="105.8417994"/>
+  <node id="11188251326" lat="21.0061815" lon="105.8418019"/>
+  <node id="11188251327" lat="21.0067239" lon="105.8418160"/>
+  <node id="11188251328" lat="21.0067361" lon="105.8418161"/>
+  <node id="11188251329" lat="21.0059438" lon="105.8417800"/>
+  <node id="11188251330" lat="21.0060226" lon="105.8427291"/>
+  <node id="11188251331" lat="21.0056871" lon="105.8417608"/>
+  <node id="11188251332" lat="21.0059102" lon="105.8417647"/>
+  <node id="11188251333" lat="21.0060024" lon="105.8418107"/>
+  <node id="11188251334" lat="21.0061814" lon="105.8418143"/>
+  <node id="11188251335" lat="21.0064499" lon="105.8418212"/>
+  <node id="11188251336" lat="21.0067238" lon="105.8418282"/>
+  <node id="11188259037" lat="21.0059438" lon="105.8417682"/>
+  <node id="11188259038" lat="21.0056872" lon="105.8417477"/>
+  <node id="11188259039" lat="21.0056589" lon="105.8424334"/>
+  <node id="11188259040" lat="21.0057019" lon="105.8427846"/>
+  <node id="11188259041" lat="21.0057006" lon="105.8429006"/>
+  <node id="11188259042" lat="21.0056870" lon="105.8429237"/>
+  <node id="11188259043" lat="21.0056937" lon="105.8429191"/>
+  <node id="11222754966" lat="21.0036365" lon="105.8443226"/>
+  <node id="11222754969" lat="21.0036307" lon="105.8444006"/>
+  <node id="11222754970" lat="21.0036251" lon="105.8444773"/>
+  <node id="11222754984" lat="21.0053517" lon="105.8470597"/>
+  <node id="11222754985" lat="21.0050920" lon="105.8469385"/>
+  <node id="11224700081" lat="21.0051745" lon="105.8455655"/>
+  <node id="11224700082" lat="21.0058640" lon="105.8455599"/>
+  <node id="11244136043" lat="21.0033325" lon="105.8463503"/>
+  <node id="11280657890" lat="21.0069667" lon="105.8443672"/>
+  <node id="11296954571" lat="21.0048119" lon="105.8455503"/>
+  <node id="11296954572" lat="21.0038094" lon="105.8448166"/>
+  <node id="11299745420" lat="21.0066485" lon="105.8459004"/>
+  <node id="11299745421" lat="21.0066194" lon="105.8458536"/>
+  <node id="11299745422" lat="21.0066373" lon="105.8458732"/>
+  <node id="11299745423" lat="21.0066383" lon="105.8466017"/>
+  <node id="11335544612" lat="21.0069700" lon="105.8408191"/>
+  <node id="11335544613" lat="21.0072027" lon="105.8411035"/>
+  <node id="11343840516" lat="21.0065569" lon="105.8458287"/>
+  <node id="11393648044" lat="21.0045966" lon="105.8422713"/>
+  <node id="11393648053" lat="21.0049483" lon="105.8418511"/>
+  <node id="11393648056" lat="21.0049450" lon="105.8422822"/>
+  <node id="11393668774" lat="21.0049493" lon="105.8417144"/>
+  <node id="11400065156" lat="21.0049470" lon="105.8420152"/>
+  <node id="11400065159" lat="21.0049482" lon="105.8418635"/>
+  <node id="11480628533" lat="21.0066571" lon="105.8466289"/>
+  <node id="11480628534" lat="21.0067175" lon="105.8469340"/>
+  <node id="11480628535" lat="21.0067445" lon="105.8471184"/>
+  <node id="11491101291" lat="21.0032170" lon="105.8450608"/>
+  <node id="11491101292" lat="21.0032861" lon="105.8451340"/>
+  <node id="11491101293" lat="21.0033708" lon="105.8450413"/>
+  <node id="11491101294" lat="21.0036382" lon="105.8453796"/>
+  <node id="11491101295" lat="21.0037317" lon="105.8453018"/>
+  <node id="11491101296" lat="21.0037153" lon="105.8452814"/>
+  <node id="11491101297" lat="21.0038581" lon="105.8451655"/>
+  <node id="11491101298" lat="21.0036694" lon="105.8449884"/>
+  <node id="11491101299" lat="21.0034314" lon="105.8448624"/>
+  <node id="11491101300" lat="21.0032305" lon="105.8448158"/>
+  <node id="11491101301" lat="21.0031344" lon="105.8448065"/>
+  <node id="11491101302" lat="21.0033344" lon="105.8448354"/>
+  <node id="11491101303" lat="21.0035591" lon="105.8449171"/>
+  <node id="11491101304" lat="21.0037681" lon="105.8450723"/>
+  <node id="11655843015" lat="21.0037912" lon="105.8415497"/>
+  <node id="11769130926" lat="21.0073969" lon="105.8434444"/>
+  <node id="11770725987" lat="21.0057717" lon="105.8424448"/>
+  <node id="11830396487" lat="21.0046462" lon="105.8455324"/>
+  <node id="11830396488" lat="21.0045988" lon="105.8455175"/>
+  <node id="11830396490" lat="21.0059869" lon="105.8457958"/>
+  <node id="11830396508" lat="21.0051466" lon="105.8457803"/>
+  <node id="12045346377" lat="21.0020086" lon="105.8469411"/>
+  <node id="12045346378" lat="21.0020888" lon="105.8468638"/>
+  <node id="12045346379" lat="21.0021383" lon="105.8468656"/>
+  <node id="12045346386" lat="21.0021667" lon="105.8468663"/>
+  <node id="12045346396" lat="21.0036453" lon="105.8467412"/>
+  <node id="12045346401" lat="21.0039312" lon="105.8470866"/>
+  <node id="12353733517" lat="21.0067470" lon="105.8409109"/>
+  <node id="12353733522" lat="21.0069589" lon="105.8413234"/>
+  <node id="12353733523" lat="21.0069654" lon="105.8411458"/>
+  <node id="12353733524" lat="21.0069610" lon="105.8412331"/>
+  <node id="12353733529" lat="21.0064208" lon="105.8408592"/>
+  <node id="12353733530" lat="21.0061633" lon="105.8408499"/>
+  <node id="12353733531" lat="21.0064105" lon="105.8410383"/>
+  <node id="12357563195" lat="21.0057352" lon="105.8411396"/>
+  <node id="12357563196" lat="21.0057351" lon="105.8410419"/>
+  <node id="12553823363" lat="21.0073698" lon="105.8414962"/>
+  <node id="12696230943" lat="21.0034040" lon="105.8450833"/>
+  <node id="12696230945" lat="21.0033972" lon="105.8450747"/>
+  <node id="12925548508" lat="21.0074212" lon="105.8413113"/>
+  <node id="13015219627" lat="21.0033444" lon="105.8411296"/>
+  <node id="13266929103" lat="21.0049501" lon="105.8416135"/>
+  <node id="13266929104" lat="21.0050117" lon="105.8416141"/>
+  <node id="13266929118" lat="21.0037331" lon="105.8429764"/>
+  <node id="13266929119" lat="21.0045603" lon="105.8422701"/>
+  <node id="13266929121" lat="21.0070840" lon="105.8422363"/>
+  <node id="13266929122" lat="21.0070709" lon="105.8421144"/>
+  <node id="13266929123" lat="21.0070233" lon="105.8419998"/>
+  <node id="13266929124" lat="21.0069756" lon="105.8419134"/>
+  <node id="13266929125" lat="21.0069289" lon="105.8418555"/>
+  <node id="13266929126" lat="21.0068697" lon="105.8418275"/>
+  <node id="13266971705" lat="21.0069317" lon="105.8421892"/>
+  <node id="13266971706" lat="21.0068526" lon="105.8421886"/>
+  <node id="13266971707" lat="21.0067333" lon="105.8420754"/>
+  <node id="13373263206" lat="21.0021588" lon="105.8465812"/>
+  <node id="13437119685" lat="21.0072028" lon="105.8406958"/>
+  <node id="13700199490" lat="21.0071697" lon="105.8411451"/>
+  <node id="13700199491" lat="21.0070454" lon="105.8412220"/>
+  <node id="13700199492" lat="21.0070398" lon="105.8416418"/>
+  <node id="13700199493" lat="21.0073264" lon="105.8416857"/>
+  <node id="13700199494" lat="21.0074213" lon="105.8418016"/>
+  <node id="13700199495" lat="21.0074440" lon="105.8419720"/>
+  <node id="13700201103" lat="21.0072217" lon="105.8416479"/>
+  <node id="13700201104" lat="21.0070867" lon="105.8412139"/>
+  <node id="1706569269" lat="21.0067745" lon="105.8473710"/>
+  <node id="1706569272" lat="21.0067742" lon="105.8478932"/>
+  <node id="1706569295" lat="21.0035987" lon="105.8486324"/>
+  <node id="1706569315" lat="21.0061697" lon="105.8480085"/>
+  <node id="1706569368" lat="21.0043635" lon="105.8494530"/>
+  <node id="6600901984" lat="21.0029704" lon="105.8477948"/>
+  <node id="6657913065" lat="21.0034229" lon="105.8477294"/>
+  <node id="6658352092" lat="21.0036219" lon="105.8479597"/>
+  <node id="6658352096" lat="21.0036197" lon="105.8480107"/>
+  <node id="6658352103" lat="21.0054980" lon="105.8472472"/>
+  <node id="6658352106" lat="21.0058900" lon="105.8472977"/>
+  <node id="7216058988" lat="21.0037822" lon="105.8473695"/>
+  <node id="7216058989" lat="21.0035232" lon="105.8476248"/>
+  <node id="7668548395" lat="21.0058700" lon="105.8478988"/>
+  <node id="7668548396" lat="21.0058746" lon="105.8482648"/>
+  <node id="7668548397" lat="21.0061648" lon="105.8482627"/>
+  <node id="7668548398" lat="21.0064680" lon="105.8478942"/>
+  <node id="7668548399" lat="21.0063761" lon="105.8479844"/>
+  <node id="7668548402" lat="21.0060698" lon="105.8478950"/>
+  <node id="7668548404" lat="21.0058744" lon="105.8482301"/>
+  <node id="7702519764" lat="21.0021784" lon="105.8489715"/>
+  <node id="7702519765" lat="21.0021069" lon="105.8490419"/>
+  <node id="7702519783" lat="21.0031781" lon="105.8477910"/>
+  <node id="7702548104" lat="21.0027592" lon="105.8484030"/>
+  <node id="7702548109" lat="21.0027490" lon="105.8492138"/>
+  <node id="7702548110" lat="21.0031061" lon="105.8492141"/>
+  <node id="7702548111" lat="21.0031096" lon="105.8488965"/>
+  <node id="7702548112" lat="21.0034430" lon="105.8490535"/>
+  <node id="7702548113" lat="21.0045308" lon="105.8489746"/>
+  <node id="7702548115" lat="21.0034510" lon="105.8486250"/>
+  <node id="7702548119" lat="21.0036100" lon="105.8483047"/>
+  <node id="7702548120" lat="21.0040449" lon="105.8482003"/>
+  <node id="7702548121" lat="21.0042920" lon="105.8482295"/>
+  <node id="7702548122" lat="21.0046719" lon="105.8481306"/>
+  <node id="7702548123" lat="21.0047069" lon="105.8478453"/>
+  <node id="7702571814" lat="21.0037794" lon="105.8483163"/>
+  <node id="7702571815" lat="21.0037976" lon="105.8480599"/>
+  <node id="7843976738" lat="21.0029404" lon="105.8477603"/>
+  <node id="8016235122" lat="21.0047363" lon="105.8473469"/>
+  <node id="8016235123" lat="21.0047777" lon="105.8474058"/>
+  <node id="8016235124" lat="21.0047777" lon="105.8474380"/>
+  <node id="8016235125" lat="21.0045611" lon="105.8474380"/>
+  <node id="8016235128" lat="21.0046464" lon="105.8472190"/>
+  <node id="8016235132" lat="21.0047131" lon="105.8473139"/>
+  <node id="8016235141" lat="21.0020521" lon="105.8490958"/>
+  <node id="8016235142" lat="21.0016493" lon="105.8486258"/>
+  <node id="8016235143" lat="21.0018197" lon="105.8484582"/>
+  <node id="8771187018" lat="21.0012518" lon="105.8476608"/>
+  <node id="8771187019" lat="21.0022820" lon="105.8488498"/>
+  <node id="8771187020" lat="21.0031504" lon="105.8480164"/>
+  <node id="10126298915" lat="21.0022225" lon="105.8489282"/>
+  <node id="11046716583" lat="21.0067747" lon="105.8473308"/>
+  <node id="11046716584" lat="21.0066712" lon="105.8472081"/>
+  <node id="11046716585" lat="21.0061685" lon="105.8472048"/>
+  <node id="11046716603" lat="21.0063437" lon="105.8479796"/>
+  <node id="11046716604" lat="21.0059608" lon="105.8475598"/>
+  <node id="11046717005" lat="21.0057840" lon="105.8478152"/>
+  <node id="11046717007" lat="21.0051096" lon="105.8478101"/>
+  <node id="11046717008" lat="21.0045437" lon="105.8477886"/>
+  <node id="11046717009" lat="21.0060486" lon="105.8478718"/>
+  <node id="11046717010" lat="21.0058683" lon="105.8478664"/>
+  <node id="11046717011" lat="21.0044810" lon="105.8478358"/>
+  <node id="11046717012" lat="21.0044759" lon="105.8472967"/>
+  <node id="11046717013" lat="21.0042080" lon="105.8472913"/>
+  <node id="11046717014" lat="21.0041204" lon="105.8473020"/>
+  <node id="11046717015" lat="21.0040603" lon="105.8473181"/>
+  <node id="11046717016" lat="21.0040052" lon="105.8473584"/>
+  <node id="11046717017" lat="21.0035520" lon="105.8478090"/>
+  <node id="11046717018" lat="21.0037929" lon="105.8481257"/>
+  <node id="11046717019" lat="21.0037047" lon="105.8479847"/>
+  <node id="11046717020" lat="21.0035970" lon="105.8478841"/>
+  <node id="11046717021" lat="21.0037197" lon="105.8480611"/>
+  <node id="11046717022" lat="21.0047460" lon="105.8481361"/>
+  <node id="11046717023" lat="21.0042780" lon="105.8484135"/>
+  <node id="11046717024" lat="21.0043694" lon="105.8484236"/>
+  <node id="11046717025" lat="21.0046680" lon="105.8485353"/>
+  <node id="11046717026" lat="21.0043597" lon="105.8485124"/>
+  <node id="11046717027" lat="21.0032796" lon="105.8488981"/>
+  <node id="11046717028" lat="21.0032883" lon="105.8482504"/>
+  <node id="11046717029" lat="21.0032657" lon="105.8481995"/>
+  <node id="11046717030" lat="21.0031505" lon="105.8481807"/>
+  <node id="11046717031" lat="21.0027473" lon="105.8485642"/>
+  <node id="11046717033" lat="21.0031874" lon="105.8477812"/>
+  <node id="11046717035" lat="21.0032734" lon="105.8478809"/>
+  <node id="11046717036" lat="21.0039345" lon="105.8472115"/>
+  <node id="11200436041" lat="21.0059662" lon="105.8473080"/>
+  <node id="11299745416" lat="21.0063093" lon="105.8472068"/>
+  <node id="11299745418" lat="21.0063325" lon="105.8472063"/>
+  <node id="11299745430" lat="21.0063748" lon="105.8473225"/>
+  <node id="11299745431" lat="21.0059776" lon="105.8476592"/>
+  <node id="11299745432" lat="21.0059425" lon="105.8477585"/>
+  <node id="11299745437" lat="21.0059589" lon="105.8476516"/>
+  <node id="11299745440" lat="21.0058379" lon="105.8472910"/>
+  <node id="11480628536" lat="21.0067094" lon="105.8471954"/>
+  <node id="11774876826" lat="21.0066525" lon="105.8473248"/>
+  <node id="11774876829" lat="21.0065815" lon="105.8478926"/>
+  <node id="11774876830" lat="21.0064897" lon="105.8478929"/>
+  <node id="11774876833" lat="21.0065628" lon="105.8473250"/>
+  <node id="11774876834" lat="21.0066925" lon="105.8478932"/>
+  <node id="11774876835" lat="21.0064309" lon="105.8479451"/>
+  <node id="11813606299" lat="21.0058732" lon="105.8478005"/>
+  <node id="11813606300" lat="21.0057398" lon="105.8478881"/>
+  <node id="11813606301" lat="21.0055430" lon="105.8478990"/>
+  <node id="11813606302" lat="21.0056701" lon="105.8479033"/>
+  <node id="11813606306" lat="21.0063173" lon="105.8479507"/>
+  <node id="11813606318" lat="21.0064673" lon="105.8479457"/>
+  <node id="11813606321" lat="21.0066221" lon="105.8472078"/>
+  <node id="12019372155" lat="21.0033487" lon="105.8478075"/>
+  <node id="13373259691" lat="21.0029487" lon="105.8475187"/>
+  <node id="13390026914" lat="21.0033399" lon="105.8478175"/>
+  <node id="98024389" lat="21.0078503" lon="105.8412125"/>
+  <node id="444240487" lat="21.0076852" lon="105.8413643"/>
+  <node id="1495022756" lat="21.0076693" lon="105.8407052"/>
+  <node id="1497969796" lat="21.0082535" lon="105.8412047"/>
+  <node id="9120223576" lat="21.0076072" lon="105.8406806"/>
+  <node id="11187188357" lat="21.0075889" lon="105.8406750"/>
+  <node id="11335544614" lat="21.0076163" lon="105.8406809"/>
+  <node id="13700199487" lat="21.0080508" lon="105.8407409"/>
+  <node id="13700199489" lat="21.0076193" lon="105.8406909"/>
+  <node id="13700199496" lat="21.0078903" lon="105.8419773"/>
+  <node id="13700199497" lat="21.0081853" lon="105.8415655"/>
+  <node id="13700199498" lat="21.0083605" lon="105.8414869"/>
+  <node id="13700199499" lat="21.0083668" lon="105.8411677"/>
+  <node id="13700199500" lat="21.0082090" lon="105.8409893"/>
+  <node id="13700201101" lat="21.0079217" lon="105.8418971"/>
+  <node id="13700201102" lat="21.0082767" lon="105.8415058"/>
+  <way id="179997578">
+    <nd ref="1904406855"/>
+    <nd ref="11187188363"/>
+    <nd ref="11187188362"/>
+    <nd ref="11187188361"/>
+    <nd ref="1904406847"/>
+    <nd ref="7840359701"/>
+    <nd ref="7840359702"/>
+    <nd ref="1904406857"/>
+    <nd ref="2499827533"/>
+    <nd ref="2499827535"/>
+    <nd ref="1904406843"/>
+    <nd ref="1904406840"/>
+    <nd ref="7840359708"/>
+    <nd ref="2499827540"/>
+    <nd ref="11187188340"/>
+    <nd ref="2499827541"/>
+    <nd ref="11187188341"/>
+    <nd ref="2499827542"/>
+    <nd ref="11187173536"/>
+    <nd ref="11187188337"/>
+    <nd ref="2499827543"/>
+    <nd ref="2499827546"/>
+    <nd ref="11187188338"/>
+    <nd ref="2499827545"/>
+    <nd ref="11187188339"/>
+    <nd ref="2499827544"/>
+    <nd ref="7840359709"/>
+    <nd ref="1904406855"/>
+  </way>
+  <way id="1207347226">
+    <nd ref="11187188364"/>
+    <nd ref="11200046225"/>
+    <nd ref="11187188365"/>
+    <nd ref="11187188366"/>
+    <nd ref="11187188367"/>
+    <nd ref="11187188368"/>
+    <nd ref="11187188369"/>
+    <nd ref="11335544612"/>
+    <nd ref="10131967264"/>
+    <nd ref="11335544622"/>
+    <nd ref="11187188371"/>
+    <nd ref="7837621699"/>
+    <nd ref="7837621698"/>
+    <nd ref="7595842011"/>
+    <nd ref="9439560316"/>
+    <nd ref="9439560314"/>
+    <nd ref="9439560315"/>
+    <nd ref="11187188364"/>
+  </way>
+  <way id="1189683385">
+    <nd ref="1706569276"/>
+    <nd ref="11224700082"/>
+    <nd ref="11224700081"/>
+    <nd ref="1706569335"/>
+    <nd ref="7222683783"/>
+    <nd ref="11296954571"/>
+    <nd ref="11830396487"/>
+    <nd ref="11830396488"/>
+    <nd ref="1706569342"/>
+    <nd ref="1706569298"/>
+    <nd ref="11296954572"/>
+    <nd ref="1706569260"/>
+    <nd ref="11222754970"/>
+    <nd ref="11222754969"/>
+    <nd ref="11222754966"/>
+    <nd ref="1706569264"/>
+    <nd ref="13266929118"/>
+    <nd ref="1706569330"/>
+    <nd ref="2266120491"/>
+    <nd ref="8016235099"/>
+    <nd ref="7702476980"/>
+    <nd ref="7702492885"/>
+    <nd ref="7702476984"/>
+    <nd ref="7702476983"/>
+    <nd ref="1706569262"/>
+    <nd ref="13266929119"/>
+    <nd ref="11393648044"/>
+    <nd ref="1706569341"/>
+    <nd ref="11393648056"/>
+    <nd ref="11400065156"/>
+    <nd ref="11400065159"/>
+    <nd ref="11393648053"/>
+    <nd ref="11393668774"/>
+    <nd ref="13266929103"/>
+    <nd ref="13266929104"/>
+    <nd ref="7966635637"/>
+    <nd ref="11182952757"/>
+    <nd ref="11169867114"/>
+    <nd ref="7984241334"/>
+    <nd ref="11169867112"/>
+    <nd ref="11180381359"/>
+    <nd ref="1706569322"/>
+    <nd ref="11180381360"/>
+    <nd ref="11169867113"/>
+    <nd ref="11178811448"/>
+    <nd ref="7984241342"/>
+    <nd ref="11180381364"/>
+    <nd ref="11180381362"/>
+    <nd ref="11180381374"/>
+    <nd ref="7984241345"/>
+    <nd ref="1706569263"/>
+    <nd ref="1706569323"/>
+    <nd ref="1706569340"/>
+    <nd ref="1706569321"/>
+    <nd ref="7190777926"/>
+    <nd ref="11101880678"/>
+    <nd ref="1706569285"/>
+    <nd ref="11101880677"/>
+    <nd ref="1706569276"/>
+  </way>
+  <way id="1196812869">
+    <nd ref="11104946598"/>
+    <nd ref="11104946599"/>
+    <nd ref="11104946600"/>
+    <nd ref="11104946601"/>
+    <nd ref="11104946598"/>
+  </way>
+  <way id="1196812871">
+    <nd ref="11104946584"/>
+    <nd ref="11104946603"/>
+    <nd ref="11104946604"/>
+    <nd ref="11104949305"/>
+    <nd ref="11104946584"/>
+  </way>
+  <way id="1196812872">
+    <nd ref="11104949308"/>
+    <nd ref="11104949309"/>
+    <nd ref="11104949310"/>
+    <nd ref="11104949311"/>
+    <nd ref="11104949308"/>
+  </way>
+  <way id="1196812873">
+    <nd ref="11104949312"/>
+    <nd ref="11104949313"/>
+    <nd ref="11104949314"/>
+    <nd ref="11104949315"/>
+    <nd ref="11104949312"/>
+  </way>
+  <way id="1196812874">
+    <nd ref="11104949316"/>
+    <nd ref="11104949317"/>
+    <nd ref="11104949318"/>
+    <nd ref="11104949319"/>
+    <nd ref="11104949316"/>
+  </way>
+  <way id="1197061356">
+    <nd ref="11107601196"/>
+    <nd ref="11107601197"/>
+    <nd ref="11107601198"/>
+    <nd ref="11101880594"/>
+    <nd ref="11107601196"/>
+  </way>
+  <way id="1197061357">
+    <nd ref="11107601199"/>
+    <nd ref="11107601200"/>
+    <nd ref="11107601201"/>
+    <nd ref="11107601202"/>
+    <nd ref="11107601199"/>
+  </way>
+  <way id="1207479210">
+    <nd ref="1706569405"/>
+    <nd ref="11107601192"/>
+    <nd ref="11107601204"/>
+    <nd ref="11107601203"/>
+    <nd ref="11107601505"/>
+    <nd ref="11101880595"/>
+    <nd ref="11185061827"/>
+    <nd ref="11101880592"/>
+    <nd ref="11104946596"/>
+    <nd ref="11104946602"/>
+    <nd ref="11104946597"/>
+    <nd ref="11104946582"/>
+    <nd ref="1706569275"/>
+    <nd ref="7668352984"/>
+    <nd ref="7668359985"/>
+    <nd ref="7668532068"/>
+    <nd ref="11101880578"/>
+    <nd ref="7668532067"/>
+    <nd ref="11104946586"/>
+    <nd ref="7668532063"/>
+    <nd ref="7668532062"/>
+    <nd ref="11101880593"/>
+    <nd ref="1706569258"/>
+    <nd ref="11188251324"/>
+    <nd ref="11188251332"/>
+    <nd ref="11188251323"/>
+    <nd ref="11188259037"/>
+    <nd ref="11188251325"/>
+    <nd ref="11188251326"/>
+    <nd ref="11188251327"/>
+    <nd ref="11188251328"/>
+    <nd ref="13266971707"/>
+    <nd ref="1706569405"/>
+  </way>
+  <way id="1237202846">
+    <nd ref="7843976791"/>
+    <nd ref="7843976790"/>
+    <nd ref="11491101291"/>
+    <nd ref="11491101292"/>
+    <nd ref="11491101293"/>
+    <nd ref="12696230945"/>
+    <nd ref="12696230943"/>
+    <nd ref="11491101294"/>
+    <nd ref="11491101295"/>
+    <nd ref="11491101296"/>
+    <nd ref="11491101297"/>
+    <nd ref="11491101304"/>
+    <nd ref="11491101298"/>
+    <nd ref="11491101303"/>
+    <nd ref="11491101299"/>
+    <nd ref="11491101302"/>
+    <nd ref="11491101300"/>
+    <nd ref="11491101301"/>
+    <nd ref="7843976791"/>
+  </way>
+  <way id="1189683386">
+    <nd ref="11046717017"/>
+    <nd ref="11046717016"/>
+    <nd ref="11046717015"/>
+    <nd ref="11046717014"/>
+    <nd ref="11046717013"/>
+    <nd ref="11046717012"/>
+    <nd ref="11046717011"/>
+    <nd ref="7702548123"/>
+    <nd ref="7702548122"/>
+    <nd ref="11046717022"/>
+    <nd ref="11046717025"/>
+    <nd ref="11046717026"/>
+    <nd ref="11046717024"/>
+    <nd ref="11046717023"/>
+    <nd ref="7702548121"/>
+    <nd ref="7702548120"/>
+    <nd ref="7702571815"/>
+    <nd ref="11046717019"/>
+    <nd ref="11046717020"/>
+    <nd ref="11046717017"/>
+  </way>
+  <way id="1189683389">
+    <nd ref="7668548395"/>
+    <nd ref="11046717010"/>
+    <nd ref="11046717009"/>
+    <nd ref="7668548402"/>
+    <nd ref="1706569315"/>
+    <nd ref="7668548397"/>
+    <nd ref="7668548396"/>
+    <nd ref="7668548404"/>
+    <nd ref="7668548395"/>
+  </way>
+  <way id="1189683390">
+    <nd ref="7702548113"/>
+    <nd ref="1706569368"/>
+    <nd ref="7702548112"/>
+    <nd ref="7702548115"/>
+    <nd ref="1706569295"/>
+    <nd ref="7702548113"/>
+  </way>
+  <way id="1189683391">
+    <nd ref="6658352092"/>
+    <nd ref="11046717021"/>
+    <nd ref="11046717018"/>
+    <nd ref="7702571814"/>
+    <nd ref="7702548119"/>
+    <nd ref="6658352096"/>
+    <nd ref="6658352092"/>
+  </way>
+  <way id="1189683392">
+    <nd ref="11046717030"/>
+    <nd ref="11046717029"/>
+    <nd ref="11046717028"/>
+    <nd ref="11046717027"/>
+    <nd ref="7702548111"/>
+    <nd ref="7702548110"/>
+    <nd ref="7702548109"/>
+    <nd ref="11046717031"/>
+    <nd ref="11046717030"/>
+  </way>
+  <way id="1189683394">
+    <nd ref="10126298915"/>
+    <nd ref="7702519764"/>
+    <nd ref="7702519765"/>
+    <nd ref="8016235141"/>
+    <nd ref="8016235142"/>
+    <nd ref="8016235143"/>
+    <nd ref="10126298915"/>
+  </way>
+  <way id="210721031">
+    <nd ref="8771187019"/>
+    <nd ref="8771187018"/>
+    <nd ref="7702548098"/>
+    <nd ref="12045346377"/>
+    <nd ref="12045346378"/>
+    <nd ref="12045346379"/>
+    <nd ref="12045346386"/>
+    <nd ref="6658352089"/>
+    <nd ref="7843976739"/>
+    <nd ref="7843976738"/>
+    <nd ref="6600901984"/>
+    <nd ref="8771187020"/>
+    <nd ref="7702548104"/>
+    <nd ref="8771187019"/>
+  </way>
+  <way id="1189683387">
+    <nd ref="11046716598"/>
+    <nd ref="11046716599"/>
+    <nd ref="8034817863"/>
+    <nd ref="8034817858"/>
+    <nd ref="8034817856"/>
+    <nd ref="11183804940"/>
+    <nd ref="1706569304"/>
+    <nd ref="6657842577"/>
+    <nd ref="11830396508"/>
+    <nd ref="1706569336"/>
+    <nd ref="1706569350"/>
+    <nd ref="8016235118"/>
+    <nd ref="8016235115"/>
+    <nd ref="7056058609"/>
+    <nd ref="7056058608"/>
+    <nd ref="11830396490"/>
+    <nd ref="1706569281"/>
+    <nd ref="1706569308"/>
+    <nd ref="1706569303"/>
+    <nd ref="11343840516"/>
+    <nd ref="1706569271"/>
+    <nd ref="11299745421"/>
+    <nd ref="11299745422"/>
+    <nd ref="11299745420"/>
+    <nd ref="11299745423"/>
+    <nd ref="11480628533"/>
+    <nd ref="1706569325"/>
+    <nd ref="11480628534"/>
+    <nd ref="11480628535"/>
+    <nd ref="11046716582"/>
+    <nd ref="11480628536"/>
+    <nd ref="11046716584"/>
+    <nd ref="11813606321"/>
+    <nd ref="11299745418"/>
+    <nd ref="11299745416"/>
+    <nd ref="11046716585"/>
+    <nd ref="11046716586"/>
+    <nd ref="11046716587"/>
+    <nd ref="11046716588"/>
+    <nd ref="11222754984"/>
+    <nd ref="11222754985"/>
+    <nd ref="11046716592"/>
+    <nd ref="10126209685"/>
+    <nd ref="6657913066"/>
+    <nd ref="10126209544"/>
+    <nd ref="11046716593"/>
+    <nd ref="1944623872"/>
+    <nd ref="1944623880"/>
+    <nd ref="11046716594"/>
+    <nd ref="11046716595"/>
+    <nd ref="11046716596"/>
+    <nd ref="11046716597"/>
+    <nd ref="11046716598"/>
+  </way>
+  <way id="1189683388">
+    <nd ref="8016235125"/>
+    <nd ref="8016235124"/>
+    <nd ref="8016235123"/>
+    <nd ref="8016235122"/>
+    <nd ref="8016235132"/>
+    <nd ref="8016235128"/>
+    <nd ref="11046716602"/>
+    <nd ref="11046716601"/>
+    <nd ref="11046716600"/>
+    <nd ref="6658352103"/>
+    <nd ref="11299745440"/>
+    <nd ref="6658352106"/>
+    <nd ref="11200436041"/>
+    <nd ref="11299745430"/>
+    <nd ref="11774876833"/>
+    <nd ref="11774876826"/>
+    <nd ref="11046716583"/>
+    <nd ref="1706569269"/>
+    <nd ref="1706569272"/>
+    <nd ref="11774876834"/>
+    <nd ref="11774876829"/>
+    <nd ref="11774876830"/>
+    <nd ref="7668548398"/>
+    <nd ref="11813606318"/>
+    <nd ref="11774876835"/>
+    <nd ref="7668548399"/>
+    <nd ref="11046716603"/>
+    <nd ref="11813606306"/>
+    <nd ref="11046716604"/>
+    <nd ref="11299745437"/>
+    <nd ref="11299745431"/>
+    <nd ref="11299745432"/>
+    <nd ref="11813606299"/>
+    <nd ref="11046717005"/>
+    <nd ref="11813606300"/>
+    <nd ref="11813606302"/>
+    <nd ref="11813606301"/>
+    <nd ref="11046717007"/>
+    <nd ref="11046717008"/>
+    <nd ref="8016235125"/>
+  </way>
+  <way id="1189683393">
+    <nd ref="1706569329"/>
+    <nd ref="11046717038"/>
+    <nd ref="11046717037"/>
+    <nd ref="11046717036"/>
+    <nd ref="7216058988"/>
+    <nd ref="7216058989"/>
+    <nd ref="6657913065"/>
+    <nd ref="12019372155"/>
+    <nd ref="13390026914"/>
+    <nd ref="11046717035"/>
+    <nd ref="11046717033"/>
+    <nd ref="7702519783"/>
+    <nd ref="13373259691"/>
+    <nd ref="9918349791"/>
+    <nd ref="13373263206"/>
+    <nd ref="7843976736"/>
+    <nd ref="9918349790"/>
+    <nd ref="7702548096"/>
+    <nd ref="7702548095"/>
+    <nd ref="1706569282"/>
+    <nd ref="7702548093"/>
+    <nd ref="7702548094"/>
+    <nd ref="11244136043"/>
+    <nd ref="12045346396"/>
+    <nd ref="12045346401"/>
+    <nd ref="1706569329"/>
+  </way>
+
+</osm>

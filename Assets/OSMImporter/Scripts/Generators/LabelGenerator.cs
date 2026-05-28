@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using OSMImporter.Data;
 using OSMImporter.Geo;
-
+using OSMImporter.Map;
 namespace OSMImporter.Generators
 {
     /// <summary>

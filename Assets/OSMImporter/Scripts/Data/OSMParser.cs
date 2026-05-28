@@ -56,6 +56,33 @@ namespace OSMImporter.Data
                 }
                 mapData.Ways.Add(way);
             }
+
+            // Parse relations (for multipolygons like lakes, complex areas)
+            foreach (XmlNode xmlRelation in doc.GetElementsByTagName("relation"))
+            {
+                OSMRelation relation = new OSMRelation { Id = GetLong(xmlRelation, "id") };
+                foreach (XmlNode child in xmlRelation.ChildNodes)
+                {
+                    if (child.Name == "member")
+                    {
+                        var member = new OSMRelationMember
+                        {
+                            Type = GetString(child, "type"),
+                            Ref = GetLong(child, "ref"),
+                            Role = GetString(child, "role")
+                        };
+                        relation.Members.Add(member);
+                    }
+                    else if (child.Name == "tag")
+                    {
+                        string k = GetString(child, "k");
+                        string v = GetString(child, "v");
+                        if (!string.IsNullOrEmpty(k)) relation.Tags[k] = v;
+                    }
+                }
+                mapData.Relations.Add(relation);
+            }
+            
             return mapData;
         }
 

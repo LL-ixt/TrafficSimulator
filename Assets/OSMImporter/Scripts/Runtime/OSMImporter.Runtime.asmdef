@@ -1,0 +1,18 @@
+{
+    "name": "OSMImporter.Runtime",
+    "rootNamespace": "OSMImporter.Runtime",
+    "references": [
+        "OSMImporter.Data",
+        "OSMImporter.Generators",
+        "OSMImporter.Navigation"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

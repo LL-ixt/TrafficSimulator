@@ -1,0 +1,337 @@
+{
+  "accessors": [
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 276,
+      "max": [
+        1.0000001192092896,
+        1.2991644144058228,
+        17.477571487426758
+      ],
+      "min": [
+        -1.0,
+        -1.4689315557479858,
+        -6.153459548950195
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 3312,
+      "componentType": 5126,
+      "count": 276,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 276,
+      "max": [
+        0.875,
+        1.0
+      ],
+      "min": [
+        0.125,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "componentType": 5125,
+      "count": 432,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 6624,
+      "componentType": 5126,
+      "count": 8223,
+      "max": [
+        33.55092239379883,
+        12.05989933013916,
+        11.316556930541992
+      ],
+      "min": [
+        -33.49909973144531,
+        -10.049708366394043,
+        -17.518903732299805
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "byteOffset": 105300,
+      "componentType": 5126,
+      "count": 8223,
+      "max": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "min": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "byteOffset": 2208,
+      "componentType": 5126,
+      "count": 8223,
+      "max": [
+        0.8750000596046448,
+        1.0
+      ],
+      "min": [
+        0.125,
+        0.0
+      ],
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 0,
+      "byteOffset": 1728,
+      "componentType": 5125,
+      "count": 12240,
+      "type": "SCALAR"
+    }
+  ],
+  "asset": {
+    "extras": {
+      "author": "raffiramadhan (https://sketchfab.com/raffiramadhan)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/bench-low-poly-02220afd8d234e99a72789b0a5e960a1",
+      "title": "Bench low poly"
+    },
+    "generator": "Sketchfab-15.44.0",
+    "version": "2.0"
+  },
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 50688,
+      "name": "floatBufferViews",
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 67992,
+      "byteOffset": 50688,
+      "byteStride": 8,
+      "name": "floatBufferViews",
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 203976,
+      "byteOffset": 118680,
+      "byteStride": 12,
+      "name": "floatBufferViews",
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 322656,
+      "uri": "scene.bin"
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "Material.003",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.2980650742199495,
+          0.08221270453035617,
+          0.01578607192124163,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.8718821584140305
+      }
+    },
+    {
+      "doubleSided": true,
+      "name": "Material.004",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.21268650988489224,
+          0.07606078031699964,
+          0.024598826406844528,
+          1.0
+        ],
+        "metallicFactor": 0.4,
+        "roughnessFactor": 0.9791914005083039
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "Cube.031_Material.003_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 0,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0,
+          "mode": 4
+        }
+      ]
+    },
+    {
+      "name": "Cube.039_Material.004_0",
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 5,
+            "POSITION": 4,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 1,
+          "mode": 4
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "children": [
+        1
+      ],
+      "matrix": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.220446049250313e-16,
+        -1.0,
+        0.0,
+        0.0,
+        1.0,
+        2.220446049250313e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "Sketchfab_model"
+    },
+    {
+      "children": [
+        2
+      ],
+      "matrix": [
+        0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.009999999776482582,
+        0.0,
+        0.0,
+        -0.009999999776482582,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "name": "e89eff4465014d2db97065da957b7c51.fbx"
+    },
+    {
+      "children": [
+        3,
+        5
+      ],
+      "name": "RootNode"
+    },
+    {
+      "children": [
+        4
+      ],
+      "matrix": [
+        312.7391357421875,
+        0.0,
+        0.0,
+        0.0,
+        -0.0,
+        -1.1881187433653942e-05,
+        -72.92620849609278,
+        0.0,
+        0.0,
+        6.18425130844108,
+        -1.0075424247010564e-06,
+        0.0,
+        -0.3626227378845215,
+        31.74886703491211,
+        2.0881295204162598,
+        1.0
+      ],
+      "name": "Cube.031"
+    },
+    {
+      "mesh": 0,
+      "name": "Cube.031_Material.003_0"
+    },
+    {
+      "children": [
+        6
+      ],
+      "matrix": [
+        -9.800555229187012,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        1.596713116356314e-06,
+        9.800555229186882,
+        -0.0,
+        -0.0,
+        -9.800555229186882,
+        1.596713116356314e-06,
+        -0.0,
+        0.36263465881347656,
+        -31.74886703491211,
+        -2.0881295204162598,
+        1.0
+      ],
+      "name": "Cube.039"
+    },
+    {
+      "mesh": 1,
+      "name": "Cube.039_Material.004_0"
+    }
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Sketchfab_Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ]
+}

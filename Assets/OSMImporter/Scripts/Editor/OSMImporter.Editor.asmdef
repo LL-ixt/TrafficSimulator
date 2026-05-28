@@ -2,7 +2,13 @@
     "name": "OSMImporter.Editor",
     "rootNamespace": "OSMImporter.Editor",
     "references": [
-        "OSMImporter.Runtime"
+        "OSMImporter.Navigation",
+        "OSMImporter.Runtime",
+        "OSMImporter.Data",
+        "OSMImporter.Generators",
+        "OSMImporter.Traffic",
+        "OSMImporter.Map",
+        "OSMImporter.Geo"
     ],
     "includePlatforms": [
         "Editor"

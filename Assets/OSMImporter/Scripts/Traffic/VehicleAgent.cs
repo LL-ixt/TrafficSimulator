@@ -26,7 +26,7 @@ namespace OSMImporter.Traffic
         // ── Config (set by TrafficSpawner) ────────────────────────────────────
         [HideInInspector] public WaypointGraph              Graph;
         [HideInInspector] public VehicleMeshBuilder.VehicleType VehicleType;
-        [HideInInspector] public float                      BaseSpeed = 8f;
+        [HideInInspector] public float                      BaseSpeed = 100f;
 
         [Header("Steering")]
         public float RotationSpeed  = 240f;   // deg/s
@@ -72,7 +72,8 @@ namespace OSMImporter.Traffic
 
             _startNodeId = nearest.OSMNodeId;
             transform.position = WithY(nearest.Position);
-            _currentSpeed      = BaseSpeed;
+            _currentSpeed      = BaseSpeed;//
+            _currentSpeed = 100f;
 
             PickNewDestination();
         }

@@ -1,0 +1,16 @@
+{
+    "name": "OSMImporter.Traffic",
+    "rootNamespace": "OSMImporter.Traffic",
+    "references": [
+        "GUID:2138d0a10dae24f4491a7357366b8f6a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
