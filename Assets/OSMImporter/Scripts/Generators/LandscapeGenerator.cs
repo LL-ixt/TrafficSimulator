@@ -5,12 +5,12 @@ using OSMImporter.Geo;
 
 namespace OSMImporter.Generators
 {
-    public static class GrassGenerator
+    public static class LandscapeGenerator
     {
-        public static List<GameObject> Generate(OSMMapData mapData, Transform parent, Material grassMaterial, 
+        public static List<GameObject> Generate(OSMMapData mapData, Transform parent, BuildingMaterialProfileAsset asset, 
             double globalOriginLat = 181f, double globalOriginLon = 181f, bool globalOriginOverride = false)
         {
-            var grass = new List<GameObject>();
+            var landscapes = new List<GameObject>();
             double originLat, originLon;
             if (globalOriginOverride)
             {
@@ -23,35 +23,50 @@ namespace OSMImporter.Generators
                 originLon = mapData.Bounds.CenterLon;
             }
 
-            foreach (var way in mapData.GetWater())
+            // Generate grass areas
+            foreach (var way in mapData.GetGrass())
             {
-                var footprint = new List<Vector3>();
-                for (int i = 0; i < way.NodeRefs.Count - 1; i++)
-                {
-                    if (mapData.Nodes.TryGetValue(way.NodeRefs[i], out OSMNode node))
-                        footprint.Add(MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon));
-                }
+                var footprint = BuildFootprint(mapData, way, originLat, originLon);
                 if (footprint.Count < 3) continue;
 
-                float height = 3f;
-
-                GameObject grassObj = CreateGrassMesh(way.Id, footprint, height, grassMaterial);
-                
-                grassObj.transform.SetParent(parent, false);
-                grassObj.name = $"Grass_{way.Id}";
-                grass.Add(grassObj);
+                GameObject landscapeObj = CreateLandscapeMesh(way.Id, footprint, asset.grassMaterial, "Grass");
+                landscapeObj.transform.SetParent(parent, false);
+                landscapes.Add(landscapeObj);
             }
-            return grass;
+
+            // Generate water areas
+            foreach (var way in mapData.GetWater())
+            {
+                var footprint = BuildFootprint(mapData, way, originLat, originLon);
+                if (footprint.Count < 3) continue;
+
+                GameObject landscapeObj = CreateLandscapeMesh(way.Id, footprint, asset.waterMaterial, "Water");
+                landscapeObj.transform.SetParent(parent, false);
+                landscapes.Add(landscapeObj);
+            }
+
+            return landscapes;
         }
-        private static GameObject CreateGrassMesh(long wayId, List<Vector3> footprint, float height, Material grassMaterial)
+
+        private static List<Vector3> BuildFootprint(OSMMapData mapData, OSMWay way, double originLat, double originLon)
+        {
+            var footprint = new List<Vector3>();
+            for (int i = 0; i < way.NodeRefs.Count - 1; i++)
+            {
+                if (mapData.Nodes.TryGetValue(way.NodeRefs[i], out OSMNode node))
+                    footprint.Add(MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon));
+            }
+            return footprint;
+        }
+        private static GameObject CreateLandscapeMesh(long wayId, List<Vector3> footprint, Material landscapeMaterial, string type)
         {
             // ... (Giữ nguyên phần tạo GameObject, Vertices và UV như cũ) ...
-            GameObject obj = new GameObject($"Grass_{wayId}");
+            GameObject obj = new GameObject($"{type}_{wayId}");
             MeshFilter mf = obj.AddComponent<MeshFilter>();
             MeshRenderer mr = obj.AddComponent<MeshRenderer>();
-            mr.sharedMaterial = grassMaterial;
+            mr.sharedMaterial = landscapeMaterial;
 
-            Mesh mesh = new Mesh { name = $"GrassMesh_{wayId}" };
+            Mesh mesh = new Mesh { name = $"{type}Mesh_{wayId}" };
 
             int count = footprint.Count;
             Vector3[] vertices = new Vector3[count];
@@ -69,13 +84,12 @@ namespace OSMImporter.Generators
                 if (vertices[i].z > maxZ) maxZ = vertices[i].z;
             }
 
-            float width = maxX - minX;
-            float depth = maxZ - minZ;
+            float grassTextureSizeInMetres = 5f; 
 
             for (int i = 0; i < count; i++)
             {
-                uvs[i] = new Vector2((vertices[i].x - minX), 
-                                    (vertices[i].z - minZ));
+                uvs[i] = new Vector2(vertices[i].x / grassTextureSizeInMetres, 
+                    vertices[i].z / grassTextureSizeInMetres);
             }
             // --- THAY THẾ PHẦN TẠO TRIANGLES BẰNG EAR CLIPPING ---
             List<int> triangles = new List<int>();
@@ -139,6 +153,7 @@ namespace OSMImporter.Generators
 
             mesh.vertices = vertices;
             mesh.triangles = triangles.ToArray();
+            mesh.uv = uvs;
             mesh.RecalculateNormals();
             mesh.RecalculateBounds();
 

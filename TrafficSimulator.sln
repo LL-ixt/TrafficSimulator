@@ -5,9 +5,9 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Data", "OSMImporter.Data.csproj", "{13009353-CE40-32AC-BF44-8131552E579C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Generators", "OSMImporter.Generators.csproj", "{8668F15E-3067-F4EF-6159-79C894383592}"
-EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Editor", "OSMImporter.Editor.csproj", "{241969AE-264A-6789-DC02-621D2614AD5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Generators", "OSMImporter.Generators.csproj", "{8668F15E-3067-F4EF-6159-79C894383592}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Traffic", "OSMImporter.Traffic.csproj", "{62A7BEDB-B491-88F7-741F-6566C66E7E43}"
 EndProject
@@ -18,6 +18,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Geo", "OSMImporter.Geo.csproj", "{A7948C6F-DC1E-DD7B-A962-49F126C6A32D}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OSMImporter.Runtime", "OSMImporter.Runtime.csproj", "{A1A825FC-315C-5D99-7175-40F3F9133AD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{7841A967-76B9-5C1E-AF33-F661A7ADBB97}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,14 +35,14 @@ Global
 		{13009353-CE40-32AC-BF44-8131552E579C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{13009353-CE40-32AC-BF44-8131552E579C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{13009353-CE40-32AC-BF44-8131552E579C}.Release|Any CPU.Build.0 = Release|Any CPU
-		{8668F15E-3067-F4EF-6159-79C894383592}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{8668F15E-3067-F4EF-6159-79C894383592}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{8668F15E-3067-F4EF-6159-79C894383592}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{8668F15E-3067-F4EF-6159-79C894383592}.Release|Any CPU.Build.0 = Release|Any CPU
 		{241969AE-264A-6789-DC02-621D2614AD5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{241969AE-264A-6789-DC02-621D2614AD5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{241969AE-264A-6789-DC02-621D2614AD5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{241969AE-264A-6789-DC02-621D2614AD5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8668F15E-3067-F4EF-6159-79C894383592}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8668F15E-3067-F4EF-6159-79C894383592}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8668F15E-3067-F4EF-6159-79C894383592}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8668F15E-3067-F4EF-6159-79C894383592}.Release|Any CPU.Build.0 = Release|Any CPU
 		{62A7BEDB-B491-88F7-741F-6566C66E7E43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{62A7BEDB-B491-88F7-741F-6566C66E7E43}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{62A7BEDB-B491-88F7-741F-6566C66E7E43}.Release|Any CPU.ActiveCfg = Release|Any CPU
@@ -61,6 +63,10 @@ Global
 		{A1A825FC-315C-5D99-7175-40F3F9133AD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A1A825FC-315C-5D99-7175-40F3F9133AD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A1A825FC-315C-5D99-7175-40F3F9133AD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7841A967-76B9-5C1E-AF33-F661A7ADBB97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7841A967-76B9-5C1E-AF33-F661A7ADBB97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7841A967-76B9-5C1E-AF33-F661A7ADBB97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7841A967-76B9-5C1E-AF33-F661A7ADBB97}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

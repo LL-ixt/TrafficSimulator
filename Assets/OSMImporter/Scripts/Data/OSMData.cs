@@ -86,6 +86,19 @@ namespace OSMImporter.Data
             return buildings;
         }
 
+        public List<OSMWay> GetBuildingParts()
+        {
+            var buildingParts = new List<OSMWay>();
+            foreach (var way in Ways) 
+            {
+                if (way.Tags.ContainsKey("building:part") && way.Tags["building:part"] == "yes") 
+                {
+                    buildingParts.Add(way);
+                }
+            }
+            return buildingParts;
+        }
+
         public List<OSMNode> GetTrees()
         {
             var treeNodes = new List<OSMNode>();

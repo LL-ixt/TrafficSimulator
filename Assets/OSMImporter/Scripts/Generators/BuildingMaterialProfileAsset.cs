@@ -46,6 +46,7 @@ namespace OSMImporter.Generators
         public Material flatRoofMaterial;
         public Material grassMaterial;
         public Material waterMaterial;
+        public GameObject[] treesPrefab;
         public MaterialSettings GetSettings(BuildingType type)
         {
             return type switch

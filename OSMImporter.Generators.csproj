@@ -48,12 +48,13 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.6f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\OSMImporter\Scripts\Generators\GrassGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\LabelGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\BuildingMaterialProfileAsset.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\BuildingGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\RoadGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\BuildingMaker.cs" />
+    <Compile Include="Assets\OSMImporter\Scripts\Generators\WallGenerator.cs" />
+    <Compile Include="Assets\OSMImporter\Scripts\Generators\LandscapeGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\TreeGenerator.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Generators\StraightSkeletonGenerator.cs" />
   </ItemGroup>

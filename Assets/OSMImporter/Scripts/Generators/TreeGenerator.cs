@@ -11,10 +11,10 @@ namespace OSMImporter.Generators
         /// <summary>
         /// Duyệt qua danh sách các Node, nếu là cây thì đặt Prefab vào vị trí WorldPosition
         /// </summary>
-        public static void Generate(OSMMapData mapData, Transform parent, GameObject treePrefab, float scale, 
+        public static void Generate(OSMMapData mapData, Transform parent, GameObject[] treesPrefab, float scale, 
         double globalOriginLat = 181f, double globalOriginLon = 181f, bool globalOriginOverride = false)
         {
-            if (treePrefab == null)
+            if (treesPrefab == null || treesPrefab.Length == 0)
             {
                 Debug.LogWarning("TreeGenerator: Tree Prefab is null. Skipping tree generation.");
                 return;
@@ -48,14 +48,13 @@ namespace OSMImporter.Generators
                     );
 
                     // Tạo thực thể cây từ Prefab
-                    GameObject tree = Object.Instantiate(treePrefab, parent);
+                    GameObject tree = Object.Instantiate(treesPrefab[Random.Range(0, treesPrefab.Length)], parent);
                     
                     // Đặt tên theo ID để dễ quản lý trong Hierarchy
                     tree.name = $"Tree_{node.Id}";
 
                     // Gán vị trí dựa trên WorldPosition đã được tính toán từ tọa độ Lat/Lon
                     tree.transform.position = pos;
-                    Debug.Log(pos);
 
                     // Thêm một chút ngẫu nhiên về xoay và tỉ lệ để rừng cây trông tự nhiên hơn
                     RandomizeTree(tree.transform, scale);

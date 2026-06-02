@@ -197,17 +197,17 @@ namespace OSMImporter.Runtime {
                     var treeContainer = new GameObject("Trees");
                     treeContainer.transform.SetParent(tileRoot.transform, false);
 
-                    TreeGenerator.Generate(mapData, treeContainer.transform, treePrefab,
-                        scale, originLat, originLon, true);
+                    // TreeGenerator.Generate(mapData, treeContainer.transform, _buildingMaterialProfileAsset.treesPrefab,
+                    //     scale, originLat, originLon, true);
                 }
 
                 if (generateGrass && grassMaterial != null)
                 {
-                    var grassContainer = new GameObject("Grass");
-                    grassContainer.transform.SetParent(tileRoot.transform, false);
+                    var landscapeContainer = new GameObject("Landscape");
+                    landscapeContainer.transform.SetParent(tileRoot.transform, false);
 
-                    GrassGenerator.Generate(mapData, grassContainer.transform, grassMaterial,
-                        originLat, originLon, true);
+                    //LandscapeGenerator.Generate(mapData, landscapeContainer.transform, grassMaterial,
+                    //    originLat, originLon, true);
                 }
 
                 if (generateGround && sidewalkMaterial != null)
@@ -276,8 +276,8 @@ namespace OSMImporter.Runtime {
                     var treeContainer = new GameObject("Trees");
                     treeContainer.transform.SetParent(tileRoot.transform, false);
 
-                    TreeGenerator.Generate(mapData, treeContainer.transform, treePrefab,
-                        scale, originLat, originLon, true);
+                    // TreeGenerator.Generate(mapData, treeContainer.transform, _buildingMaterialProfileAsset.treesPrefab,
+                    //     scale, originLat, originLon, true);
                 }
                 // Append to WaypointGraph
                 // if (waypointGraph != null)

@@ -44,6 +44,120 @@ public static class BuildingMaker
         return Mathf.Abs(area * 0.5f);
     }
 
+    private static List<Vector3> ConvertWayToFootprint(OSMWay way, OSMMapData mapData, double originLat, double originLon, float scale)
+    {
+        var footprint = new List<Vector3>();
+        for (int i = 0; i < way.NodeRefs.Count - 1; i++)
+        {
+            if (mapData.Nodes.TryGetValue(way.NodeRefs[i], out OSMNode node))
+                footprint.Add(MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon, scale));
+        }
+        return footprint;
+    }
+
+    private static List<OSMWay> FindBuildingPartGroup(OSMWay mainBuilding, IEnumerable<OSMWay> allBuildingParts, OSMMapData mapData, double originLat, double originLon, float scale)
+    {
+        var group = new List<OSMWay>();
+        
+        // 1. Lấy footprint của tòa nhà lớn (Đa giác bao quanh ngoài)
+        var mainFootprint = ConvertWayToFootprint(mainBuilding, mapData, originLat, originLon, scale);
+        if (mainFootprint.Count < 3) return group;
+
+        // 2. Duyệt qua danh sách các Part
+        foreach (var part in allBuildingParts)
+        {
+            if (part.Id == mainBuilding.Id) continue;
+            if (!part.IsClosed) continue;
+            
+            var partFootprint = ConvertWayToFootprint(part, mapData, originLat, originLon, scale);
+            if (partFootprint.Count < 3) continue;
+            
+            // 3. KIỂM TRA CHUẨN WIKI: Thằng Part phải nằm trong thằng Main
+            bool isPartInsideMain = true;
+            foreach (var vertex in partFootprint)
+            {
+                // Nếu có dù chỉ 1 đỉnh của Part nằm ngoài tòa nhà chính -> Không phải part của tòa này
+                if (!IsPointInPolygon(vertex, mainFootprint))
+                {
+                    isPartInsideMain = false;
+                    break;
+                }
+            }
+            
+            if (isPartInsideMain)
+            {
+                group.Add(part);
+            }
+        }
+        
+        return group;
+    }
+
+    private static GameObject GenerateComplexBuilding(List<OSMWay> buildingParts, OSMMapData mapData, BuildingMaterialProfileAsset profile, double originLat, double originLon, float scale, float minHeight, float maxHeight)
+    {
+        if (buildingParts.Count == 0) return null;
+
+        GameObject parentBuilding = new GameObject($"ComplexBuilding_{buildingParts[0].Id}");
+        
+        // Tạo một danh sách để kiểm tra tránh vẽ các khối footprint trùng khít nhau 100%
+        HashSet<string> generatedFootprints = new HashSet<string>();
+
+        foreach (var part in buildingParts)
+        {
+            var footprint = ConvertWayToFootprint(part, mapData, originLat, originLon, scale);
+            if (footprint.Count < 3) continue;
+
+            // 👉 Mẹo chặn trùng lặp dữ liệu: Nếu các part trùng khít tọa độ đáy, chỉ lấy thằng có nhiều tầng nhất
+            string footprintKey = $"{footprint[0].x:F2}_{footprint[0].z:F2}_{footprint.Count}";
+            if (generatedFootprints.Contains(footprintKey)) {
+                Debug.LogWarning($"Bỏ qua part trùng footprint: {part.Id}");
+                continue; 
+            }
+            generatedFootprints.Add(footprintKey);
+
+            
+            // Tính toán chiều cao đỉnh (Max Height)
+            float partHeight = UnityEngine.Random.Range(minHeight, maxHeight);
+
+            int levels = part.Tags.TryGetValue("building:levels", out string levelsStr2) 
+                && int.TryParse(levelsStr2, out int levelsVal) && levelsVal > 0 ? levelsVal : Mathf.RoundToInt(partHeight / 3f);
+
+            // 🌟 CẢI TIẾN: Đọc tầng bắt đầu (min_level hoặc min_height) từ OpenStreetMap
+            float startHeightY = 0f;
+            if (part.Tags.TryGetValue("min_level", out string minLevelStr) && int.TryParse(minLevelStr, out int minLevel))
+            {
+                startHeightY = minLevel * 3f; // Mỗi tầng cao 3m
+            }
+            else if (part.Tags.TryGetValue("min_height", out string minHeightStr) && float.TryParse(minHeightStr, out float minH))
+            {
+                startHeightY = minH;
+            }
+
+            float area = CalculateArea(footprint);
+            BuildingType bType = GetBuildingType(part, area, partHeight);
+            MaterialSettings settings = profile.GetSettings(bType);
+
+            // Tạo Mesh cho part này
+            GameObject partObj = GenerateMesh(footprint, settings, part.Id, levels);
+            if (partObj != null)
+            {
+                partObj.transform.SetParent(parentBuilding.transform, false);
+                
+                // 🌟 ĐẨY KHỐI MESH LÊN ĐÚNG ĐỘ CAO TẦNG CỦA NÓ 
+                // Thay vì để nó nằm bệt dưới đất đè lên tầng 1
+                partObj.transform.localPosition = new Vector3(0, startHeightY, 0);
+            }
+        }
+
+        if (parentBuilding.transform.childCount == 0)
+        {
+            Object.Destroy(parentBuilding);
+            return null;
+        }
+
+        return parentBuilding;
+    }
+
     private static void CreateMesh()    {
         if (m_wallMesh != null) return; // Already created
 
@@ -100,46 +214,96 @@ public static class BuildingMaker
         CreateMesh();
         
         var buildings = new List<GameObject>();
-        double originLat, originLon;
-        if (globalOriginOverride)
+        double originLat, originLon = globalOriginOverride ? globalOriginLon : mapData.Bounds.CenterLon;
+        originLat = globalOriginOverride ? globalOriginLat : mapData.Bounds.CenterLat;
+
+        // 1. Lấy 2 danh sách tách biệt rõ ràng từ file OSM của bạn
+        var allMainBuildings = mapData.GetBuildings();   // Chỉ chứa các tòa nhà gốc (building=yes)
+        var allBuildingParts = mapData.GetBuildingParts(); // Chỉ chứa các mảnh thành phần (building:part=yes)
+        
+        var processedParts = new HashSet<long>(); // Quản lý các Part đã được vẽ tránh trùng lặp
+
+        // 2. DUYỆT QUA CÁC TÒA NHÀ CHÍNH
+        foreach (var mainBuilding in allMainBuildings)
         {
-            originLat = globalOriginLat;
-            originLon = globalOriginLon;
-        }
-        else
-        {
-            originLat = mapData.Bounds.CenterLat;
-            originLon = mapData.Bounds.CenterLon;
+            if (!mainBuilding.IsClosed) continue;
+
+            // Tìm xem xung quanh tòa nhà chính này có các khối "building:part" nào thuộc về nó không
+            // (Sử dụng chính tọa độ của tòa nhà chính làm điểm bắt đầu quét tiệm cận)
+            var partWays = FindBuildingPartGroup(mainBuilding, allBuildingParts, mapData, originLat, originLon, scale);
+
+            // KỊCH BẢN A: Đây là tòa nhà phức hợp (Nó có chứa các khối part tiệm cận bên trong/sát nó)
+            // Lưu ý: Trong OSM, đôi khi chính tòa nhà chính (outer) cũng được tính là 1 phần tử trong partWays nếu chúng ta code tiệm cận,
+            // hoặc partWays sẽ chỉ chứa các mảnh con (A, B, C). Ta lọc ra các mảnh chưa xử lý.
+            var validPartsToGenerate = partWays.Where(part => !processedParts.Contains(part.Id)).ToList();
+
+            if (validPartsToGenerate.Count > 0)
+            {
+                // Đánh dấu các Part này đã xử lý để vòng lặp sau không vẽ đè lên nữa
+                foreach (var partWay in validPartsToGenerate)
+                {
+                    processedParts.Add(partWay.Id);
+                }
+                
+                // Vẽ cụm nhà phức hợp từ các mảnh Part tìm được
+                GameObject complexBuildingObj = GenerateComplexBuilding(validPartsToGenerate, mapData, profile, originLat, originLon, scale, minHeight, maxHeight);
+                if (complexBuildingObj != null)
+                {
+                    complexBuildingObj.transform.SetParent(parent, false);
+                    buildings.Add(complexBuildingObj);
+                }
+            }
+            // KỊCH BẢN B: Tòa nhà đơn giản bình thường (Không tìm thấy bất kỳ building:part nào xung quanh)
+            else
+            {
+                var footprint = ConvertWayToFootprint(mainBuilding, mapData, originLat, originLon, scale);
+                if (footprint.Count < 3) continue;
+
+                float height = UnityEngine.Random.Range(minHeight, maxHeight);
+                
+                int levels = mainBuilding.Tags.TryGetValue("building:levels", out string levelsStr) 
+                    && int.TryParse(levelsStr, out int levelsVal) && levelsVal > 0 ? levelsVal : Mathf.RoundToInt(height / 3f);
+
+                float area = CalculateArea(footprint);
+                BuildingType bType = GetBuildingType(mainBuilding, area, levels);
+                MaterialSettings settings = profile.GetSettings(bType);
+
+                GameObject buildingObj = GenerateMesh(footprint, settings, mainBuilding.Id, levels);
+                if (buildingObj != null)
+                {
+                    buildingObj.transform.SetParent(parent, false);
+                    buildings.Add(buildingObj);
+                }
+            }
         }
 
-        foreach (var way in mapData.GetBuildings())
+        // 3. BƯỚC QUÉT VÉT (AN TOÀN): 
+        // Trong OSM, đôi khi người ta chỉ vẽ các "building:part" mà quên không vẽ đường bao tòa nhà chính "building".
+        // Đoạn code này đảm bảo không bỏ sót bất kỳ khối nhà part mồ côi nào.
+        foreach (var part in allBuildingParts)
         {
-            if (!way.IsClosed) continue;
-            var footprint = new List<Vector3>();
-            for (int i = 0; i < way.NodeRefs.Count - 1; i++)
-            {
-                if (mapData.Nodes.TryGetValue(way.NodeRefs[i], out OSMNode node))
-                    footprint.Add(MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon, scale));
-            }
+            if (processedParts.Contains(part.Id)) continue; // Đã vẽ ở trên rồi thì bỏ qua
+            if (!part.IsClosed) continue;
+
+            processedParts.Add(part.Id);
+            var footprint = ConvertWayToFootprint(part, mapData, originLat, originLon, scale);
             if (footprint.Count < 3) continue;
 
-            float height = UnityEngine.Random.Range(minHeight, maxHeight);
-            if (way.Tags.TryGetValue("building:levels", out string levelsStr) && int.TryParse(levelsStr, out int levels) && levels > 0)
-                height = levels * 3f;
-            else if (way.Tags.TryGetValue("height", out string heightStr) && int.TryParse(heightStr, out int height_val) && height_val > 0)
-                height = height_val;
+            int levels = part.Tags.TryGetValue("building:levels", out string levelsStr2) 
+                && int.TryParse(levelsStr2, out int levelsVal) && levelsVal > 0 ? levelsVal : Mathf.RoundToInt(UnityEngine.Random.Range(minHeight, maxHeight) / 3f);
 
             float area = CalculateArea(footprint);
-            BuildingType bType = GetBuildingType(way, area, height);
+            BuildingType bType = GetBuildingType(part, area, levels);
             MaterialSettings settings = profile.GetSettings(bType);
 
-            GameObject buildingObj = GenerateMesh(footprint, settings, way.Id);
+            GameObject buildingObj = GenerateMesh(footprint, settings, part.Id, levels);
             if (buildingObj != null)
             {
                 buildingObj.transform.SetParent(parent, false);
                 buildings.Add(buildingObj);
             }
         }
+
         return buildings;
     }
 
@@ -172,7 +336,7 @@ public static class BuildingMaker
         return points;
     }
 
-    private static GameObject GenerateMesh(List<Vector3> points, MaterialSettings settings, long wayId)
+    private static GameObject GenerateMesh(List<Vector3> points, MaterialSettings settings, long wayId, int levels)
     {
         if (points == null || points.Count < 3)
         {
@@ -207,7 +371,10 @@ public static class BuildingMaker
         //float floorHeight = buildingHeight / m_numFloors;
         int doorCount = 0;
         m_roofHeight = UnityEngine.Random.Range(1f, 10f);
-        m_numFloors = Mathf.Clamp(Mathf.RoundToInt(UnityEngine.Random.Range(1f, 10f)), 1, 10);
+
+        // Tìm OSMWay và lấy chiều cao tầng nếu có
+
+        m_numFloors = levels > 0 ? levels : UnityEngine.Random.Range(2, 6);
         m_doorDistribution = Mathf.Clamp(Mathf.RoundToInt(UnityEngine.Random.Range(1f, 3f)), 1, 3); // 0=none, 1=random, >1=every N walls
         m_windowDistribution = 3; // 0=none, 1=random, >1=every N walls
         
@@ -253,7 +420,7 @@ public static class BuildingMaker
                 if (scale.x >= 0.9)
                 {
                     if (floor == 0 && ((m_doorDistribution > 1 && i % m_doorDistribution == 0) ||
-                        (m_doorDistribution == 1 && UnityEngine.Random.Range(0f, 1f) > 0.5f))
+                        (m_doorDistribution == 1 && UnityEngine.Random.Range(0f, 1f) > 0.9f))
                         && doorCount < m_maxDoors)
                     {
                         isOverlay = true;
@@ -264,7 +431,7 @@ public static class BuildingMaker
                         doorCount++;
                     }
                     else if (m_windowDistribution > 0 && ((m_windowDistribution > 1 && i % m_windowDistribution == 0) ||
-                        (m_windowDistribution == 1 && UnityEngine.Random.Range(0f, 1f) > 0.5f)
+                        (m_windowDistribution == 1 && UnityEngine.Random.Range(0f, 1f) > 0.9f)
                         || (m_windowDistribution == 3 && (i + floor) % 2 == 0)))
                     {
                         isOverlay = true;
@@ -471,21 +638,23 @@ public static class BuildingMaker
             var poly = output[i];
             int startIdx = verts.Count;
 
+            List<Vector3> polyVerts = new List<Vector3>();
+
             for (int v = 0; v < poly.Length; v++)
             {
                 // Chuyển đổi: x -> x, z(depth) -> y(height), y -> z
                 Vector3 pos = new Vector3(poly[v].x, poly[v].z, poly[v].y);
                 verts.Add(pos);
+                polyVerts.Add(pos);
                 // Dán UV dạng Planar Mapping dựa trên trục X và Z
                 uvs.Add(new Vector2(pos.x * uvScale, pos.z * uvScale));
             }
 
-            // Triangulate đa giác đơn giản (Triangle Fan)
-            for (int v = 1; v < poly.Length - 1; v++)
+            // Triangulate đa giác (Hỗ trợ đa giác lõm bằng Ear Clipping)
+            List<int> localTris = TriangulatePolygon(polyVerts);
+            foreach (int triIdx in localTris)
             {
-                tris.Add(startIdx);
-                tris.Add(startIdx + v);
-                tris.Add(startIdx + v+1);
+                tris.Add(startIdx + triIdx);
             }
         }
 
@@ -505,6 +674,89 @@ public static class BuildingMaker
         return roofMesh;
     }
 
+    private static List<int> TriangulatePolygon(List<Vector3> polygon)
+    {
+        var indices = new List<int>();
+        if (polygon.Count < 3) return indices;
+
+        var remaining = new List<int>();
+        for (int i = 0; i < polygon.Count; i++) remaining.Add(i);
+
+        float area = 0;
+        for (int i = 0; i < polygon.Count; i++)
+        {
+            Vector3 v1 = polygon[i];
+            Vector3 v2 = polygon[(i + 1) % polygon.Count];
+            area += (v2.x - v1.x) * (v2.z + v1.z);
+        }
+        bool isCW = area > 0;
+
+        int safety = polygon.Count * 3;
+        while (remaining.Count > 2 && safety > 0)
+        {
+            safety--; bool earFound = false;
+            for (int i = 0; i < remaining.Count; i++)
+            {
+                int prev = (i - 1 + remaining.Count) % remaining.Count;
+                int next = (i + 1) % remaining.Count;
+                Vector3 a = polygon[remaining[prev]];
+                Vector3 b = polygon[remaining[i]];
+                Vector3 c = polygon[remaining[next]];
+
+                float cross = (b.x - a.x) * (c.z - a.z) - (b.z - a.z) * (c.x - a.x);
+                if (isCW && cross >= 0) continue;
+                if (!isCW && cross <= 0) continue;
+
+                bool containsPoint = false;
+                for (int j = 0; j < remaining.Count; j++)
+                {
+                    if (j == prev || j == i || j == next) continue;
+                    Vector3 p = polygon[remaining[j]];
+                    
+                    float d1 = Sign(p, a, b);
+                    float d2 = Sign(p, b, c);
+                    float d3 = Sign(p, c, a);
+                    
+                    bool has_neg = (d1 < 0) || (d2 < 0) || (d3 < 0);
+                    bool has_pos = (d1 > 0) || (d2 > 0) || (d3 > 0);
+                    
+                    if (!(has_neg && has_pos)) 
+                    { 
+                        containsPoint = true; 
+                        break; 
+                    }
+                }
+
+                if (!containsPoint)
+                {
+                    indices.Add(remaining[prev]);
+                    indices.Add(remaining[i]);
+                    indices.Add(remaining[next]);
+                    remaining.RemoveAt(i);
+                    earFound = true; 
+                    break;
+                }
+            }
+            if (!earFound) 
+            {
+                // Fallback in case of degenerate polygons
+                for (int i = 1; i < remaining.Count - 1; i++)
+                {
+                    indices.Add(remaining[0]);
+                    indices.Add(remaining[i]);
+                    indices.Add(remaining[i + 1]);
+                }
+                break;
+            }
+        }
+        return indices;
+    }
+
+    private static float Sign(Vector3 p1, Vector3 p2, Vector3 p3) 
+    {
+        return (p1.x - p3.x) * (p2.z - p3.z) - (p2.x - p3.x) * (p1.z - p3.z);
+    }
+
     private static BuildingType GetBuildingType(OSMWay way, float area, float height)
     {
         // 1. Kiểm tra Tag đặc biệt
@@ -522,5 +774,26 @@ public static class BuildingMaker
         if (area > 250f && height > 20f) return BuildingType.ModernBuilding;
         
         return BuildingType.VintageTubeHouse;
+    }
+
+    private static bool IsFlatRoof(OSMWay way, float area, float height) {
+        return true;
+    }
+
+    private static bool IsPointInPolygon(Vector3 point, List<Vector3> polygon)
+    {
+        bool isInside = false;
+        int j = polygon.Count - 1;
+        for (int i = 0; i < polygon.Count; i++)
+        {
+            // Thuật toán Ray-Casting chiếu theo trục XZ trong Unity
+            if ((polygon[i].z > point.z) != (polygon[j].z > point.z) &&
+                (point.x < (polygon[j].x - polygon[i].x) * (point.z - polygon[i].z) / (polygon[j].z - polygon[i].z) + polygon[i].x))
+            {
+                isInside = !isInside;
+            }
+            j = i;
+        }
+        return isInside;
     }
 }

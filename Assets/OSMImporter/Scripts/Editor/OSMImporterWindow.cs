@@ -438,34 +438,22 @@ namespace OSMImporter.Editor
 
                 if (_generateTrees)
                 {
-                    if (_treePrefab == null)
-                    {
-                        Debug.LogWarning("[OSM Importer] Tree generation enabled but no Prefab assigned.");
-                    }
-                    else
-                    {
-                        EditorUtility.DisplayProgressBar("OSM Import", "Generating trees...", 0.75f);
-                        var p = new GameObject("Trees");
-                        p.transform.SetParent(_generatedRoot.transform, false);
-                        // Gọi TreeGenerator để tạo cây dựa trên dữ liệu bản đồ và prefab[cite: 3]
-                        TreeGenerator.Generate(mapData, p.transform, _treePrefab, _scale);
-                    }
+                    EditorUtility.DisplayProgressBar("OSM Import", "Generating trees...", 0.75f);
+                    var p = new GameObject("Trees");
+                    p.transform.SetParent(_generatedRoot.transform, false);
+                    // Gọi TreeGenerator để tạo cây dựa trên dữ liệu bản đồ và prefab[cite: 3]
+                    TreeGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.treesPrefab, _scale);
                 }
 
                 if (_generateGrass)
                 {
-                    if (_buildingMaterialProfileAsset.grassMaterial == null)
-                    {
-                        Debug.LogWarning("[OSM Importer] Grass generation enabled but no Material assigned.");
-                    }
-                    else
-                    {
-                        EditorUtility.DisplayProgressBar("OSM Import", "Generating grass...", 0.80f);
-                        var p = new GameObject("Grass");
-                        p.transform.SetParent(_generatedRoot.transform, false);
-                        // Gọi GrassGenerator để tạo cỏ dựa trên dữ liệu bản đồ và material[cite: 3]
-                        GrassGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.grassMaterial, _scale);
-                    }
+                    
+                    EditorUtility.DisplayProgressBar("OSM Import", "Generating landscape...", 0.80f);
+                    var p = new GameObject("Landscape");
+                    p.transform.SetParent(_generatedRoot.transform, false);
+                    // Gọi LandscapeGenerator để tạo cỏ và nước dựa trên dữ liệu bản đồ và material
+                    LandscapeGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset, _scale);
+                    
                 }
 
                 if (SceneView.lastActiveSceneView != null)

@@ -4180,8 +4180,8 @@
     "m_ObjectId": "353bb94f00a548cfbb4d3f3c64b71512",
     "m_Title": "SkewUV",
     "m_Position": {
-        "x": -4289.6005859375,
-        "y": 40.800052642822269
+        "x": -4289.71337890625,
+        "y": 40.5714111328125
     }
 }
 
@@ -4495,7 +4495,7 @@
         "overwrite"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -4888,8 +4888,8 @@
     "m_ObjectId": "4544ae254f4a474f9e8bcce97cb28aba",
     "m_Title": "dx & dy",
     "m_Position": {
-        "x": -980.800048828125,
-        "y": 64.80006408691406
+        "x": -981.142822265625,
+        "y": 64.5714111328125
     }
 }
 
@@ -6054,6 +6054,8 @@
     "overrideHLSLDeclaration": false,
     "hlslDeclarationOverride": 0,
     "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
     "m_Value": {
         "x": 0.0,
         "y": 0.0,
@@ -6416,8 +6418,8 @@
     "m_ObjectId": "623583c1435443ebaf47906825f7c55f",
     "m_Title": "vxID",
     "m_Position": {
-        "x": -3301.600341796875,
-        "y": -247.20001220703126
+        "x": -3301.71435546875,
+        "y": -247.42855834960938
     }
 }
 
@@ -8007,12 +8009,15 @@
     "overrideHLSLDeclaration": false,
     "hlslDeclarationOverride": 0,
     "m_Hidden": false,
+    "m_PerRendererData": false,
+    "m_customAttributes": [],
     "m_Value": {
         "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isMainTexture": false,
     "useTilingAndOffset": false,
+    "useTexelSize": true,
     "m_Modifiable": true,
     "m_DefaultType": 0
 }
@@ -8233,8 +8238,8 @@
     "m_ObjectId": "8bd0123c79b34b6aaccc4e401cc81327",
     "m_Title": "BW_vs False Condition",
     "m_Position": {
-        "x": -2617.600341796875,
-        "y": -211.99998474121095
+        "x": -2617.714111328125,
+        "y": -212.57144165039063
     }
 }
 
@@ -8927,8 +8932,8 @@
     "m_ObjectId": "a198920e7f284155bb0fa837fa812650",
     "m_Title": "Return Value",
     "m_Position": {
-        "x": -1023.2000732421875,
-        "y": -922.4000854492188
+        "x": -1022.857177734375,
+        "y": -922.857177734375
     }
 }
 
@@ -9270,8 +9275,8 @@
     "m_ObjectId": "a85189290b3e4fa580affa1f02500467",
     "m_Title": "BW_vx True Condition",
     "m_Position": {
-        "x": -2773.60009765625,
-        "y": -732.0
+        "x": -2773.714111328125,
+        "y": -732.5713500976563
     }
 }
 
@@ -9749,8 +9754,8 @@
     "m_ObjectId": "b44a48475365486298953fd07ca2029e",
     "m_Title": "Barry",
     "m_Position": {
-        "x": -3687.2001953125,
-        "y": 224.79998779296876
+        "x": -3686.856689453125,
+        "y": 224.57138061523438
     }
 }
 
