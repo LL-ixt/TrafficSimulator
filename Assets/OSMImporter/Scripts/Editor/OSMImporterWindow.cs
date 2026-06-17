@@ -44,6 +44,10 @@ namespace OSMImporter.Editor
         private Material _grassMaterial;
         // ── Tree settings ─────────────────────────────────────────────────────
         private GameObject _treePrefab;
+        private bool       _fillTrees = true;
+        private float      _treeSpacing = 10f;
+        private float      _treeRoadMargin = 3f;
+        private float      _treeBuildingMargin = 2f;
 
         // ── Runtime ───────────────────────────────────────────────────────────
         private GameObject _generatedRoot;
@@ -260,6 +264,16 @@ namespace OSMImporter.Editor
         {
             EditorGUILayout.LabelField("Tree Settings", EditorStyles.boldLabel);
             _treePrefab = (GameObject)EditorGUILayout.ObjectField("Tree Prefab", _treePrefab, typeof(GameObject), false);
+            
+            _fillTrees = EditorGUILayout.Toggle("Fill Empty Spaces", _fillTrees);
+            if (_fillTrees)
+            {
+                EditorGUI.indentLevel++;
+                _treeSpacing = EditorGUILayout.Slider("Min Spacing (m)", _treeSpacing, 2f, 50f);
+                _treeRoadMargin = EditorGUILayout.Slider("Road Safety Margin (m)", _treeRoadMargin, 0f, 20f);
+                _treeBuildingMargin = EditorGUILayout.Slider("Building Safety Margin (m)", _treeBuildingMargin, 0f, 20f);
+                EditorGUI.indentLevel--;
+            }
         }
     
         // ── Download & Generate ───────────────────────────────────────────────
@@ -442,7 +456,9 @@ namespace OSMImporter.Editor
                     var p = new GameObject("Trees");
                     p.transform.SetParent(_generatedRoot.transform, false);
                     // Gọi TreeGenerator để tạo cây dựa trên dữ liệu bản đồ và prefab[cite: 3]
-                    TreeGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.treesPrefab, _scale);
+                    TreeGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset.treesPrefab, _scale, 
+                        fillTrees: _fillTrees, treeSpacing: _treeSpacing, roadMargin: _treeRoadMargin, buildingMargin: _treeBuildingMargin,
+                        roadWidthMultiplier: _roadWidthMultiplier);
                 }
 
                 if (_generateGrass)
