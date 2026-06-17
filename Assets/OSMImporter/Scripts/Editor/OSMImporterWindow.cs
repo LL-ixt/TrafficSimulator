@@ -11,7 +11,7 @@ namespace OSMImporter.Editor
     public partial class OSMImporterWindow : EditorWindow
     {
         // ── Tabs ──────────────────────────────────────────────────────────────
-        private enum Tab { Download, File, Texture, Dynamic }
+        private enum Tab { Download, File}
         private Tab _activeTab = Tab.Download;
 
         // ── Shared settings ───────────────────────────────────────────────────
@@ -45,9 +45,9 @@ namespace OSMImporter.Editor
         // ── Tree settings ─────────────────────────────────────────────────────
         private GameObject _treePrefab;
         private bool       _fillTrees = true;
-        private float      _treeSpacing = 10f;
-        private float      _treeRoadMargin = 3f;
-        private float      _treeBuildingMargin = 2f;
+        private float      _treeSpacing = 15f;
+        private float      _treeRoadMargin = 5f;
+        private float      _treeBuildingMargin = 3f;
 
         // ── Runtime ───────────────────────────────────────────────────────────
         private GameObject _generatedRoot;
@@ -70,7 +70,7 @@ namespace OSMImporter.Editor
 
             // Tabs
             _activeTab = (Tab)GUILayout.Toolbar((int)_activeTab,
-                new[] { "📡  Download from OSM", "📂  Load .osm File" , "Texture Settings", "Generate Dynamic Map"},
+                new[] { "📡  Download from OSM", "📂  Load .osm File"},
                 GUILayout.Height(28));
             GUILayout.Space(10);
 
@@ -78,23 +78,18 @@ namespace OSMImporter.Editor
             {
                 case Tab.Download: DrawDownloadTab(); break;
                 case Tab.File: DrawFileTab(); break;
-                case Tab.Texture: DrawTextureTab(); break;
-                case Tab.Dynamic: DrawDynamicTab(); break;
             }
 
-            if (_activeTab != Tab.Texture && _activeTab != Tab.Dynamic)
-            {
-                GUILayout.Space(12);
-                DrawSharedSettings();
-                GUILayout.Space(12);
-                DrawActionButtons();
-                
-                GUILayout.Space(12);
-                DrawBuildingSettings();
+            GUILayout.Space(12);
+            DrawSharedSettings();
+            GUILayout.Space(12);
+            DrawActionButtons();
+            
+            GUILayout.Space(12);
+            DrawBuildingSettings();
 
-                GUILayout.Space(12);
-                DrawTreeSettings();
-            }
+            GUILayout.Space(12);
+            DrawTreeSettings();
 
             EditorGUILayout.EndScrollView();
         }

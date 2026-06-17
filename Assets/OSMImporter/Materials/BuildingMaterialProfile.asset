@@ -119,7 +119,8 @@ MonoBehaviour:
   - {fileID: 2100000, guid: f9dd7907b37213345889a5996653a64d, type: 2}
   - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
   treesPrefab:
-  - {fileID: 299712424454941021, guid: 022485ff60e4a26418217d8ab778a812, type: 3}
-  - {fileID: 2046373235654709636, guid: dd52390cc0e36d6468854028019adbf7, type: 3}
+  - {fileID: 116970, guid: 38ade0ba7c293f14a9b1b610879e9390, type: 3}
+  - {fileID: 100000, guid: 10155e34e1176c3489486fbf0cef1736, type: 3}
+  - {fileID: 100000, guid: 361dbd13abe581240910f764f838d930, type: 3}
   benchPrefab: {fileID: 7644827035724824625, guid: 02842641971b97e4293b22fe5f2c48f1, type: 3}
   wallColumnPrefab: {fileID: 6523572048915480334, guid: 7bf870ad704a088428336ed68b78dfc4, type: 3}

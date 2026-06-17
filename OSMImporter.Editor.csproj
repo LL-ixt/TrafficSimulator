@@ -49,8 +49,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\OSMImporter\Scripts\Editor\OSMImporterWindow.File.cs" />
-    <Compile Include="Assets\OSMImporter\Scripts\Editor\OSMImporterWindow.Texture.cs" />
-    <Compile Include="Assets\OSMImporter\Scripts\Editor\OSMImporterWindow.Dynamic.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Editor\OSMImporterWindow.Download.cs" />
     <Compile Include="Assets\OSMImporter\Scripts\Editor\OSMImporterWindow.cs" />
   </ItemGroup>

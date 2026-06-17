@@ -46,39 +46,39 @@ namespace OSMImporter.Generators
             }
 
             // Generate walls
-            foreach (var way in mapData.GetWalls())
-            {
-                Material wallMat = asset.wallMaterials[Random.Range(0, asset.wallMaterials.Length)];
-                GameObject wallObj = WallGenerator.GenerateWall(way, mapData, originLat, originLon, asset.wallColumnPrefab, wallMat);
-                if (wallObj != null)
-                {
-                    wallObj.transform.SetParent(parent, false);
-                    landscapes.Add(wallObj);
-                }
-            }
+            // foreach (var way in mapData.GetWalls())
+            // {
+            //     Material wallMat = asset.wallMaterials[Random.Range(0, asset.wallMaterials.Length)];
+            //     GameObject wallObj = WallGenerator.GenerateWall(way, mapData, originLat, originLon, asset.wallColumnPrefab, wallMat);
+            //     if (wallObj != null)
+            //     {
+            //         wallObj.transform.SetParent(parent, false);
+            //         landscapes.Add(wallObj);
+            //     }
+            // }
 
             // Generate benches
-            if (asset.benchPrefab != null)
-            {
-                foreach (var node in mapData.Nodes.Values)
-                {
-                    if (node.Tags.TryGetValue("amenity", out string amenity) && amenity == "bench")
-                    {
-                        Vector3 position = MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon);
-                        GameObject benchObj = Object.Instantiate(asset.benchPrefab, position, Quaternion.identity);
-                        benchObj.name = $"Bench_{node.Id}";
-                        benchObj.transform.SetParent(parent, false);
+            // if (asset.benchPrefab != null)
+            // {
+            //     foreach (var node in mapData.Nodes.Values)
+            //     {
+            //         if (node.Tags.TryGetValue("amenity", out string amenity) && amenity == "bench")
+            //         {
+            //             Vector3 position = MercatorProjection.LatLonToUnityCorrected(node.Latitude, node.Longitude, originLat, originLon);
+            //             GameObject benchObj = Object.Instantiate(asset.benchPrefab, position, Quaternion.identity);
+            //             benchObj.name = $"Bench_{node.Id}";
+            //             benchObj.transform.SetParent(parent, false);
                         
-                        // Apply direction if available
-                        if (node.Tags.TryGetValue("direction", out string dirStr) && float.TryParse(dirStr, out float dir))
-                        {
-                            benchObj.transform.rotation = Quaternion.Euler(0, dir, 0);
-                        }
+            //             // Apply direction if available
+            //             if (node.Tags.TryGetValue("direction", out string dirStr) && float.TryParse(dirStr, out float dir))
+            //             {
+            //                 benchObj.transform.rotation = Quaternion.Euler(0, dir, 0);
+            //             }
 
-                        landscapes.Add(benchObj);
-                    }
-                }
-            }
+            //             landscapes.Add(benchObj);
+            //         }
+            //     }
+            // }
 
             return landscapes;
         }

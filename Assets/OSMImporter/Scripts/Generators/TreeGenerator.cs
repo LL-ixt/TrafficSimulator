@@ -130,6 +130,9 @@ namespace OSMImporter.Generators
                     // Thêm một chút ngẫu nhiên về xoay và tỉ lệ để rừng cây trông tự nhiên hơn
                     RandomizeTree(tree.transform, scale);
 
+                    // Tắt shadow và bật GPU Instancing cho tất cả renderer trong cây
+                    ApplyTreeRenderSettings(tree);
+
                     count++;
                 }
             }
@@ -234,7 +237,7 @@ namespace OSMImporter.Generators
                 float minZ = Mathf.Min(minCorner.z, maxCorner.z);
                 float maxZ = Mathf.Max(minCorner.z, maxCorner.z);
 
-                int maxFilledTrees = 5000;
+                int maxFilledTrees = 2000;
                 int filledCount = 0;
 
                 // Validate if candidate position is not on highways or buildings
@@ -302,6 +305,10 @@ namespace OSMImporter.Generators
                             tree.name = $"FilledTree_{filledCount}";
                             tree.transform.position = candidatePos;
                             RandomizeTree(tree.transform, scale);
+
+                            // Tắt shadow và bật GPU Instancing cho tất cả renderer trong cây
+                            ApplyTreeRenderSettings(tree);
+
                             filledCount++;
                             count++;
                         }
@@ -323,8 +330,28 @@ namespace OSMImporter.Generators
             t.rotation = Quaternion.Euler(0, Random.Range(0f, 360f), 0);
 
             // Tỉ lệ ngẫu nhiên nhẹ (khoảng 80% đến 120% so với scale gốc)
-            float randomScale = Random.Range(2f, 3f) * scale;
+            float randomScale = Random.Range(3f, 4f) * scale;
             t.localScale = new Vector3(randomScale, randomScale, randomScale);
+        }
+
+        /// <summary>
+        /// Tắt shadow và bật GPU Instancing trên tất cả Renderer của một cây (kể cả child objects).
+        /// Dùng sharedMaterial thay vì material để không tạo bản copy riêng — việc dùng .material
+        /// sẽ phá vỡ GPU Instancing vì mỗi object cần dùng cùng một material instance.
+        /// </summary>
+        private static void ApplyTreeRenderSettings(GameObject tree)
+        {
+            foreach (var renderer in tree.GetComponentsInChildren<Renderer>())
+            {
+                renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+                renderer.receiveShadows = false;
+
+                // Bật GPU Instancing trên sharedMaterial để không tạo bản copy
+                if (renderer.sharedMaterial != null)
+                {
+                    renderer.sharedMaterial.enableInstancing = true;
+                }
+            }
         }
     }
 }
