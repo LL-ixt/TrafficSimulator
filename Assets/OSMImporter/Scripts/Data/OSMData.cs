@@ -89,14 +89,53 @@ namespace OSMImporter.Data
         public List<OSMWay> GetBuildingParts()
         {
             var buildingParts = new List<OSMWay>();
-            foreach (var way in Ways) 
+            foreach (var way in Ways)
             {
-                if (way.Tags.ContainsKey("building:part") && way.Tags["building:part"] == "yes") 
+                if (way.Tags.ContainsKey("building:part") && way.Tags["building:part"] == "yes")
                 {
                     buildingParts.Add(way);
                 }
             }
             return buildingParts;
+        }
+
+        public List<OSMWay> GetWalls()
+        {
+            var walls = new List<OSMWay>();
+            foreach (var rel in Relations)
+            {
+                if (rel.Tags.TryGetValue("type", out string val) && val == "multipolygon")
+                {
+                    //Thử loại bỏ các multipolygon
+                    //if (rel.Tags.ContainsKey("highway")) continue;
+                    foreach (var member in rel.Members)
+                    {
+                        if (member.Type == "way")
+                        {
+                            var way = Ways.Find(w => w.Id == member.Ref);
+                            if (way != null && !walls.Contains(way))
+                            {
+                                walls.Add(way);
+                            }
+                        }
+                    }
+                }
+            }
+            return walls;
+        }
+        private List<OSMNode> _barriers;
+        public List<OSMNode> GetBarriers()
+        {
+            if (_barriers != null) return _barriers;
+            _barriers = new List<OSMNode>();
+            foreach (var node in Nodes.Values)
+            {
+                if (node.Tags.ContainsKey("barrier"))
+                {
+                    _barriers.Add(node);
+                }
+            }
+            return _barriers;
         }
 
         public List<OSMNode> GetTrees()

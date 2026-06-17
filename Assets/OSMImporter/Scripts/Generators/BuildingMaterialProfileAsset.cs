@@ -27,6 +27,7 @@ namespace OSMImporter.Generators
         public MaterialGroup windows = new MaterialGroup();
         public MaterialGroup doors = new MaterialGroup();
         public MaterialGroup roofs = new MaterialGroup();
+        public Material flatRoofMaterial;
     }
 
     /// <summary>
@@ -46,7 +47,11 @@ namespace OSMImporter.Generators
         public Material flatRoofMaterial;
         public Material grassMaterial;
         public Material waterMaterial;
+        public Material groundMaterial;
+        public Material[] wallMaterials;
         public GameObject[] treesPrefab;
+        public GameObject benchPrefab;
+        public GameObject wallColumnPrefab;
         public MaterialSettings GetSettings(BuildingType type)
         {
             return type switch

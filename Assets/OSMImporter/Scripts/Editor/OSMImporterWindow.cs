@@ -501,7 +501,7 @@ namespace OSMImporter.Editor
             // Apply ground material
             //var mat = CreateMaterial("OSM_Ground", _groundColor);
             // Make it slightly rougher / unlit so it doesn't wash out under directional light
-            var mat = _sidewalkMaterial != null ? _sidewalkMaterial : CreateMaterial("OSM_Ground", _groundColor);
+            var mat = _buildingMaterialProfileAsset != null ? _buildingMaterialProfileAsset.groundMaterial : CreateMaterial("OSM_Ground", _groundColor);
 
             float tileSize = 2.0f; 
             float tilingX = width / tileSize;
