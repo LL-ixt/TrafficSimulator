@@ -2,7 +2,8 @@
     "name": "OSMImporter.Runtime",
     "rootNamespace": "OSMImporter",
     "references": [
-        "Unity.AI.Navigation"
+        "Unity.AI.Navigation",
+        "Unity.Mathematics"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

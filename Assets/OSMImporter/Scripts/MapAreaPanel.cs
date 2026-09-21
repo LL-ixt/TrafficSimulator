@@ -196,8 +196,7 @@ namespace OSMImporter
             var vpRT = vp.AddComponent<RectTransform>();
             vpRT.anchorMin = Vector2.zero; vpRT.anchorMax = Vector2.one;
             vpRT.offsetMin = Vector2.zero; vpRT.offsetMax = Vector2.zero;
-            vp.AddComponent<Image>().color = Color.clear;
-            var mask = vp.AddComponent<Mask>(); mask.showMaskGraphic = false;
+            vp.AddComponent<RectMask2D>();
             sr.viewport = vpRT;
 
             // Content

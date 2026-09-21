@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eb6fd9f535699549aecb988a49db98a, type: 3}
+  m_Name: BuildingMaterialProfile
+  m_EditorClassIdentifier: Assembly-CSharp::OSMImporter.Generators.BuildingMaterialProfileAsset
+  vintageTubeHouse:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: f9dd7907b37213345889a5996653a64d, type: 2}
+      - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+      - {fileID: 2100000, guid: 81b58440ff9f0af4a9ed95f487f37dee, type: 2}
+      - {fileID: 2100000, guid: 695f3c09cd9a75e449b40aa91d56be92, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 8dd5d1b43c8d03247a23ef6af801ac45, type: 2}
+      - {fileID: 2100000, guid: a3144c98244aad5419f2d25b6ea1e789, type: 2}
+      - {fileID: 2100000, guid: fc2d5a6189960b54599c700e8ca6f7fb, type: 2}
+      - {fileID: 2100000, guid: 39055e6a10ff3cb45a19abda6f4360c9, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: d003a7ba745bac04b9db20d7f3ca18b4, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: bde14512fce76424eab3f85fe29558e7, type: 2}
+      - {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+      - {fileID: 2100000, guid: 98d53c3f38aaaad4d89ab02e54349be2, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: bde14512fce76424eab3f85fe29558e7, type: 2}
+  modernTubeHouse:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 42c01f249825eb143921ee839b205a6a, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: 76db59bed0273e642a32d08fadb51a87, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+      - {fileID: 2100000, guid: 98d53c3f38aaaad4d89ab02e54349be2, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+  modernBuilding:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 7066c67c678cd974a882e4fc6963d194, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: 5e1d02b730206644cb11ea5f3a65b962, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+      - {fileID: 2100000, guid: 98d53c3f38aaaad4d89ab02e54349be2, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: 98d53c3f38aaaad4d89ab02e54349be2, type: 2}
+  educational:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 0b901ebaba7182543bbe21136aec7b83, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: 5e1d02b730206644cb11ea5f3a65b962, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: 97c5aa0de72f7e04d80974259d3a1055, type: 2}
+  dormitory:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: f9dd7907b37213345889a5996653a64d, type: 2}
+      - {fileID: 2100000, guid: 81b58440ff9f0af4a9ed95f487f37dee, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 8dd5d1b43c8d03247a23ef6af801ac45, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: 41ad63330221afa4099e08a590b199e5, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: 962f310b734af2d4ca4692170aac6a71, type: 2}
+      - {fileID: 2100000, guid: bde14512fce76424eab3f85fe29558e7, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: 85204383ebd396d46a86a9ac24034440, type: 2}
+  mallBuilding:
+    walls:
+      materials:
+      - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+    windows:
+      materials:
+      - {fileID: 2100000, guid: 7066c67c678cd974a882e4fc6963d194, type: 2}
+    doors:
+      materials:
+      - {fileID: 2100000, guid: 5e1d02b730206644cb11ea5f3a65b962, type: 2}
+    roofs:
+      materials:
+      - {fileID: 2100000, guid: 97c5aa0de72f7e04d80974259d3a1055, type: 2}
+    flatRoofMaterial: {fileID: 2100000, guid: 85204383ebd396d46a86a9ac24034440, type: 2}
+  roadMaterial: {fileID: 2100000, guid: f880581017d30e0469f8aa51ecf6a3fc, type: 2}
+  flatRoofMaterial: {fileID: 2100000, guid: 97c5aa0de72f7e04d80974259d3a1055, type: 2}
+  grassMaterial: {fileID: 2100000, guid: 7edfe50e91016e14c90ebcb7b91584af, type: 2}
+  waterMaterial: {fileID: 2100000, guid: 141d9d6ca43b6c843965491604c6deff, type: 2}
+  groundMaterial: {fileID: 2100000, guid: 3341bfe0ed3b14d4fb1f3ed7edf5f9ad, type: 2}
+  wallMaterials:
+  - {fileID: 2100000, guid: f9dd7907b37213345889a5996653a64d, type: 2}
+  - {fileID: 2100000, guid: 66bfe6b0bf70b5543aa99257d5e79506, type: 2}
+  treesPrefab:
+  - {fileID: 116970, guid: 38ade0ba7c293f14a9b1b610879e9390, type: 3}
+  - {fileID: 100000, guid: 10155e34e1176c3489486fbf0cef1736, type: 3}
+  - {fileID: 100000, guid: 361dbd13abe581240910f764f838d930, type: 3}
+  benchPrefab: {fileID: 7644827035724824625, guid: 02842641971b97e4293b22fe5f2c48f1, type: 3}
+  wallColumnPrefab: {fileID: 6523572048915480334, guid: 7bf870ad704a088428336ed68b78dfc4, type: 3}

@@ -53,6 +53,10 @@ namespace OSMImporter.Editor
                 if (System.IO.File.Exists(sample))
                     _osmFilePath = sample;
             }
+            // Auto-load default textured-building profile (ported from reduced)
+            if (_buildingMaterialProfileAsset == null)
+                _buildingMaterialProfileAsset = AssetDatabase.LoadAssetAtPath<BuildingMaterialProfileAsset>(
+                    "Assets/OSMImporter/Materials/BuildingMaterialProfile.asset");
         }
 
         // ── MS Building Footprints ────────────────────────────────────────────
@@ -66,10 +70,14 @@ namespace OSMImporter.Editor
         private bool   _generateWater = true, _generateDecorations = true;
         private bool   _generateGround = true;
         private float  _buildingMinHeight = 6f, _buildingMaxHeight = 20f;
-        private Color  _roadColor     = new Color(0.2f, 0.2f, 0.2f, 1f);
-        private Color  _buildingColor = new Color(0.7f, 0.7f, 0.65f, 1f);
-        private Color  _waterColor    = new Color(0.3f, 0.6f, 0.8f, 1f);
-        private Color  _groundColor   = new Color(0.35f, 0.48f, 0.35f, 1f);
+        private bool   _useBuildingTextures = true;
+        private BuildingMaterialProfileAsset _buildingMaterialProfileAsset;
+        private Color  _roadColor         = new Color(0.2f, 0.2f, 0.2f, 1f);
+        private Color  _markerDashedColor = new Color(1f, 0.85f, 0f, 1f);
+        private Color  _markerEdgeColor   = Color.white;
+        private Color  _buildingColor     = new Color(0.7f, 0.7f, 0.65f, 1f);
+        private Color  _waterColor        = new Color(0.3f, 0.6f, 0.8f, 1f);
+        private Color  _groundColor       = new Color(0.35f, 0.48f, 0.35f, 1f);
 
         // ── Label settings ────────────────────────────────────────────────────
         private bool          _generateLabels  = true;
@@ -259,15 +267,31 @@ namespace OSMImporter.Editor
                 EditorGUILayout.LabelField("Building Settings", EditorStyles.boldLabel);
                 _buildingMinHeight = EditorGUILayout.Slider("Min Height (m)", _buildingMinHeight, 3f, 15f);
                 _buildingMaxHeight = EditorGUILayout.Slider("Max Height (m)", _buildingMaxHeight, 6f, 100f);
+
+                GUILayout.Space(2);
+                _useBuildingTextures = EditorGUILayout.Toggle("🧱 Textured Buildings", _useBuildingTextures);
+                if (_useBuildingTextures)
+                {
+                    EditorGUI.indentLevel++;
+                    _buildingMaterialProfileAsset = (BuildingMaterialProfileAsset)EditorGUILayout.ObjectField(
+                        "Material Profile", _buildingMaterialProfileAsset, typeof(BuildingMaterialProfileAsset), false);
+                    if (_buildingMaterialProfileAsset == null)
+                        EditorGUILayout.HelpBox("Drag BuildingMaterialProfile.asset here (Assets/OSMImporter/Materials) — or untick to use flat Building Color.", MessageType.Info);
+                    else if (_generateBuildings)
+                        EditorGUILayout.HelpBox("Walls/roofs textured per building type (tube house / modern / school / mall). Road keeps lane-marking colors.", MessageType.None);
+                    EditorGUI.indentLevel--;
+                }
             }
 
             if (_generateLabels)
                 DrawLabelSettings();
 
             EditorGUILayout.LabelField("Colors", EditorStyles.boldLabel);
-            _roadColor     = EditorGUILayout.ColorField("Road Color",     _roadColor);
-            _buildingColor = EditorGUILayout.ColorField("Building Color", _buildingColor);
-            _waterColor    = EditorGUILayout.ColorField("Water Color",    _waterColor);
+            _roadColor         = EditorGUILayout.ColorField("Road Color",             _roadColor);
+            _markerDashedColor = EditorGUILayout.ColorField("Center Marker (Yellow)", _markerDashedColor);
+            _markerEdgeColor   = EditorGUILayout.ColorField("Edge Line (White)",      _markerEdgeColor);
+            _buildingColor     = EditorGUILayout.ColorField("Building Color",         _buildingColor);
+            _waterColor        = EditorGUILayout.ColorField("Water Color",            _waterColor);
             if (_generateGround)
                 _groundColor = EditorGUILayout.ColorField("Ground Color", _groundColor);
 
@@ -547,7 +571,10 @@ namespace OSMImporter.Editor
                     EditorUtility.DisplayProgressBar("OSM Import", "Generating roads...", 0.35f);
                     var p = new GameObject("Roads");
                     p.transform.SetParent(_generatedRoot.transform, false);
-                    RoadGenerator.Generate(mapData, p.transform, CreateMaterial("OSM_Road", _roadColor), _scale, _roadWidthMultiplier);
+                    var roadMat = CreateMaterial("OSM_Road", _roadColor);
+                    var dashedMat = CreateMaterial("OSM_Road_Marker_Dashed", _markerDashedColor, isUnlit: true);
+                    var edgeMat = CreateMaterial("OSM_Road_Marker_Edge", _markerEdgeColor, isUnlit: true);
+                    RoadGenerator.Generate(mapData, p.transform, roadMat, _scale, _roadWidthMultiplier, dashedMat, edgeMat);
                 }
 
                 if (_generateBuildings)
@@ -563,7 +590,13 @@ namespace OSMImporter.Editor
                     EditorUtility.DisplayProgressBar("OSM Import", "Generating buildings...", 0.65f);
                     var p = new GameObject("Buildings");
                     p.transform.SetParent(_generatedRoot.transform, false);
-                    BuildingGenerator.Generate(mapData, p.transform, CreateMaterial("OSM_Building", _buildingColor), _scale, _buildingMinHeight, _buildingMaxHeight);
+                    // Textured path (ported from reduced, road texture excluded):
+                    // uses wall/roof materials per building type when a profile is assigned,
+                    // otherwise falls back to the legacy flat Building Color.
+                    if (_useBuildingTextures && _buildingMaterialProfileAsset != null)
+                        BuildingGenerator.Generate(mapData, p.transform, _buildingMaterialProfileAsset, _scale, _buildingMinHeight, _buildingMaxHeight, CreateMaterial("OSM_Building", _buildingColor));
+                    else
+                        BuildingGenerator.Generate(mapData, p.transform, CreateMaterial("OSM_Building", _buildingColor), _scale, _buildingMinHeight, _buildingMaxHeight);
                 }
 
                 if (_generateWater)
@@ -751,14 +784,16 @@ namespace OSMImporter.Editor
             Undo.RegisterCreatedObjectUndo(go, "Generate Ground Plane");
         }
 
-        private Material CreateMaterial(string name, Color color)
+        private Material CreateMaterial(string name, Color color, bool isUnlit = false)
         {
-            Shader shader = Shader.Find("Universal Render Pipeline/Lit");
-            bool isUrp = shader != null;
-            if (!isUrp) shader = Shader.Find("Standard");
+            Shader shader = isUnlit
+                ? (Shader.Find("Universal Render Pipeline/Unlit") ?? Shader.Find("Unlit/Color") ?? Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard"))
+                : (Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard"));
+            bool isUrp = shader != null && shader.name.Contains("Universal");
 
             Material mat = new Material(shader) { name = name };
             if (isUrp) mat.SetColor("_BaseColor", color); else mat.color = color;
+            if (isUnlit) mat.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Geometry + 50;
 
             string matsDir = "Assets/OSMImporter/Materials";
             if (!AssetDatabase.IsValidFolder(matsDir))
@@ -773,6 +808,7 @@ namespace OSMImporter.Editor
             if (existing != null)
             {
                 if (isUrp) existing.SetColor("_BaseColor", color); else existing.color = color;
+                if (isUnlit) existing.renderQueue = (int)UnityEngine.Rendering.RenderQueue.Geometry + 50;
                 return existing;
             }
             AssetDatabase.CreateAsset(mat, path);
