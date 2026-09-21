@@ -48,5 +48,5 @@
         "*.cs": true,
         "*.csproj.user": true
     },
-    "dotnet.defaultSolution": "3DStreetMap.sln"
+    "dotnet.defaultSolution": "3DStreetMap.slnx"
 }
